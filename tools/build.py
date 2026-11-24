@@ -142,8 +142,8 @@ CTA = f'''<section><div class="wrap"><div class="band"><img src="{P}pilot.jpg" a
 
 # ---------- index ----------
 index = f'''<section class="hero"><div class="wrap"><div class="grid"><div>
-<h1>Цены и условия крупного покупателя — для каждой компании</h1>
-<p class="lead">Magic AI объединяет заказы многих компаний в одну партию, проводит тендер среди заводов по всему миру и ведёт сделку до объекта. Вокруг закупки — финансы, стройка, продажи и сервис в одной системе.</p>
+<h1>Международная ИИ экосистема объединяющая всех участников строительного рынка на одной платформе</h1>
+<p class="lead">Закупка материалов, финансовые решения, оптимизация бизнес процессов, логистика, управление строительством и привлечение клиентов в одном окне</p>
 <div class="cta-row"><a class="btn" href="pilot.html#join">Стать пилотным партнёром</a><a class="btn ghost" href="#demo">Смотреть демо</a></div>
 <div class="principles-mini"><span>Решает человек</span><span>Деньги не проходят через Magic</span><span>Регистрация бесплатна</span></div>
 </div><div class="hero-vis"><div class="photo"><img src="{P}m4.jpg" alt="Инженеры на стройплощадке"></div><div class="screen"><img src="img/s3-predlozhenie.jpg" alt="Предложение по заявке: три лучших завода"></div></div></div></div></section>

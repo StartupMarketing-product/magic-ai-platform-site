@@ -166,6 +166,9 @@ footer .note{border-top:1px solid #26304a;margin-top:36px;padding-top:20px;font-
   footer .cols{grid-template-columns:1fr}
 }
 
+/* hero headline (long text, 24.11) */
+.hero h1{font-size:clamp(32px,3.4vw,50px);line-height:1.08}
+
 /* language switcher */
 .lang{display:flex;gap:2px;font-size:13px;font-weight:700}
 .lang a{text-decoration:none;color:var(--ink2);padding:6px 7px;border-radius:7px}

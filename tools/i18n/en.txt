@@ -9,8 +9,8 @@
 8|Partners
 9|Menu
 10|Become a pilot partner
-11|Big-buyer prices and terms — for every company
-12|Magic AI pools the orders of many companies into one batch, runs a tender among factories worldwide and manages the deal all the way to the site. Around procurement: finance, construction, sales and service in one system.
+11|An international AI ecosystem that brings all construction market players together on one platform
+12|Materials procurement, financial solutions, business process optimization, logistics, construction management and client acquisition in one window
 13|Watch the demo
 14|People decide
 15|Money does not pass through Magic

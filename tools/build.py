@@ -27,7 +27,7 @@ FOOT = '''</main><footer><div class="wrap"><div class="cols">
 <div><h4>Платформа</h4><a href="procurement.html">Закупочная платформа Antonio</a><a href="finance.html">Финансы и платежи</a><a href="construction.html">Стройка и процессы</a><a href="ecosystem.html">Специалисты и маркетплейсы</a><a href="integrations.html">Интеграции</a></div>
 <div><h4>Решения</h4><a href="solutions.html#dev">Застройщикам</a><a href="solutions.html#contr">Подрядчикам</a><a href="solutions.html#reno">Ремонт и отделка</a><a href="solutions.html#arch">Архитекторам</a><a href="solutions.html#hosp">Гостиницам и производствам</a><a href="vector1.html">Под ваши процессы</a></div>
 <div><h4>Компания</h4><a href="partners.html">Партнёрам</a><a href="pilot.html">Программа пилота</a><a href="pilot.html#faq">Вопросы и ответы</a><a href="pilot.html#join">Связаться</a></div>
-</div><div class="note">Экраны продукта на сайте — иллюстрации на тестовых данных с меткой «ПРИМЕР»: компании, заводы и суммы вымышлены. Модули с меткой «Скоро» находятся в разработке. Решения о платежах, финансировании и ипотеке принимают клиент и банк. © Magic AI</div>
+</div><div class="note">Экраны продукта на сайте — иллюстрации на тестовых данных с меткой «EXAMPLE»: компании, заводы и суммы вымышлены. Модули с меткой «Скоро» находятся в разработке. Решения о платежах, финансировании и ипотеке принимают клиент и банк. © Magic AI</div>
 </div></footer>
 <div class="sticky-cta" id="sc"><a class="btn" href="pilot.html#join">Стать пилотным партнёром →</a></div>
 <script>
@@ -135,7 +135,7 @@ DEMO = [
 ]
 def demo_html():
     tabs = "".join(f'<button class="tab{" on" if i==0 else ""}">{t}</button>' for i,(t,*_) in enumerate(DEMO))
-    pan = "".join(f'<div class="demo-panel split{" on" if i==0 else ""}"><div class="txt"><h3 style="font-size:26px">{h}</h3><p class="sub">{d}</p><p class="caption">Иллюстрация на тестовых данных, метка «ПРИМЕР».</p></div><div>{shot(img,h)}</div></div>' for i,(t,img,h,d) in enumerate(DEMO))
+    pan = "".join(f'<div class="demo-panel split{" on" if i==0 else ""}"><div class="txt"><h3 style="font-size:26px">{h}</h3><p class="sub">{d}</p><p class="caption">Иллюстрация на тестовых данных, метка «EXAMPLE».</p></div><div>{shot(img,h)}</div></div>' for i,(t,img,h,d) in enumerate(DEMO))
     return f'<section id="demo"><div class="wrap"><p class="eyebrow">Демо</p><h2>Застройщик на одной платформе</h2><p class="lead">Один ИИ видит продажи, стройку, закупки и сервис одновременно — поэтому замечает то, чего не видно в разных системах. Решения и деньги остаются у людей клиента.</p><div data-tabs><div class="tabs">{tabs}</div>{pan}</div></div></section>'
 
 CTA = f'''<section><div class="wrap"><div class="band"><img src="{P}pilot.jpg" alt="" loading="lazy"><div class="in"><h2>Станьте одним из первых клиентов</h2><p>Пилот на одной категории закупок или одном модуле, на ваших проектах и ваших ценах. Результат считается на ваших данных.</p><div class="cta-row"><a class="btn" style="background:#fff;color:#0e1424;border-color:#fff" href="pilot.html#join">Стать пилотным партнёром</a></div></div></div></div></section>'''

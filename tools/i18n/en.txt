@@ -1,0 +1,470 @@
+0|Magic AI — big-buyer prices for every company
+1|Antonio procurement platform: pooled orders, factory tenders, finance, construction, sales and service in one system.
+2|Procurement
+3|Finance
+4|Construction
+5|Ecosystem
+6|Your processes
+7|Solutions
+8|Partners
+9|Menu
+10|Become a pilot partner
+11|Big-buyer prices and terms — for every company
+12|Magic AI pools the orders of many companies into one batch, runs a tender among factories worldwide and manages the deal all the way to the site. Around procurement: finance, construction, sales and service in one system.
+13|Watch the demo
+14|People decide
+15|Money does not pass through Magic
+16|Free registration
+17|Engineers on a construction site
+18|Offer for a request: the three best factories
+19|How a pooled order works
+20|A small or mid-sized company buys like a large chain
+21|On its own, a company lacks the volume to get factory prices, a through freight rate and trade finance. A pooled order solves this — and every client stays a separate buyer.
+22|Contractor — light fittings for one site
+23|Renovation company — the same fittings for apartments
+24|Hotel — light fittings for a room upgrade
+25|Developer — light fittings for a building
+26|Pooled order
+27|Antonio combines compatible requests into one batch and runs a tender among factories
+28|🏭 The factory quotes for the full volume
+29|📄 Each client has its own contract and documents
+30|🔒 No one sees the names, volumes or prices of others
+31|Factory price for a mid-sized company
+32|Not enough volume on your own — a pooled order gives you big-buyer terms.
+33|Full landed cost to the site
+34|Comparison on everything the client will pay: factory, freight, insurance, duty, taxes, port.
+35|No saving, no purchase
+36|If the pooled order does not beat the current price, the item is not bought.
+37|Platform
+38|One order starts the whole system
+39|At the core is the Antonio procurement platform. Around it: finance, construction, processes, specialists, marketplaces and apartment buyers. “Pilot” — the module already works on first orders and can be shown live. “Soon” — the module is in development, ready by early January 2027.
+40|Procurement
+41|the heart of the platform
+42|Pilot
+43|Antonio procurement platform
+44|Request, worldwide factory search, tender, three winners on full landed cost, and deal management through to acceptance.
+45|Learn more
+46|Web catalogue of factory products
+47|Pick manufacturers’ models in a few clicks — the order goes straight to tender.
+48|Soon
+49|Volume cashback
+50|First purchase — a discount in the price; repeat purchases — a quarterly rebate when volume is above the threshold.
+51|Money
+52|every payment checked before it goes out
+53|Magic banking and payment system
+54|Accounts in Israel and abroad, cards, payments to factories, currency exchange, open banking — in the same place the order was placed.
+55|Financial efficiency and corporate card
+56|Checks of contractor invoices, duplicates, limits, tenders and subscriptions before payment.
+57|Connection to client systems
+58|Priority, SAP, Hashavshevet, Ramdor, Ziv, Procore, banks and the tax authority — orders and invoices flow into accounting by themselves.
+59|Construction and processes
+60|from project model to handover
+61|Construction monitoring
+62|Site capture is compared with the design and schedule; contractors are paid for confirmed work only.
+63|Construction → procurement
+64|The module reads the schedule and budget and proposes in advance which materials to buy for which date.
+65|Construction from the design (BIM)
+66|Quantities from a Revit or IFC model, factory product selection in 3D, orders and delivery schedule.
+67|Operating system and anomaly center
+68|Brings together data from all modules, finds errors at the seams and proposes a fix.
+69|Business process automation
+70|AI agents handle requests, documents, approvals and correspondence on top of the client’s systems.
+71|those who choose, and those who buy after the deal
+72|Modules for specialists
+73|Architects, designers, engineers and technologists see the factory price and lead time already at the design stage.
+74|Renovation project management
+75|Estimate, stages and changes right on the apartment plan; the product list goes straight to procurement.
+76|B2B services marketplace
+77|Rated professionals, competitive bidding, contract and payment inside the platform.
+78|B2B goods marketplace
+79|Hotels, senior homes and manufacturers buy by the same rules as developers.
+80|B2C storefront under the developer’s brand
+81|Kitchen, bathroom fittings, tiles, furniture and appliances in one basket for the apartment buyer.
+82|Mortgage and property valuation
+83|Banks compete for the buyer when the apartment is chosen; the valuation goes straight into the application.
+84|Sales and service
+85|custom implementation
+86|28 apartment sales functions
+87|Voice and WhatsApp answers around the clock, archive reactivation, booking and reminders, upsells, documents.
+88|22 sales optimization functions
+89|Price and inventory by sales pace, discounts within limits, ad spend on channels that bring contracts.
+90|50 resident service functions
+91|24/7 AI concierge, technician visits, warranty, service catalogue and maintenance subscription.
+92|Order path
+93|From request to acceptance — in one feed
+94|Factory search, outreach, comparison, calculations and document control are done by the software. Every step has a mode with human confirmation.
+95|Registration
+96|free
+97|Request
+98|form, Excel or catalogue
+99|Item codes
+100|Antonio unifies them
+101|Tender
+102|factories worldwide
+103|Offer
+104|three best factories
+105|Contract
+106|directly with the factory
+107|Financing
+108|the bank decides
+109|Inspection and delivery
+110|to the port and the site
+111|Acceptance
+112|in the client’s account
+113|More about procurement
+114|Demo
+115|A developer on one platform
+116|One AI sees sales, construction, procurement and service at the same time — so it notices what separate systems miss. Decisions and money stay with the client’s people.
+117|Deal
+118|Invoice check
+119|Plan vs actual
+120|Anomaly center
+121|Storefront
+122|Sales
+123|Resident service
+124|The client enters a request
+125|Items entered manually or from Excel, the date needed on site and the current price. Antonio immediately maps the lines to item codes and asks to clarify anything ambiguous.
+126|Illustration on test data, marked “EXAMPLE”.
+127|Tender in progress
+128|You see how many factories take part, which round each item is in and how much bigger the pooled order is than the client’s own volume.
+129|Three best factories
+130|On full landed cost with a breakdown by line, lead time, the factory’s reliability record and the difference from the client’s current price.
+131|Deal after selection
+132|Bank financing side by side, letter of credit status, steps from contract to delivery and all documents in one feed.
+133|Contractor invoice before payment
+134|The invoiced volume is checked against the volume confirmed on site, the price against the contract. A person decides.
+135|Construction plan vs actual
+136|A stage delay is visible at once — the delivery plan shifts with one button.
+137|Everything AI has found in sales, finance, procurement, construction and service — on one screen, with an action for each finding.
+138|An apartment in one basket
+139|The buyer puts together a kitchen, bathroom fittings and tiles in the developer’s storefront — the goods travel in a shared factory batch.
+140|Enquiry feed
+141|All channels in one feed: Antonio answers at weekends, books viewings and sets the next step for each buyer.
+142|Resident request
+143|Category and urgency, technician assignment and a claim to the factory if the defect repeats.
+144|Principles
+145|AI finds and calculates. People decide.
+146|Three rules apply in every module of the platform.
+147|AI finds, calculates and proposes. Payment, refusal to pay and supplier choice are confirmed by the client’s employee. Every decision is logged.
+148|Client money does not pass through the platform
+149|Payments go between the client, the bank and the factory. Magic manages the deal, the data and the documents.
+150|Each saving is counted once
+151|The modules see the whole money path — from the factory price to the buyer paying for the apartment — so the same benefit is never counted twice.
+152|Everyone comes for their own reason
+153|For developers
+154|Procurement, finance, construction monitoring, sales and resident service — the apartment buyer stays a client after the keys.
+155|For contractors
+156|Factory prices without an importer or wholesaler. Materials arrive when construction is ready for them.
+157|Renovation and fit-out
+158|Estimate and order in one click: repeat kits at pooled-order prices.
+159|For architects and designers
+160|Design with factory prices, not showroom prices.
+161|For hotels and manufacturers
+162|Furniture, textiles and consumables at large-chain prices.
+163|For apartment buyers
+164|A turnkey apartment in one basket — through the developer.
+165|The same functions — inside your systems
+166|Start with standard modules. When you need more, the “Tailor to my processes” button opens a custom implementation: 100 apartment sales and resident service functions in your telephony, WhatsApp, CRM and accounting systems.
+167|Tailor to my processes
+168|Become one of the first clients
+169|A pilot on one procurement category or one module, on your projects and your prices. Results are measured on your data.
+170|One platform for procurement, finance, construction, sales and service, built on Magic’s own AI technology, Antonio. Starting with Israel’s construction industry.
+171|Finance and payments
+172|Specialists and marketplaces
+173|Integrations
+174|For architects
+175|Company
+176|Pilot program
+177|FAQ
+178|Contact
+179|Product screens on this site are illustrations on test data marked “EXAMPLE”: companies, factories and amounts are fictional. Modules marked “Soon” are in development. Decisions on payments, financing and mortgages are made by the client and the bank. © Magic AI
+180|Become a pilot partner →
+181|Antonio procurement platform — Magic AI
+182|Pooled orders, factory tenders and deal management through to acceptance.
+183|Home
+184|/ Procurement
+185|The client enters what it needs and gets, for each item, the three best factory offers at full landed cost to Israel next to its current price. Status: pilot — the platform already runs tenders with factories and takes them through to purchase payment; the full cycle with bank, logistics and customs — by early January 2027.
+186|How a client places an order
+187|Nine steps, each visible in the account
+188|Request — any number of products
+189|Simple form
+190|for specific models — one item at a time or bulk upload from Excel
+191|Factory web catalogue
+192|— pick in a few clicks
+193|Product, specifications, quantity, date needed on site, delivery address and, optionally, the current price
+194|Antonio maps the request to unified item codes and combines it with compatible requests from other companies
+195|New purchase request
+196|Offer on full landed cost
+197|Three winners for each item: factory, freight, insurance, duty, taxes, port
+198|Lead time, spec compliance, the factory’s reliability record
+199|Wave summary: where the price is set, where the tender is running, what was excluded
+200|Choose with one button or item by item; the supply contract is signed directly with the factory
+201|Offer for the request
+202|Deal through to acceptance
+203|Financing.
+204|With the client’s consent, the bank gets a ready package and decides in its own window
+205|Inspection.
+206|Independent inspection of the batch at the factory before shipment; defects stay at the factory
+207|Freight and customs.
+208|The cargo moves along a tracker from the factory to the site
+209|Acceptance.
+210|Each client in the group has its own documents for its share of the batch
+211|What the platform does inside procurement
+212|AI negotiates. A person controls every step.
+213|Negotiating with factories
+214|Antonio writes to factories by email, website forms, trade platforms, WhatsApp and WeChat and bargains for volume, discount and terms.
+215|The agent learns from every tender
+216|For each item you see how many factories were found, how many replied and who moved to the next round.
+217|The catalogue grows by itself
+218|Factory catalogues are uploaded to the platform; Antonio parses models, specifications and product codes.
+219|Prices known in advance
+220|For fast-moving items, tenders run continuously. Factories in China, Europe, India and Vietnam are compared.
+221|Sea and air
+222|Freight calculation, logistics tender, warehousing and distribution across Israel through a partner. AI splits a shared shipment into each client’s documents.
+223|First purchase — a discount in the price; repeat purchases — a quarterly rebate when the client’s volume is above the threshold.
+224|New categories
+225|Beyond building materials and finishes — home appliances and air conditioners directly from factories.
+226|Manual control
+227|Every step in the chain has three modes: automatic, with confirmation and manual. The person in charge can stop a step or replace a factory.
+228|Confidentiality
+229|Other participants in the pooled order see neither the client’s name, nor its volumes, nor its prices.
+230|Finance and payments — Magic AI
+231|Every payment checked before it goes out, and the Magic payment system.
+232|/ Finance
+233|Financial efficiency and the Magic banking system
+234|Every company payment is checked before it goes out, and accounts, cards, transfers, contracts, tenders and subscriptions sit in one system with procurement. Status: in development, ready by early January 2027.
+235|Contractor invoice check
+236|What is checked before payment
+237|Function
+238|How it works
+239|Purchase tenders in Israel
+240|The system requests quotes from several sellers or runs a reverse auction by itself.
+241|Contractor invoice checks
+242|Each invoice is checked against the contract before payment: unit price, volume per certificate, index-linked surcharge, retention.
+243|Duplicate and erroneous payments
+244|The same invoice under another number, an amount error, swapped bank details — the payment is stopped before it goes out.
+245|Software and subscriptions
+246|You see how many seats are actually used; a renewal reminder and a hint on what to negotiate.
+247|Card: spending rules
+248|The card works only with approved merchants and within its limit.
+249|VAT protection
+250|Payment on an invoice without an allocation number is held until the number is issued.
+251|Early payment and idle cash
+252|A hint when it pays to pay early for a discount, and where to place idle cash with a partner.
+253|Israeli rules are built in: invoice allocation number, withholding tax at source, indexation to the construction index.
+254|Banking and payment system
+255|Order, payment and accounting — in one place
+256|A Magic-branded payment system on an international card network through licensed partners. Client money is held by banks and licensed partners; a person decides on every payment.
+257|Accounts in Israel and abroad
+258|Local and international accounts through partner banks. Pay the factory from the same system where the order was placed.
+259|Payments worldwide
+260|An Israeli company pays a factory in China from its own shekel account.
+261|Currency exchange
+262|Conversion inside the payment.
+263|Corporate cards
+264|Virtual and physical cards with limits and spending rules for the office, site managers and sites.
+265|Open banking
+266|The client’s accounts in Israeli banks are connected under the open banking law — all company money on one screen.
+267|Payments by AI agents
+268|The agent prepares a payment by company rules; a person confirms.
+269|Large payments to factories also go through a letter of credit from the client’s bank. Credit and financing decisions are made by the bank.
+270|Construction and processes — Magic AI
+271|Construction monitoring, BIM, anomaly center and process automation.
+272|/ Construction
+273|Construction, processes and management
+274|These modules link procurement and money to the real progress of work and the work of the office — from the project model and construction schedule to handover. All are in development, ready by early January 2027.
+275|Not only sees, but acts
+276|Site capture is compared with the design and schedule: percent complete by floor and trade, delay forecast, confirmed volume. The platform connects to the client’s capture systems and cameras as a data source.
+277|Shifts the delivery plan to the real pace
+278|Prepares materials and crews in advance for the finished floor
+279|Holds contractor payment until volume is confirmed
+280|Recalculates budget and timelines
+281|Invoice check against confirmed volume
+282|Materials ordered before you start looking
+283|The module reads the schedule, budget and site logs from the client’s construction management system and consumption norms, calculates which materials are needed by which date, and names the last day an order can still arrive on time. A confirmed proposal immediately becomes an order in the procurement platform.
+284|Quantities and dates are calculated by formulas
+285|AI reads documents and proposes options; every figure can be broken down into its parts.
+286|BIM system
+287|Construction from the project model
+288|Quantities
+289|— material quantities from a Revit or IFC model, not manual take-off
+290|Selection in 3D
+291|— Antonio picks factory products and shows three specification options
+292|Changes
+293|— order, price, budget and schedule are recalculated for all participants
+294|Delivery plan
+295|— built backwards from the date the item is needed on site
+296|One specification
+297|for the estimator, buyer, architect, contractor, factory and bank
+298|Operating system
+299|A system above all modules finds what is invisible inside any single one: a contractor paid for more than was built; an order placed at an old price; materials arriving earlier than needed; the same mixer tap leaking in several apartments. Each finding comes with evidence and a proposed action. A person clicks “Confirm”, “Reject with reason” or “Assign owner”.
+300|AI agents take over office routine
+301|On top of Priority, SAP, CRM, email and WhatsApp: collecting requests, posting invoices, matching order, delivery and invoice, drafting contracts and letters, site reports, approval deadlines. People handle only the exceptions.
+302|Income and expense review
+303|First functions
+304|“Before and after” measurement
+305|Expansion
+306|Ecosystem — Magic AI
+307|Modules for specialists, renovation, marketplaces, apartment buyers and mortgages.
+308|/ Ecosystem
+309|Specialists, renovation, marketplaces and apartment buyers
+310|These modules bring to the platform those who decide what will be bought, and those who buy after the apartment deal. Everything chosen goes into a pooled order at factory price. All are in development, ready by early January 2027.
+311|B2C storefront
+312|Factory price next to the decision
+313|Each role has its own module: 3D interior visualization for the designer, technical solutions for the engineer and technologist. The decision stays with the specialist, and right next to it are the real factory price and lead time, three manufacturers and three prices for one solution.
+314|Renovation on the apartment plan
+315|The architect or designer places a pin and attaches a product; the client approves or flags a problem. An approved item becomes an order line with an item code and factory price, and the contractor gets everything in one list with a delivery date.
+316|Rated professionals
+317|Architects, designers, engineers, contractors and crews on one platform. Order, contract, payment, rating and dispute resolution — inside the platform. The client runs a competition among several providers.
+318|The same rules — for other industries
+319|Hotels, senior homes, furniture factories and manufacturers buy directly from the factory through a pooled order. Their orders go to the same factories, total volume grows, and the factory price improves for everyone.
+320|A turnkey apartment in one basket
+321|For the buyer
+322|— kitchen, bathroom fittings, tiles, furniture and appliances at pooled-order prices
+323|For the developer
+324|— the apartment change package travels in the same factory batch; the margin on changes stays with the developer
+325|For the platform
+326|— buyers’ orders add volume to the batch
+327|Developer storefront
+328|Mortgage and valuation
+329|Banks compete for the buyer
+330|Even before the contract is signed, banks and mortgage companies compete for the buyer, a licensed appraiser values the apartment, and the valuation goes straight into the application. The credit decision is made by the bank. The module also suits resale homes and refinancing.
+331|Solutions — Magic AI
+332|Modules for developers, contractors, renovation, architects, hotels and buyers.
+333|/ Solutions
+334|Each segment gets its own set of modules
+335|The key point is the same for every segment: a small or mid-sized company buys materials at the prices and on the terms of a large buyer.
+336|The apartment buyer stays a client after the keys.
+337|Where to start:
+338|Procurement, financial efficiency, construction monitoring, sales functions and resident service.
+339|For mid-sized construction companies and contractors
+340|Factory prices without an importer or wholesaler. Materials arrive when construction is ready for them. Contractors are paid only for confirmed work.
+341|Procurement, financial efficiency, construction monitoring, process automation.
+342|For renovation, fit-out and furnishing companies
+343|Estimate and order in one click: repeat kits at pooled-order prices, fewer redos and less downtime.
+344|Procurement and web catalogue, renovation project management, services marketplace.
+345|For architects, designers and engineers
+346|Design with factory prices, not showroom prices. New clients — through the marketplace.
+347|Modules for specialists, services marketplace, construction from the design.
+348|For hotels, senior homes and manufacturers
+349|Furniture, textiles and consumables at large-chain prices; invoice and subscription checks before payment.
+350|B2B goods marketplace, financial efficiency, payment system.
+351|For importers and distributors
+352|One demand package — one tender — one deal.
+353|Procurement, payment system.
+354|For apartment buyers (through the developer)
+355|A turnkey apartment in one basket; the mortgage is prepared alongside choosing the apartment.
+356|B2C storefront, mortgage and valuation, resident service.
+357|Your processes — Magic AI
+358|100 apartment sales and resident service functions inside the developer’s systems.
+359|/ Your processes
+360|The same functions — tailored to your processes
+361|Antonio works as an AI employee along the whole buyer journey — from the first enquiry to service after the keys — inside the developer’s telephony, WhatsApp, CRM and accounting systems. Managers stay in place, and the functions catch what gets lost between enquiry, meeting and contract.
+362|28 functions
+363|Apartment sales
+364|No enquiry is lost: voice and WhatsApp answers in the evening, at night and at weekends. Deals from the old database. Meetings that actually happen. Bigger deals. From signature to first payment.
+365|22 functions
+366|Sales optimization
+367|Discounts within approved limits, apartment price hints based on sales pace and inventory, budget to the channels that bring contracts, sales team oversight.
+368|50 functions
+369|AI concierge around the clock, by voice and WhatsApp, in Hebrew, Russian, English, Arabic and French. Technicians, warranty, home services and a maintenance subscription.
+370|Service after the keys
+371|A repeating defect becomes a claim to the factory
+372|The concierge determines category and urgency, assigns a technician by specialty and workload, and tracks the deadline. If a defect repeats in several apartments, the system sees the delivery and the factory in procurement.
+373|How results are confirmed
+374|Measurement with a control group
+375|Review
+376|Where enquiries, meetings, deals and money get lost.
+377|Launch on one or two projects
+378|The contact archive is split in half: one half works with the functions, the other as before. The client’s finance team does the evaluation.
+379|Waves
+380|The remaining projects and functions. Payment — a share of confirmed benefit or a subscription, as agreed with the client.
+381|Integrations — Magic AI
+382|Priority, SAP, Hashavshevet, Procore, Revit and banks.
+383|/ Integrations
+384|Magic works inside your systems
+385|Nothing needs to change: orders and invoices flow into accounting by themselves, and material demand is visible in advance. Status: in development.
+386|Group
+387|Systems
+388|What the client gets
+389|Accounting and ERP
+390|Priority, SAP S/4HANA and Business One, Hashavshevet, NetSuite, Dynamics
+391|Orders, deliveries and invoices reach accounting without manual entry
+392|Construction systems
+393|Ramdor, Ziv, Procore, ConWize and Dekel estimates
+394|A “Get Magic price” button next to the bill of quantities; the site budget and schedule turn into an order
+395|Site capture systems, client cameras
+396|Confirmed work volume for payment and the delivery plan
+397|Design
+398|Material quantities straight from the project model
+399|Money and taxes
+400|Banks (Masav files, statements), open banking, tax authority allocation number
+401|Payment checked before it goes out, VAT protected
+402|Sales and communication
+403|CRM, telephony, WhatsApp, email, project website
+404|Sales and service functions work in familiar channels
+405|Logistics
+406|Carrier, customs broker and warehouse systems
+407|Cargo status and documents in the deal, without phone calls
+408|If a partner has no modern API, the platform connects via file exchange, XML or email, and the client sees the same screen.
+409|Partners — Magic AI
+410|Factories, banks, insurers, logistics providers and ERP integrators.
+411|/ Partners
+412|Platform partners
+413|Banks, logistics providers, insurers, ERP integrators and factories are not clients but partners of the platform. Magic gives them a flow of structured deals with a full document package and predictable volume.
+414|For factories
+415|Pooled orders from many companies in one batch, unified item codes and a clear specification.
+416|For banks
+417|A ready deal package: file, contract, proforma, factory information. The decision is made in your window.
+418|For insurers
+419|Cargo and deal insurance inside one document feed.
+420|For logistics and customs
+421|Carrier tenders, cargo status and documents in the deal, without phone calls.
+422|For ERP integrators
+423|Connecting Magic to Priority, SAP and other client systems.
+424|For specialists and appraisers
+425|Orders through the services marketplace and the mortgage module.
+426|Pilot program — Magic AI
+427|Become one of Magic’s first partners.
+428|/ Pilot program
+429|Become one of Magic’s first partners
+430|The pilot focuses on one procurement category or one module, on selected projects and for a set period. Real savings are calculated on your items and your prices.
+431|What we test
+432|Pooled-order prices on your items, factory and bank participation, the delivery route, connection to your accounting.
+433|What the partner gets
+434|Results measured on its own data, a process built around the company, and a plan for full rollout.
+435|Why be first
+436|First-partner terms, a say in how the product is built, and priority access to the next modules.
+437|What stage is Magic at?
+438|The Antonio procurement platform with the factory catalogue and the apartment sales functions are in pilot on first orders. The other modules are in development, ready by early January 2027. The status of each function is shown on the site.
+439|Does money pass through Magic?
+440|No. Payments go between the client, the bank and the factory. Magic manages the deal, the data and the documents.
+441|Who makes the decisions?
+442|The client’s employee. AI finds, calculates and proposes; payment, refusal to pay and supplier choice are confirmed by a person.
+443|Do we need to change our systems?
+444|No. Magic connects to the accounting, ERP, construction systems and banks the company already uses.
+445|Can other participants in a pooled order see my data?
+446|No. Each client stays a separate buyer: other participants see neither its name, nor its volumes, nor its prices.
+447|How much does it cost?
+448|Registration is free. For procurement — a deal arrangement fee on a separate invoice. Custom implementation — a share of confirmed benefit or a subscription; terms follow a review of the client’s data.
+449|Does Magic work outside construction?
+450|We start with Israel’s construction industry. The technology suits any industry: hotels, senior homes and manufacturers are already in the module plans.
+451|Become a pilot partner
+452|Leave your details — a Magic manager will contact you personally and explain what a pilot could look like in your company.
+453|Name *
+454|Company *
+455|Phone or email *
+456|What the company does
+457|Developer
+458|General contractor / contractor
+459|Architecture and design
+460|Hotel / senior home / manufacturer
+461|Import and distribution
+462|Other
+463|Website (optional)
+464|I agree to the processing of my personal data in accordance with the privacy policy.
+465|Send request
+466|Thank you — Magic AI
+467|Thank you!
+468|Request received. A Magic manager will contact you personally.
+469|Back to home

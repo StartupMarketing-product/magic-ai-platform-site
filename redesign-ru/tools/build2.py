@@ -20,7 +20,7 @@ def head(title, desc, active):
 <a class="logo" href="index.html" aria-label="Magic AI, на главную"><i></i>Magic AI</a>
 <nav class="nav" id="nav">{nav}</nav>
 <button class="burger" aria-label="Меню" onclick="document.getElementById('nav').classList.toggle('open')">≡</button>
-<a class="btn sm" href="pilot.html#join">Зарегистрироваться</a>
+<a class="btn sm line hdr-pilot" href="pilot.html#join">Пилот</a><a class="btn sm" href="https://commagic.ai/login">Зарегистрироваться</a>
 </div></header><main>'''
 
 FOOT = f'''</main><footer><div class="wrap"><div class="cols">
@@ -157,7 +157,7 @@ rows_html = '<div class="rows">' + "".join(f'<a href="{h}"><h3>{t}</h3><p>{d}</p
 index = f'''<section class="hero"><div class="wrap">
 <h1>Международная ИИ экосистема объединяющая всех участников строительного рынка на одной платформе</h1>
 <p class="lead">Закупка материалов, финансовые решения, оптимизация бизнес процессов, логистика, управление строительством и привлечение клиентов в одном окне</p>
-<div class="row-btns"><a class="btn" href="pilot.html#join">Зарегистрироваться</a><a class="btn line" href="#pool">Как работает общий заказ</a></div>
+<div class="row-btns"><a class="btn" href="https://commagic.ai/login">Зарегистрироваться</a><a class="btn line" href="pilot.html#join">Оставить заявку на пилот</a></div><p class="hero-more"><a href="#pool">Как работает общий заказ →</a></p>
 <figure class="hero-photo" style="margin-left:0;margin-right:0"><img src="{P}m2.jpg" alt="Контейнерный порт сверху"><figcaption>Общий заказ едет одной партией от завода до объекта, а документы у каждого клиента свои.</figcaption></figure>
 <div class="facts">
 <div><b>Работает в пилоте</b><span>Закупочная платформа Magic AI, каталог заводов, 28 функций продаж квартир</span></div>

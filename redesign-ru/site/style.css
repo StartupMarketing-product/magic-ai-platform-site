@@ -239,3 +239,7 @@ footer .legal{border-top:1px solid var(--rule-dark);margin-top:48px;padding-top:
   .tbl tr.grp td{border:0;padding:0}
   .tbl td .st{margin-top:6px}
 }
+
+.hdr .wrap>.btn+.btn{margin-left:8px}
+.hero-more{margin-top:14px;font-size:15px}.hero-more a{color:var(--ink-2)}
+@media(max-width:1100px){.hdr-pilot{display:none}}

@@ -20,7 +20,7 @@ def head(title, desc, active):
 <a class="logo" href="index.html" aria-label="Magic AI, на главную"><i></i>Magic AI</a>
 <nav class="nav" id="nav">{nav}</nav>
 <button class="burger" aria-label="Меню" onclick="document.getElementById('nav').classList.toggle('open')">≡</button>
-<a class="btn sm line hdr-pilot" href="pilot.html#join">Пилот</a><a class="btn sm" href="https://commagic.ai/login">Зарегистрироваться</a>
+<a class="btn sm" href="pilot.html#join">Зарегистрироваться</a>
 </div></header><main>'''
 
 FOOT = f'''</main><footer><div class="wrap"><div class="cols">
@@ -66,7 +66,7 @@ def phead(crumb, h, lead, status=None, aside=None):
     return f'<section class="phead"><div class="wrap"><div class="crumbs"><a href="index.html">Главная</a> / {crumb}</div>{body}</div></section>'
 
 def closing(h="Проверьте платформу на своих закупках", p="Пилот идёт на одной категории материалов или одном модуле, на ваших проектах и ваших ценах. Результат считаем на ваших данных.", b2=("Вопросы и ответы","pilot.html#faq")):
-    return f'<section class="closing"><div class="wrap"><h2>{h}</h2><p>{p}</p><div class="row-btns"><a class="btn" href="pilot.html#join">Оставить заявку на пилот</a><a class="btn line" href="{b2[1]}">{b2[0]}</a></div></div></section>'
+    return f'<section class="closing"><div class="wrap"><h2>{h}</h2><p>{p}</p><div class="row-btns"><a class="btn" href="pilot.html#join">Зарегистрироваться</a><a class="btn line" href="{b2[1]}">{b2[0]}</a></div></div></section>'
 
 # ---------- shared blocks ----------
 POOL = '''<div class="pool">
@@ -157,7 +157,7 @@ rows_html = '<div class="rows">' + "".join(f'<a href="{h}"><h3>{t}</h3><p>{d}</p
 index = f'''<section class="hero"><div class="wrap">
 <h1>Международная ИИ экосистема объединяющая всех участников строительного рынка на одной платформе</h1>
 <p class="lead">Закупка материалов, финансовые решения, оптимизация бизнес процессов, логистика, управление строительством и привлечение клиентов в одном окне</p>
-<div class="row-btns"><a class="btn" href="https://commagic.ai/login">Зарегистрироваться</a><a class="btn line" href="pilot.html#join">Оставить заявку на пилот</a></div><p class="hero-more"><a href="#pool">Как работает общий заказ →</a></p>
+<div class="row-btns"><a class="btn" href="pilot.html#join">Зарегистрироваться</a></div><p class="hero-more"><a href="#pool">Как работает общий заказ →</a></p>
 <figure class="hero-photo" style="margin-left:0;margin-right:0"><img src="{P}m2.jpg" alt="Контейнерный порт сверху"><figcaption>Общий заказ едет одной партией от завода до объекта, а документы у каждого клиента свои.</figcaption></figure>
 <div class="facts">
 <div><b>Работает в пилоте</b><span>Закупочная платформа Magic AI, каталог заводов, 28 функций продаж квартир</span></div>
@@ -331,7 +331,7 @@ pil += '''<section id="join" class="white"><div class="wrap">''' + split('<h2>З
 <label>Чем занимается компания<select name="segment"><option>Застройщик</option><option>Генподрядчик или подрядчик</option><option>Ремонт и отделка</option><option>Архитектура и дизайн</option><option>Гостиница, дом для пожилых или производство</option><option>Импорт и дистрибуция</option><option>Другое</option></select></label>
 <label>Сайт компании (необязательно)<input name="website"></label>
 <label class="chk"><input type="checkbox" required> Я согласен(а) на обработку персональных данных в соответствии с политикой конфиденциальности.</label>
-<div><button class="btn" type="submit">Отправить заявку</button></div></form>''', top=True) + '</div></section>'
+<div><button class="btn" type="submit">Зарегистрироваться</button></div></form>''', top=True) + '</div></section>'
 page("pilot.html","Программа пилота — Magic AI","Пилот Magic AI на ваших закупках и ваших ценах.","",pil)
 page("thanks.html","Заявка отправлена — Magic AI","","",'<section class="phead"><div class="wrap"><h1>Заявка отправлена</h1><p class="lead">Спасибо. Менеджер Magic свяжется с вами.</p><div class="row-btns"><a class="btn" href="index.html">На главную</a></div></div></section>')
 

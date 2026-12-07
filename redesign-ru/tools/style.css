@@ -295,7 +295,7 @@ footer{border-top:12px solid var(--accent)}
 .hv-bar .wm em{font-style:normal;color:var(--accent)}
 .hv-chip{margin-left:auto;font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;color:#f3f1ec}
 .hv-title{font-weight:800;font-size:18px;padding:18px 20px 6px}
-.hv-steps{list-style:none;margin:0;padding:4px 14px 8px}
+.hv-steps{list-style:none;margin:0;padding:10px 14px 8px}
 .hv-steps li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:12px 6px;border-bottom:1px solid #e6e2d8}
 .hv-steps li:last-child{border-bottom:0}
 .hv-ic{width:44px;height:44px;border-radius:12px;border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;color:var(--accent)}

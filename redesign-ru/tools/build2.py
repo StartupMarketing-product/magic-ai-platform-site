@@ -226,13 +226,13 @@ SEGS = [("solutions.html#dev","Застройщикам","Ниже расход�
         ("solutions.html#buyers","Покупателям квартир","Кухня, сантехника и плитка по цене общего заказа одной корзиной через застройщика.")]
 rows_html = '<div class="rows">' + "".join(f'<a href="{h}"><h3>{t}</h3><p>{d}</p><span class="arr">→</span></a>' for h,t,d in SEGS) + '</div>'
 
-HV_STEPS = [("radar","ИИ нашёл заводы","Производители под вашу заявку, без импортёров и оптовиков","done"),
-    ("package-check","Объём объединён","Общий заказ с другими компаниями. Чужие имена и цены скрыты, ваши тоже","done"),
+HV_STEPS = [("radar","ИИ нашёл заводы","Производители под вашу заявку","done"),
+    ("package-check","Объём объединён","Общий заказ с другими компаниями","done"),
     ("scale","Сравнение по полной стоимости","Завод, перевозка, страхование и пошлины до вашего объекта","done"),
     ("user-check","Решение за вами","Выберите предложение или откажитесь, если выгоды нет","now")]
 HERO_VIS = ('<div class="hero-visual">'
     f'<div class="hv-photo"><img src="{P}m2.jpg" alt="Контейнерный порт сверху"><span class="hv-chip">Заявка на закупку</span></div>'
-    '<div class="hv-title">Керамогранит, сантехника, двери</div><ol class="hv-steps">'
+    '<ol class="hv-steps">'
     + "".join(f'<li class="{st}"><span class="hv-ic">{n}</span><div><b>{t}</b><span>{d}</span></div>'
               + ('<span class="hv-ok">✓</span>' if st=="done" else '<span class="hv-btn">Выбрать</span>') + '</li>' for n,(i,t,d,st) in enumerate(HV_STEPS,1))
     + '</ol><div class="hv-foot">ИИ находит. <em>Человек решает.</em></div></div>')

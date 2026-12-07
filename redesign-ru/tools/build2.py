@@ -80,7 +80,7 @@ def head(title, desc, active):
 
 FOOT = f'''</main><footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="index.html" aria-label="Magic AI, на главную">{LOGO}</a>
-<p style="margin-top:16px;max-width:330px">Платформа для закупок, финансов, стройки, продаж и сервиса. Работает на собственной ИИ-технологии. Начинаем со строительной отрасли Израиля.</p><p style="max-width:330px">MAGICAI LTD, Израиль</p></div>
+<p style="margin-top:16px;max-width:330px">Платформа для закупок, финансов, стройки, продаж и сервиса. Работает на собственной ИИ-технологии. Начинаем со строительной отрасли Израиля.</p><p style="max-width:330px">MAGICAI LTD<br>ул. Дизенгофф 50, Тель-Авив, 6433222, Израиль</p></div>
 <div><h4>Платформа</h4><a href="procurement.html">Закупки</a><a href="finance.html">Финансы и платежи</a><a href="construction.html">Стройка и процессы</a><a href="ecosystem.html">Экосистема</a><a href="integrations.html">Интеграции</a></div>
 <div><h4>Для кого</h4><a href="solutions.html#dev">Застройщикам</a><a href="solutions.html#contr">Подрядчикам</a><a href="solutions.html#reno">Ремонт и отделка</a><a href="solutions.html#arch">Архитекторам</a><a href="solutions.html#hosp">Компаниям</a><a href="custom.html">Внедрение под процессы</a></div>
 <div><h4>Компания</h4><a href="team.html">О компании</a><a href="partners.html">Партнёрам</a><a href="pilot.html">Программа пилота</a><a href="pilot.html#faq">Вопросы и ответы</a><a href="pilot.html#join">Связаться</a></div>
@@ -215,7 +215,7 @@ TEAM = [("ИР","Илья Розенфельд","Ilya Rosenfeld","Генерал
         ("ИБ","Илана Бистрицки","Ilana Bistritsky","Бизнес-архитектор и консультант по трансформации","Business Architect & Transformation Consultant"),
         ("ТГ","Таль Готтесман","Tal Gottesman, Adv.","Адвокат, магистр права (LL.M.), Тель-Авивский университет","Master of Laws (LL.M.), Tel Aviv University")]
 def team_grid():
-    return '<div class="team">' + "".join(f'<div class="person"><div class="ava" aria-hidden="true">{i}</div><h3>{n}</h3><p class="lat">{l}</p><p class="role">{r}</p></div>' for i,n,l,r,re_ in TEAM) + '</div>'
+    return '<div class="team">' + "".join(f'<div class="person"><div class="ava" aria-hidden="true">{i}</div><h3>{n}</h3><p class="role">{r}</p></div>' for i,n,l,r,re_ in TEAM) + '</div>'
 
 # ---------- index ----------
 SEGS = [("solutions.html#dev","Застройщикам","Ниже расходы на материалы и больше выручки от продаж. Покупатель квартиры остаётся вашим клиентом и после сдачи дома."),
@@ -443,7 +443,7 @@ pil += '''<section id="join" class="white"><div class="wrap">''' + split('<h2>З
 <label>Сайт компании (необязательно)<input name="website"></label>
 <label class="chk"><input type="checkbox" required> Я согласен(а) на обработку персональных данных в соответствии с политикой конфиденциальности.</label>
 <div><button class="btn" type="submit">Зарегистрироваться</button></div></form>''', top=True) + '</div></section>'
-tm = phead("О компании","О компании Magic AI","Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов. MAGICAI LTD, Израиль.")
+tm = phead("О компании","О компании Magic AI","Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов. MAGICAI LTD, ул. Дизенгофф 50, Тель-Авив, 6433222, Израиль.")
 tm += f'<section><div class="wrap"><h2 style="margin-bottom:28px">Руководство</h2>{team_grid()}</div></section>' + closing("Хотите обсудить проект с командой?","Зарегистрируйтесь, и менеджер Magic AI свяжется с вами.",("Вопросы и ответы","pilot.html#faq"))
 page("team.html","О компании — Magic AI","Magic AI — израильская компания, ИИ-решения для строительного рынка. Руководство MAGICAI LTD.","team.html",tm)
 page("pilot.html","Программа пилота — Magic AI","Пилот Magic AI на ваших закупках и ваших ценах.","",pil)

@@ -4,18 +4,18 @@ OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 
 CSS = """
-*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;background:#eef1f6;color:#141a2b;font-size:15px;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;background:#eef1f6;color:#0e1424;font-size:15px;-webkit-font-smoothing:antialiased}
 .app{display:flex;width:1600px;min-height:100%}
 .side{width:265px;background:#111a2e;color:#d6dbe6;padding:22px 18px;flex:none}
 .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;color:#fff;margin:0 0 30px}
-.brand i{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,#5b6cff,#8b5cf6);display:block}
+.brand img{height:34px;width:auto;display:block}.brand em{font-style:normal;color:#EA732D}
 .side h6{font-size:12px;letter-spacing:.09em;color:#7f8aa3;margin:22px 12px 8px;font-weight:600}
 .side a{display:block;padding:11px 12px;border-radius:9px;color:#e4e8f0;font-size:15.5px;text-decoration:none}
 .side a.on{background:#24375c;color:#fff;font-weight:600}
 .main{flex:1;min-width:0}
 .top{height:72px;background:#fff;border-bottom:1px solid #e3e7ee;display:flex;align-items:center;padding:0 32px;gap:14px}
-.crumb{flex:1;color:#7a8396;font-size:15.5px}.crumb b{color:#141a2b}
-.chip{background:#e8eefb;color:#3b4a6b;border-radius:7px;padding:6px 11px;font-size:13.5px}
+.crumb{flex:1;color:#7a8396;font-size:15.5px}.crumb b{color:#0e1424}
+.chip{background:#fdeee4;color:#3b4a6b;border-radius:7px;padding:6px 11px;font-size:13.5px}
 .ex{border:1.5px solid #e9c46a;background:#fff7dc;color:#8a5a00;border-radius:7px;padding:5px 10px;font-size:12.5px;font-weight:700;letter-spacing:.08em}
 .av{width:36px;height:36px;border-radius:50%;background:#cfd6e2;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:#33405c}
 .who{color:#33405c;font-size:15px}
@@ -32,10 +32,10 @@ td{padding:13px 14px;border-bottom:1px solid #edf0f4;font-size:14.5px;vertical-a
 tr:last-child td{border-bottom:0}
 .pill{display:inline-block;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;white-space:nowrap}
 .g{background:#e3f6ea;color:#16803c}.b{background:#e4ecfd;color:#2453c9}.y{background:#fdf1cc;color:#8a5a00}.r{background:#fde4e4;color:#b42318}.s{background:#eef0f4;color:#4b5468}
-.note{background:#f3effd;border:1px solid #ddd3f7;color:#4b3a8c;border-radius:12px;padding:12px 16px;font-size:14.5px}
-.btn{display:inline-block;border-radius:10px;padding:12px 20px;font-weight:700;font-size:15px;border:1px solid #d5dbe5;background:#fff;color:#141a2b;white-space:nowrap}
-.btn.p{background:#2563eb;border-color:#2563eb;color:#fff}.btn.ok{background:#16a34a;border-color:#16a34a;color:#fff}
-.bar{height:9px;border-radius:9px;background:#e7ebf1;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:#2563eb}
+.note{background:#fdf1e8;border:1px solid #ddd3f7;color:#4b3a8c;border-radius:12px;padding:12px 16px;font-size:14.5px}
+.btn{display:inline-block;border-radius:10px;padding:12px 20px;font-weight:700;font-size:15px;border:1px solid #d5dbe5;background:#fff;color:#0e1424;white-space:nowrap}
+.btn.p{background:#EA732D;border-color:#EA732D;color:#fff}.btn.ok{background:#16a34a;border-color:#16a34a;color:#fff}
+.bar{height:9px;border-radius:9px;background:#e7ebf1;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:#EA732D}
 .muted{color:#6b7488}.sm{font-size:13px}
 """
 
@@ -49,7 +49,7 @@ def shell(active, crumb, chip, body):
         if k == "h": nav += f"<h6>{t}</h6>"
         else: nav += f'<a class="{"on" if k == active else ""}">{t}</a>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="app">
-<div class="side"><div class="brand"><i></i>Magic</div>{nav}</div>
+<div class="side"><div class="brand"><img src="data:image/png;base64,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" alt="">MAGIC <em>AI</em></div>{nav}</div>
 <div class="main"><div class="top"><div class="crumb">{crumb}</div><span class="chip">{chip}</span><span class="ex">EXAMPLE</span><span class="av">DD</span><span class="who">Demo Development</span></div>
 <div class="body">{body}</div></div></div></body></html>"""
 
@@ -60,7 +60,7 @@ S["s1-zayavka"] = shell("new", "Procurement / <b>New request</b>", "Magic AI pro
 <div class="grid" style="grid-template-columns:1fr 1fr 1.3fr;margin-bottom:20px">
 <div class="card"><div class="k">Project and delivery site</div><div style="border:1px solid #d5dbe5;border-radius:9px;padding:11px 14px;margin-top:10px">Park Riviera, Building B · Ashdod</div></div>
 <div class="card"><div class="k">Needed on site by</div><div style="border:1px solid #d5dbe5;border-radius:9px;padding:11px 14px;margin-top:10px">15.04.2027</div></div>
-<div class="card" style="border:1.5px dashed #9fb4e6;background:#f5f8ff;display:flex;align-items:center;gap:14px"><span style="font-size:24px">⇪</span><div><b style="font-size:16px">Upload from Excel</b><div class="muted sm">specification_building_B.xlsx · 46 lines recognized</div></div></div></div>
+<div class="card" style="border:1.5px dashed #9fb4e6;background:#fff7f1;display:flex;align-items:center;gap:14px"><span style="font-size:24px">⇪</span><div><b style="font-size:16px">Upload from Excel</b><div class="muted sm">specification_building_B.xlsx · 46 lines recognized</div></div></div></div>
 <div class="tbl"><table><tr><th>#</th><th>Product and specifications</th><th>Quantity</th><th>Your current price</th><th>Magic AI</th></tr>
 <tr><td>1</td><td><b>Porcelain tile</b> 60×60 cm, 9 mm, rectified, R10, matte</td><td>12,000 m²</td><td>₪100 / m²</td><td><span class="pill g">code found</span></td></tr>
 <tr><td>2</td><td><b>Kitchen mixer tap</b> brass, pull-out spout, chrome</td><td>120 pcs</td><td>₪480 / pc</td><td><span class="pill g">code found</span></td></tr>
@@ -73,7 +73,7 @@ S["s1-zayavka"] = shell("new", "Procurement / <b>New request</b>", "Magic AI pro
 def kpi(k, v, n, extra=""):
     return f'<div class="card" {extra}><div class="k">{k}</div><div class="v">{v}</div><div class="n">{n}</div></div>'
 
-def prog(p, c="#2563eb"):
+def prog(p, c="#EA732D"):
     return f'<div class="bar"><i style="width:{p}%;background:{c}"></i></div>'
 
 S["s2-tender"] = shell("my", "Procurement / My requests / <b>Request 0417</b>", "Magic AI procurement platform", f"""
@@ -104,7 +104,7 @@ S["s3-predlozhenie"] = shell("my", "Procurement / My requests / <b>Request 0417 
 <div class="card" style="display:flex;align-items:center;justify-content:center"><span class="btn p" style="padding:15px 26px">Select best on full cost</span></div></div>""")
 
 def step(n, t, d, c):
-    col = {"g":"#16a34a","b":"#2563eb","s":"#c8d0dc"}[c]
+    col = {"g":"#16a34a","b":"#EA732D","s":"#c8d0dc"}[c]
     return f'<div style="text-align:center;flex:1"><div style="width:36px;height:36px;border-radius:50%;background:{col};color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 10px">{n}</div><b style="font-size:15px">{t}</b><div class="muted sm" style="margin-top:4px">{d}</div></div>'
 
 S["s4-sdelka"] = shell("deals", "Procurement / Deals & delivery / <b>Deal MAG-1024</b>", "Magic AI procurement platform", f"""
@@ -163,7 +163,7 @@ S["s7-anomalii"] = shell("anom", "Management / <b>Anomaly center</b>", "Operatin
 <tr><td><span class="pill s">Watch</span></td><td><b>Building C plasterboard: order date passed</b></td><td class="muted">Procurement</td><td><b>900 sheets</b></td><td>Urgent order</td><td><span class="btn" style="padding:8px 14px">Open</span></td></tr></table></div>""")
 
 S["s8-vitrina"] = f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div style="width:1600px">
-<div class="top" style="padding:0 40px"><div class="crumb" style="font-size:22px;color:#141a2b"><b>Demo Development</b> <span class="muted" style="font-weight:400">· Apartment fit-out</span></div><span class="chip">B2C storefront</span><span class="ex">EXAMPLE</span></div>
+<div class="top" style="padding:0 40px"><div class="crumb" style="font-size:22px;color:#0e1424"><b>Demo Development</b> <span class="muted" style="font-weight:400">· Apartment fit-out</span></div><span class="chip">B2C storefront</span><span class="ex">EXAMPLE</span></div>
 <div style="display:grid;grid-template-columns:1fr 575px;gap:28px;padding:30px 40px 60px">
 <div><h1>Your apartment · Park Riviera, Building B, Apt. 27</h1><p class="sub">Everything for the apartment in one basket · goods travel in the developer’s shared factory batch</p>
 <div class="tbl"><table><tr><th style="width:90px"></th><th>Product</th><th>Pooled-order price</th><th>Retail</th><th></th></tr>

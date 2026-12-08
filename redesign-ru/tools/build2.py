@@ -17,10 +17,10 @@ BEN_PH = {
  "Дешевле, чем сейчас на рынке":("a6","Стеллажи склада с товарами"),
  "Нет выгоды, нет покупки":("f8","Калькулятор и расчёты на бумаге"),
  "Видна полная стоимость":("f3","Контейнеровоз в море"),
- "Вся сделка в одном окне":("m3","Менеджер у экранов с данными"),
- "Решения за вами":("team","Команда обсуждает работу за ноутбуками"),
+ "Вся сделка в одном окне":("m1","Рабочий стол с ноутбуком"),
+ "Решения за вами":("f7","Весы на рабочем столе"),
  "Ваши данные закрыты":("enterprise","Серверная комната"),
- "Брак остаётся на заводе":("f2","Цех завода"),
+ "Брак остаётся на заводе":("chain","Стальные трубы на складе"),
  "Лёгкий старт":("pilot","Рукопожатие за столом переговоров"),
  "Цена ниже, чем сейчас":("chain","Стальные трубы на складе"),
  "Меньше времени снабженца":("m1","Рабочий стол с ноутбуком"),
@@ -88,6 +88,7 @@ FOOT = f'''</main><footer><div class="wrap"><div class="cols">
 </div></footer>
 <script>
 document.querySelectorAll('[data-tabs]').forEach(g=>{{const b=g.querySelectorAll('.tab'),p=g.querySelectorAll('.demo-panel');b.forEach((x,i)=>x.onclick=()=>{{b.forEach(y=>y.classList.remove('on'));p.forEach(y=>y.classList.remove('on'));x.classList.add('on');p[i].classList.add('on')}})}});
+document.querySelectorAll('[data-car]').forEach(c=>{{const sl=c.querySelectorAll('.hc-slide'),d=c.querySelectorAll('.hc-dots span');let i=0,h=false;c.onmouseenter=()=>h=true;c.onmouseleave=()=>h=false;setInterval(()=>{{if(h||document.hidden)return;sl[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');d[i].classList.add('on')}},2000)}});
 </script></body></html>'''
 
 def page(fn, title, desc, active, body):
@@ -230,13 +231,19 @@ HV_STEPS = [("radar","ИИ нашёл заводы","Производители 
     ("package-check","Объём объединён","Общий заказ с другими компаниями","done"),
     ("scale","Сравнение по полной стоимости","Завод, перевозка, страхование и пошлины до вашего объекта","done"),
     ("user-check","Решение за вами","Выберите предложение или откажитесь, если выгоды нет","now")]
-HERO_PEOPLE = [("a2","hp-a","Подрядчики","Строитель в каске на стройке"),
-    ("a3","hp-b","Застройщики","Руководитель компании за ноутбуком"),
-    ("m7","hp-c","Ремонт и отделка","Мастер проверяет окно в новой квартире"),
-    ("a4","hp-d","Покупатели квартир","Семья в новой квартире среди коробок")]
-HERO_VIS = ('<div class="hero-visual hero-people"><div class="hp-grid">'
-    + "".join(f'<figure class="{c}"><img src="{P}{ph}.jpg" alt="{alt}"><figcaption>{t}</figcaption></figure>' for ph,c,t,alt in HERO_PEOPLE)
-    + '</div><div class="hv-foot">Все участники рынка. <em>Одна платформа.</em></div></div>')
+HERO_CAR = [("a3","Застройщики","Руководитель компании-застройщика за ноутбуком"),
+    ("a2","Подрядчики","Строитель в каске на стройке"),
+    ("m7","Ремонт и отделка","Мастер проверяет окно в новой квартире"),
+    ("a1","Архитекторы и дизайнеры","Архитекторы обсуждают чертежи"),
+    ("team","Компании","Сотрудники компании за ноутбуками"),
+    ("a4","Покупатели квартир","Семья в новой квартире среди коробок"),
+    ("f6","Владельцы домов","Пара держит ключи от дома"),
+    ("f2","Заводы и бренды","Цех завода"),
+    ("m5","Банки и ипотека","Передача ключей после сделки"),
+    ("m3","Технологические партнёры","Специалист у экранов с данными")]
+HERO_VIS = ('<div class="hero-car" data-car aria-roledescription="карусель" aria-label="Клиенты и партнёры Magic AI">'
+    + "".join(f'<figure class="hc-slide{" on" if i==0 else ""}"><img src="{P}{ph}.jpg" alt="{alt}"{"" if i==0 else " loading=\"lazy\""}><figcaption>{t}</figcaption></figure>' for i,(ph,t,alt) in enumerate(HERO_CAR))
+    + '<div class="hc-dots" aria-hidden="true">' + "".join(f'<span{" class=on" if i==0 else ""}></span>' for i in range(len(HERO_CAR))) + '</div></div>')
 
 # ecosystem diagram
 import math as _m

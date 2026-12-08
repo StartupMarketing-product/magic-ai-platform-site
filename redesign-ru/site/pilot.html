@@ -35,4 +35,5 @@
 </div></footer>
 <script>
 document.querySelectorAll('[data-tabs]').forEach(g=>{const b=g.querySelectorAll('.tab'),p=g.querySelectorAll('.demo-panel');b.forEach((x,i)=>x.onclick=()=>{b.forEach(y=>y.classList.remove('on'));p.forEach(y=>y.classList.remove('on'));x.classList.add('on');p[i].classList.add('on')})});
+document.querySelectorAll('[data-car]').forEach(c=>{const sl=c.querySelectorAll('.hc-slide'),d=c.querySelectorAll('.hc-dots span');let i=0,h=false;c.onmouseenter=()=>h=true;c.onmouseleave=()=>h=false;setInterval(()=>{if(h||document.hidden)return;sl[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');d[i].classList.add('on')},2000)});
 </script></body></html>

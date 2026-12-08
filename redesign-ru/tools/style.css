@@ -355,3 +355,14 @@ footer{border-top:12px solid var(--accent)}
 .eco-segs span{color:var(--ink-2);font-size:15px;line-height:1.45}
 @media (max-width:900px){.eco-grid{grid-template-columns:1fr;gap:36px}.eco-segs{grid-template-columns:1fr 1fr}.eco-segs>div{padding-left:0!important;border-left:0!important;padding-right:14px}}
 @media (max-width:560px){.eco-segs{grid-template-columns:1fr}}
+/* hero carousel */
+.hero-car{position:relative;aspect-ratio:4/5;max-height:600px;width:100%;overflow:hidden;border-radius:18px;background:#e6e2d8}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .6s ease}
+.hc-slide.on{opacity:1}
+.hc-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.hc-slide figcaption{position:absolute;left:20px;bottom:44px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;border-radius:999px;padding:8px 16px}
+.hc-dots{position:absolute;left:20px;bottom:20px;display:flex;gap:6px}
+.hc-dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55)}
+.hc-dots span.on{background:var(--accent);width:22px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){.hc-slide{transition:none}}
+@media (max-width:900px){.hero-car{aspect-ratio:4/3}}

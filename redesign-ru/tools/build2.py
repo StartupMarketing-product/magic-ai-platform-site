@@ -304,6 +304,7 @@ ECO_SEGS = [("Застройщики","Ниже расходы на матери
  ("Архитекторы и дизайнеры","Цена и срок завода уже на этапе проекта"),
  ("Компании","Мебель и расходные материалы через тендер среди заводов"),
  ("Покупатели квартир","Кухня, сантехника и плитка одной корзиной")]
+PILOT_IC = ["package-check","landmark","credit-card","badge-percent"]
 PILOT_TERMS = ["Оплата после получения заказа","Magic AI финансирует часть стоимости закупки","Рассрочка через финансовых партнёров","Первый год без абонентской платы"]
 def eco_block():
     flow="".join(f'<li><span class="n">{i+1:02d}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i,(t,d) in enumerate(ECO_FLOW))
@@ -311,13 +312,13 @@ def eco_block():
     return (f'<div class="eco-grid"><div class="eco-fig">{eco_svg()}<p class="eco-legend"><span class="lg-c"></span>Клиенты <span class="lg-s"></span>Заводы и банки</p></div>'
             f'<div><ol class="eco-flow">{flow}</ol><p class="eco-note">Все 107 функций экосистемы работают на одних данных. Выгода считается один раз, решения принимает человек, а ваши данные закрыты от других участников.</p></div></div>'
             f'<h3 class="eco-sh">Что получает каждый участник</h3><div class="eco-segs">{segs}</div>'
-            f'<div class="eco-pilot"><b>Дополнительные выгоды для участников пилота</b><ul>{"".join(f"<li>{x}</li>" for x in PILOT_TERMS)}</ul><a class="link" href="pilot.html">Программа пилота</a></div>')
+            f'<div class="eco-pilot"><div class="ep-head"><h3>Дополнительные выгоды для участников пилота</h3><div class="ep-act"><a class="btn" href="pilot.html#join">Зарегистрироваться</a><a class="link" href="pilot.html">Программа пилота</a></div></div><ul class="ep-grid">{"".join(f'<li><span class="ep-ic">{ic(PILOT_IC[i])}</span><span class="ep-n">{i+1:02d}</span><p>{x}</p></li>' for i,x in enumerate(PILOT_TERMS))}</ul></div>')
 
 index = f'''<section class="hero"><div class="wrap">
 <div class="hero-grid"><div>
 <h1>Международная ИИ экосистема объединяющая всех участников строительного рынка на одной платформе</h1>
 <p class="lead">Закупка материалов, финансовые решения, оптимизация бизнес процессов, логистика, управление строительством и привлечение клиентов в одном окне</p>
-<div class="row-btns"><a class="btn" href="pilot.html#join">Зарегистрироваться</a></div><p class="hero-more"><a href="#pool">Как работает общий заказ →</a></p>
+<div class="row-btns"><a class="btn" href="pilot.html#join">Зарегистрироваться</a></div>
 </div>{HERO_VIS}</div>
 </div></section>
 

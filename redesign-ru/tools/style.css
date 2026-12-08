@@ -367,10 +367,19 @@ footer{border-top:12px solid var(--accent)}
 @media (prefers-reduced-motion:reduce){.hc-slide{transition:none}}
 @media (max-width:900px){.hero-car{aspect-ratio:4/3}}
 .hero-car{cursor:pointer}
-.eco-pilot{margin-top:40px;padding:22px 26px;background:var(--ink);color:#f3f1ec;border-radius:14px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
-.eco-pilot b{font-size:18px}
-.eco-pilot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px}
-.eco-pilot li{border:1px solid rgba(243,241,236,.3);border-radius:999px;padding:6px 14px;font-size:15px}
+.eco-pilot{margin-top:48px;padding:40px 44px;background:var(--ink);color:#f3f1ec;border-radius:18px;position:relative;overflow:hidden}
+.eco-pilot::after{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(234,115,45,.28),rgba(234,115,45,0) 70%);pointer-events:none}
+.ep-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative;z-index:1}
+.ep-head h3{margin:0;font-size:28px;line-height:1.2;font-weight:700;color:#f3f1ec;max-width:560px}
+.ep-act{display:flex;align-items:center;gap:22px}
 .eco-pilot .link{color:#f3f1ec;white-space:nowrap}
+.ep-grid{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:1}
+.ep-grid li{background:rgba(243,241,236,.05);border:1px solid rgba(243,241,236,.14);border-radius:14px;padding:22px 20px 24px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,background .2s}
+.ep-grid li:hover{border-color:rgba(234,115,45,.6);background:rgba(243,241,236,.08)}
+.ep-ic{width:48px;height:48px;border-radius:12px;background:var(--orange,#EA732D);display:flex;align-items:center;justify-content:center;color:#fff}
+.ep-ic svg{width:24px;height:24px}
+.ep-n{font-size:13px;letter-spacing:.08em;color:rgba(243,241,236,.5);font-weight:600}
+.ep-grid p{margin:0;font-size:17px;line-height:1.4;font-weight:600;color:#f3f1ec}
 .eco-fig{position:sticky;top:100px}
-@media (max-width:900px){.eco-pilot{grid-template-columns:1fr}.eco-fig{position:static}}
+@media (max-width:900px){.eco-fig{position:static}.ep-grid{grid-template-columns:repeat(2,1fr)}.eco-pilot{padding:30px 24px}.ep-head h3{font-size:23px}}
+@media (max-width:520px){.ep-grid{grid-template-columns:1fr}.ep-act{flex-wrap:wrap}}

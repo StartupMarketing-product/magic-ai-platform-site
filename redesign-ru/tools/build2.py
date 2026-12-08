@@ -88,7 +88,7 @@ FOOT = f'''</main><footer><div class="wrap"><div class="cols">
 </div></footer>
 <script>
 document.querySelectorAll('[data-tabs]').forEach(g=>{{const b=g.querySelectorAll('.tab'),p=g.querySelectorAll('.demo-panel');b.forEach((x,i)=>x.onclick=()=>{{b.forEach(y=>y.classList.remove('on'));p.forEach(y=>y.classList.remove('on'));x.classList.add('on');p[i].classList.add('on')}})}});
-document.querySelectorAll('[data-car]').forEach(c=>{{const sl=c.querySelectorAll('.hc-slide'),d=c.querySelectorAll('.hc-dots span');let i=0,h=false;c.onmouseenter=()=>h=true;c.onmouseleave=()=>h=false;setInterval(()=>{{if(h||document.hidden)return;sl[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');d[i].classList.add('on')}},2000)}});
+document.querySelectorAll('[data-car]').forEach(c=>{{const sl=c.querySelectorAll('.hc-slide'),d=c.querySelectorAll('.hc-dots span');let i=0,t;const go=()=>{{sl[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on');d[i].classList.add('on')}};const run=()=>{{clearInterval(t);t=setInterval(()=>{{if(!document.hidden)go()}},2000)}};c.onclick=()=>{{go();run()}};run()}});
 </script></body></html>'''
 
 def page(fn, title, desc, active, body):
@@ -232,8 +232,8 @@ HV_STEPS = [("radar","ИИ нашёл заводы","Производители 
     ("scale","Сравнение по полной стоимости","Завод, перевозка, страхование и пошлины до вашего объекта","done"),
     ("user-check","Решение за вами","Выберите предложение или откажитесь, если выгоды нет","now")]
 HERO_CAR = [("a3","Застройщики","Руководитель компании-застройщика за ноутбуком"),
-    ("a2","Подрядчики","Строитель в каске на стройке"),
-    ("m7","Ремонт и отделка","Мастер проверяет окно в новой квартире"),
+    ("m7","Подрядчики","Строитель в каске и жилете на объекте"),
+    ("kitchen","Ремонт и отделка","Кухня после ремонта"),
     ("a1","Архитекторы и дизайнеры","Архитекторы обсуждают чертежи"),
     ("team","Компании","Сотрудники компании за ноутбуками"),
     ("a4","Покупатели квартир","Семья в новой квартире среди коробок"),

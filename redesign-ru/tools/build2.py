@@ -311,7 +311,7 @@ def eco_block():
     return (f'<div class="eco-grid"><div class="eco-fig">{eco_svg()}<p class="eco-legend"><span class="lg-c"></span>Клиенты <span class="lg-s"></span>Заводы и банки</p></div>'
             f'<div><ol class="eco-flow">{flow}</ol><p class="eco-note">Все 107 функций экосистемы работают на одних данных. Выгода считается один раз, решения принимает человек, а ваши данные закрыты от других участников.</p></div></div>'
             f'<h3 class="eco-sh">Что получает каждый участник</h3><div class="eco-segs">{segs}</div>'
-            f'<div class="eco-pilot"><b>Условия для участников пилота</b><ul>{"".join(f"<li>{x}</li>" for x in PILOT_TERMS)}</ul><a class="link" href="pilot.html">Программа пилота</a></div>')
+            f'<div class="eco-pilot"><b>Дополнительные выгоды для участников пилота</b><ul>{"".join(f"<li>{x}</li>" for x in PILOT_TERMS)}</ul><a class="link" href="pilot.html">Программа пилота</a></div>')
 
 index = f'''<section class="hero"><div class="wrap">
 <div class="hero-grid"><div>
@@ -509,7 +509,7 @@ pil += '''<section><div class="wrap"><div class="rules" style="margin-top:0">
 <div><span class="n">02</span><h3>Что вы получаете</h3><p>Результат, измеренный на ваших данных, настроенный процесс и план полного подключения.</p></div>
 <div><span class="n">03</span><h3>Зачем быть первыми</h3><p>Условия первого партнёра, влияние на то, как развивается продукт, и приоритет при подключении следующих модулей.</p></div>
 </div></div></section>'''
-pil += '<section class="white"><div class="wrap">'+sec_head("Условия","Условия для участников пилота")+'<div class="steps">'+"".join(f'<div><span class="n">{i+1:02d}</span><b>{t}</b></div>' for i,t in enumerate(PILOT_TERMS))+'</div></div></section>'
+pil += '<section class="white"><div class="wrap">'+sec_head("Выгоды","Дополнительные выгоды для участников пилота")+'<div class="steps">'+"".join(f'<div><span class="n">{i+1:02d}</span><b>{t}</b></div>' for i,t in enumerate(PILOT_TERMS))+'</div></div></section>'
 pil += '<section class="dark"><div class="wrap">'+sec_head("Правила","Что не меняется ни в одном модуле")+PRINCIPLES+'</div></section>'
 pil += '<section id="faq"><div class="wrap" style="max-width:900px"><h2 style="margin-bottom:28px">Вопросы и ответы</h2>' + "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in FAQ) + '</div></section>'
 pil += '''<section id="join" class="white"><div class="wrap">''' + split('<h2>Заявка на пилот</h2><p class="lead" style="margin-top:16px">Оставьте контакты. Менеджер Magic свяжется с вами и расскажет, как может выглядеть пилот в вашей компании.</p>', '''<form class="form" name="pilot" method="POST" data-netlify="true" netlify-honeypot="bot" action="thanks.html">

@@ -214,7 +214,7 @@ TEAM = [("ИР","Илья Розенфельд","Ilya Rosenfeld","Генерал
         ("ОЛ","Олег Лебедев","Oleg Lebedev","Директор по маркетингу","Chief Marketing Officer"),
         ("ВХ","Владислав Хмельницкий","Vladislav Khmelnitskiy","Директор по развитию бизнеса","Director Business Development"),
         ("ИБ","Илана Бистрицки","Ilana Bistritsky","Бизнес-архитектор и консультант по трансформации","Business Architect & Transformation Consultant"),
-        ("ТГ","Таль Готтесман","Tal Gottesman, Adv.","Адвокат, магистр права (LL.M.), Тель-Авивский университет","Master of Laws (LL.M.), Tel Aviv University")]
+        ("ТГ","Таль Готтесман","Tal Gottesman, Adv.","Адвокат, магистр права (LL.M.), юридический советник","Master of Laws (LL.M.), Tel Aviv University")]
 def team_grid():
     return '<div class="team">' + "".join(f'<div class="person"><div class="ava" aria-hidden="true">{i}</div><h3>{n}</h3><p class="role">{r}</p></div>' for i,n,l,r,re_ in TEAM) + '</div>'
 

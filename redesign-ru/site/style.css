@@ -193,7 +193,7 @@ footer .logo .wm{color:#fff}
 footer .legal{border-top:1px solid var(--rule-dark);margin-top:48px;padding-top:20px;font-size:13px;line-height:1.6;color:#82878a}
 
 /* responsive */
-@media (max-width:1300px){
+@media (max-width:1360px){
   .nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);flex-direction:column;padding:8px 32px 20px;border-bottom:1px solid var(--rule)}
   .nav.open{display:flex}
   .burger{display:block;margin-left:0;order:3}

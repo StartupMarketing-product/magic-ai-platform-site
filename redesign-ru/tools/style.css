@@ -330,10 +330,10 @@ footer{border-top:12px solid var(--accent)}
 .hp-a img{object-position:50% 30%}.hp-d img{object-position:40% 50%}
 @media (max-width:420px){.hp-grid{grid-template-rows:repeat(3,96px)}.hp-grid figcaption{font-size:11px;padding:4px 9px}}
 /* ecosystem */
-.eco-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.eco-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
 .eco-svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}
 .eco-out{font:600 14.5px var(--sans);letter-spacing:.02em}
-.eco-in{font:700 14px var(--sans);fill:var(--ink)}
+.eco-in{font:700 13px var(--sans);fill:var(--ink)}
 .eco-ic{color:var(--accent)}
 .eco-wm{font:800 23px var(--sans);fill:var(--ink);letter-spacing:.02em}
 .eco-sub{font:500 13px var(--sans);fill:var(--ink-3)}
@@ -367,3 +367,10 @@ footer{border-top:12px solid var(--accent)}
 @media (prefers-reduced-motion:reduce){.hc-slide{transition:none}}
 @media (max-width:900px){.hero-car{aspect-ratio:4/3}}
 .hero-car{cursor:pointer}
+.eco-pilot{margin-top:40px;padding:22px 26px;background:var(--ink);color:#f3f1ec;border-radius:14px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.eco-pilot b{font-size:18px}
+.eco-pilot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px}
+.eco-pilot li{border:1px solid rgba(243,241,236,.3);border-radius:999px;padding:6px 14px;font-size:15px}
+.eco-pilot .link{color:#f3f1ec;white-space:nowrap}
+.eco-fig{position:sticky;top:100px}
+@media (max-width:900px){.eco-pilot{grid-template-columns:1fr}.eco-fig{position:static}}

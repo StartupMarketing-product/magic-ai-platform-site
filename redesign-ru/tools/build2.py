@@ -271,7 +271,7 @@ def eco_svg():
         a=-90+72*k+36; x1,y1=_pt(112,a); x2,y2=_pt(220,a)
         o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#d8d3c9" stroke-width="1.5"/>')
     for k,(icn,t) in enumerate(ECO_IN):
-        a=-90+72*k; x,y=_pt(178,a)
+        a=-90+72*k; x,y=_pt(170,a)
         svg=ic(icn).replace('width="26" height="26"',f'x="{x-14:.1f}" y="{y-30:.1f}" width="28" height="28"',1)
         o.append(f'<g class="eco-ic">{svg}</g>')
         if " и " in t:

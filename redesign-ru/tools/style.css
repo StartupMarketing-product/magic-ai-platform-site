@@ -333,7 +333,7 @@ footer{border-top:12px solid var(--accent)}
 .eco-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .eco-svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}
 .eco-out{font:600 14.5px var(--sans);letter-spacing:.02em}
-.eco-in{font:700 15px var(--sans);fill:var(--ink)}
+.eco-in{font:700 14px var(--sans);fill:var(--ink)}
 .eco-ic{color:var(--accent)}
 .eco-wm{font:800 23px var(--sans);fill:var(--ink);letter-spacing:.02em}
 .eco-sub{font:500 13px var(--sans);fill:var(--ink-3)}

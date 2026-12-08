@@ -18,7 +18,7 @@ BEN_PH = {
  "Нет выгоды, нет покупки":("f8","Калькулятор и расчёты на бумаге"),
  "Видна полная стоимость":("f3","Контейнеровоз в море"),
  "Вся сделка в одном окне":("m3","Менеджер у экранов с данными"),
- "Решения за вами":("a3","Специалист работает за ноутбуком"),
+ "Решения за вами":("team","Команда обсуждает работу за ноутбуками"),
  "Ваши данные закрыты":("enterprise","Серверная комната"),
  "Брак остаётся на заводе":("f2","Цех завода"),
  "Лёгкий старт":("pilot","Рукопожатие за столом переговоров"),
@@ -230,12 +230,78 @@ HV_STEPS = [("radar","ИИ нашёл заводы","Производители 
     ("package-check","Объём объединён","Общий заказ с другими компаниями","done"),
     ("scale","Сравнение по полной стоимости","Завод, перевозка, страхование и пошлины до вашего объекта","done"),
     ("user-check","Решение за вами","Выберите предложение или откажитесь, если выгоды нет","now")]
-HERO_VIS = ('<div class="hero-visual">'
-    f'<div class="hv-photo"><img src="{P}m2.jpg" alt="Контейнерный порт сверху"><span class="hv-chip">Заявка на закупку</span></div>'
-    '<ol class="hv-steps">'
-    + "".join(f'<li class="{st}"><span class="hv-ic">{n}</span><div><b>{t}</b><span>{d}</span></div>'
-              + ('<span class="hv-ok">✓</span>' if st=="done" else '<span class="hv-btn">Выбрать</span>') + '</li>' for n,(i,t,d,st) in enumerate(HV_STEPS,1))
-    + '</ol><div class="hv-foot">ИИ находит. <em>Человек решает.</em></div></div>')
+HERO_PEOPLE = [("a2","hp-a","Подрядчики","Строитель в каске на стройке"),
+    ("a3","hp-b","Застройщики","Руководитель компании за ноутбуком"),
+    ("m7","hp-c","Ремонт и отделка","Мастер проверяет окно в новой квартире"),
+    ("a4","hp-d","Покупатели квартир","Семья в новой квартире среди коробок")]
+HERO_VIS = ('<div class="hero-visual hero-people"><div class="hp-grid">'
+    + "".join(f'<figure class="{c}"><img src="{P}{ph}.jpg" alt="{alt}"><figcaption>{t}</figcaption></figure>' for ph,c,t,alt in HERO_PEOPLE)
+    + '</div><div class="hv-foot">Все участники рынка. <em>Одна платформа.</em></div></div>')
+
+# ecosystem diagram
+import math as _m
+def _pt(r,a):
+    return (320+r*_m.cos(_m.radians(a)), 320+r*_m.sin(_m.radians(a)))
+def _arc(r,a1,a2,sweep):
+    x1,y1=_pt(r,a1); x2,y2=_pt(r,a2)
+    return f"M{x1:.1f},{y1:.1f} A{r},{r} 0 0 {sweep} {x2:.1f},{y2:.1f}"
+ECO_OUT = [("Застройщики",0),("Подрядчики",0),("Заводы",1),("Ремонт и отделка",0),
+           ("Покупатели квартир",0),("Компании",0),("Банки",1),("Архитекторы и дизайнеры",0)]
+ECO_IN = [("package-check","Закупки"),("landmark","Финансы"),("hard-hat","Стройка"),
+          ("phone-call","Продажи и сервис"),("store","Маркетплейсы")]
+def eco_svg():
+    o=['<svg class="eco-svg" viewBox="0 0 640 640" role="img" aria-labelledby="eco-t"><title id="eco-t">Схема экосистемы Magic AI: в центре платформа, вокруг пять модулей, снаружи участники рынка</title><defs>']
+    paths=[]
+    for k,(t,sup) in enumerate(ECO_OUT):
+        a=-90+45*k
+        bottom=_m.sin(_m.radians(a))>0.01
+        if bottom: d=_arc(267,a+22,a-22,0)
+        else: d=_arc(255,a-22,a+22,1)
+        o.append(f'<path id="eco-p{k}" d="{d}"/>')
+    o.append('</defs>')
+    o.append('<circle cx="320" cy="320" r="300" fill="#0e1424"/>')
+    o.append('<circle cx="320" cy="320" r="222" fill="#fff"/>')
+    for k in range(8):
+        a=-90+45*k+22.5; x1,y1=_pt(224,a); x2,y2=_pt(300,a)
+        o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#f3f1ec" stroke-opacity=".25" stroke-width="1.5"/>')
+    for k,(t,sup) in enumerate(ECO_OUT):
+        col="#EA732D" if sup else "#f3f1ec"
+        o.append(f'<text class="eco-out" fill="{col}"><textPath href="#eco-p{k}" startOffset="50%" text-anchor="middle">{t}</textPath></text>')
+    for k in range(5):
+        a=-90+72*k+36; x1,y1=_pt(112,a); x2,y2=_pt(220,a)
+        o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#d8d3c9" stroke-width="1.5"/>')
+    for k,(icn,t) in enumerate(ECO_IN):
+        a=-90+72*k; x,y=_pt(178,a)
+        svg=ic(icn).replace('width="26" height="26"',f'x="{x-14:.1f}" y="{y-30:.1f}" width="28" height="28"',1)
+        o.append(f'<g class="eco-ic">{svg}</g>')
+        if " и " in t:
+            a1,b1=t.split(" и ",1)
+            o.append(f'<text class="eco-in" x="{x:.1f}" y="{y+13:.1f}" text-anchor="middle">{a1} и</text><text class="eco-in" x="{x:.1f}" y="{y+31:.1f}" text-anchor="middle">{b1}</text>')
+        else:
+            o.append(f'<text class="eco-in" x="{x:.1f}" y="{y+16:.1f}" text-anchor="middle">{t}</text>')
+    o.append('<circle cx="320" cy="320" r="108" fill="#f3f1ec" stroke="#EA732D" stroke-width="4"/>')
+    o.append('<image href="img/logo.png" x="280" y="258" width="80" height="62"/>')
+    o.append('<text class="eco-wm" x="320" y="350" text-anchor="middle">MAGIC <tspan fill="#EA732D">AI</tspan></text>')
+    o.append('<text class="eco-sub" x="320" y="372" text-anchor="middle">одна платформа</text>')
+    o.append('</svg>')
+    return "".join(o)
+
+ECO_FLOW = [("Закупки","Заявки разных компаний складываются в общий заказ. Групповая закупка и тендер среди заводов значительно снижают цену закупки. Вы видите полную стоимость до объекта, а партию проверяют на заводе до отгрузки."),
+ ("Финансы","Банки предлагают финансирование сделки, платежи проверяются до отправки, переводы заводу быстрее и дешевле. Деньги идут между клиентом, банком и заводом, не через Magic."),
+ ("Стройка","Материал приезжает к нужному этапу стройки. Подрядчику платят за подтверждённый объём, а Центр контроля показывает ошибки до того, как они стоят денег."),
+ ("Продажи и сервис","Застройщик продаёт квартиры, и ни одно обращение не теряется. Покупатель обставляет квартиру через B2C Marketplace по цене общего заказа и заказывает ремонт через B2C Homeservice.")]
+ECO_SEGS = [("Застройщики","Ниже расходы на материалы и больше выручки от продаж"),
+ ("Подрядчики","Заводская цена и материал точно к этапу работ"),
+ ("Ремонт и отделка","Комплекты по цене общего заказа и меньше переделок"),
+ ("Архитекторы и дизайнеры","Цена и срок завода уже на этапе проекта"),
+ ("Компании","Мебель и расходные материалы через тендер среди заводов"),
+ ("Покупатели квартир","Кухня, сантехника и плитка одной корзиной")]
+def eco_block():
+    flow="".join(f'<li><span class="n">{i+1:02d}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i,(t,d) in enumerate(ECO_FLOW))
+    segs="".join(f'<div><b>{t}</b><span>{d}</span></div>' for t,d in ECO_SEGS)
+    return (f'<div class="eco-grid"><div class="eco-fig">{eco_svg()}<p class="eco-legend"><span class="lg-c"></span>Клиенты <span class="lg-s"></span>Заводы и банки</p></div>'
+            f'<div><ol class="eco-flow">{flow}</ol><p class="eco-note">Все модули работают на одних данных. Выгода считается один раз, решения принимает человек, а ваши данные закрыты от других участников.</p></div></div>'
+            f'<h3 class="eco-sh">Что получает каждый участник</h3><div class="eco-segs">{segs}</div>')
 
 index = f'''<section class="hero"><div class="wrap">
 <div class="hero-grid"><div>
@@ -249,33 +315,36 @@ index = f'''<section class="hero"><div class="wrap">
 <div><b>Правила</b><span>Решает человек. Деньги клиента не проходят через Magic. Регистрация бесплатна</span></div>
 </div></div></section>
 
-<section id="benefit" class="white"><div class="wrap">{sec_head("01 / Выгода","Что получает ваша компания","В результате групповой закупки цены ниже минимальной цены на рынке. Для крупных заказов примерно на 10%.")}
+<section id="eco" class="white"><div class="wrap">{sec_head("01 / Экосистема","Как работает экосистема Magic AI","Magic AI объединяет всех участников строительного рынка: тех, кто строит, покупает, производит и финансирует. Каждый работает в своём кабинете, а заказы, деньги и документы проходят через одну платформу.")}
+{eco_block()}</div></section>
+
+<section id="benefit"><div class="wrap">{sec_head("02 / Выгода","Что получает ваша компания","В результате групповой закупки цены ниже минимальной цены на рынке. Для крупных заказов примерно на 10%.")}
 {benefits(CLIENT_BEN, 4)}</div></section>
 
-<section id="pool">
-<div class="wrap">{sec_head("02 / Общий заказ","Групповая закупка и тендер снижают цену","Групповая закупка и тендер среди заводов значительно снижают цену закупки. Общий заказ складывает объёмы нескольких компаний, и каждая остаётся отдельным покупателем.")}
+<section id="pool" class="white">
+<div class="wrap">{sec_head("03 / Общий заказ","Групповая закупка и тендер снижают цену","Групповая закупка и тендер среди заводов значительно снижают цену закупки. Общий заказ складывает объёмы нескольких компаний, и каждая остаётся отдельным покупателем.")}
 {POOL}
 {RULES3}
 </div></section>
 
-<section><div class="wrap">{sec_head("03 / Путь заказа","Девять шагов от заявки до приёмки","Поиск заводов, рассылку, сравнение и проверку документов делает программа. Любой шаг можно перевести в режим, где нужно подтверждение человека.")}
+<section><div class="wrap">{sec_head("04 / Путь заказа","Девять шагов от заявки до приёмки","Поиск заводов, рассылку, сравнение и проверку документов делает программа. Любой шаг можно перевести в режим, где нужно подтверждение человека.")}
 {steps_html}
 <p style="margin-top:28px"><a class="link" href="procurement.html">Подробнее о закупках</a></p></div></section>
 
-<section id="demo" class="white"><div class="wrap">{sec_head("04 / Как это выглядит","Закупка в кабинете клиента")}
+<section id="demo" class="white"><div class="wrap">{sec_head("05 / Как это выглядит","Закупка в кабинете клиента")}
 {demo_html()}</div></section>
 
-<section><div class="wrap">{sec_head("05 / Модули","Выгода каждого модуля","Каждый модуль решает свою задачу клиента. Подключайте те, что нужны вашей компании.")}
+<section><div class="wrap">{sec_head("06 / Модули","Выгода каждого модуля","Каждый модуль решает свою задачу клиента. Подключайте те, что нужны вашей компании.")}
 {status_table()}</div></section>
 
-<section class="dark"><div class="wrap">{sec_head("06 / Правила","ИИ находит. Человек решает.")}
+<section class="dark"><div class="wrap">{sec_head("07 / Правила","ИИ находит. Человек решает.")}
 {PRINCIPLES}</div></section>
 
-<section><div class="wrap">{sec_head("07 / Для кого","Своя выгода для каждого")}
+<section><div class="wrap">{sec_head("08 / Для кого","Своя выгода для каждого")}
 {rows_html}</div></section>
 
-<section class="white"><div class="wrap">{split(f'<div class="sec-no" style="display:inline-block;margin-bottom:18px">08 / Внедрение</div><h2>Функции продаж и сервиса внутри ваших систем</h2><p class="lead" style="margin-top:16px">Для застройщиков, которым мало стандартных модулей. Функции продаж квартир и сервиса жильцов подключаются к вашей телефонии, WhatsApp, CRM и учёту. Ваша выгода: больше выручки от продаж, а покупатель остаётся вашим клиентом и после сдачи дома.</p><p style="margin-top:20px"><a class="link" href="custom.html">Как проходит внедрение</a></p>', fig("s9-obrashcheniya","Лента обращений покупателей"))}</div></section>
-<section><div class="wrap">{sec_head("09 / О компании","Кто ведёт Magic AI","Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов.")}
+<section class="white"><div class="wrap">{split(f'<div class="sec-no" style="display:inline-block;margin-bottom:18px">09 / Внедрение</div><h2>Функции продаж и сервиса внутри ваших систем</h2><p class="lead" style="margin-top:16px">Для застройщиков, которым мало стандартных модулей. Функции продаж квартир и сервиса жильцов подключаются к вашей телефонии, WhatsApp, CRM и учёту. Ваша выгода: больше выручки от продаж, а покупатель остаётся вашим клиентом и после сдачи дома.</p><p style="margin-top:20px"><a class="link" href="custom.html">Как проходит внедрение</a></p>', fig("s9-obrashcheniya","Лента обращений покупателей"))}</div></section>
+<section><div class="wrap">{sec_head("10 / О компании","Кто ведёт Magic AI","Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов.")}
 {team_grid()}
 <p style="margin-top:28px"><a class="link" href="team.html">О компании</a></p></div></section>
 {closing()}'''

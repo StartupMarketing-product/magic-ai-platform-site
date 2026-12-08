@@ -371,6 +371,7 @@ footer{border-top:12px solid var(--accent)}
 .eco-pilot::after{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(234,115,45,.28),rgba(234,115,45,0) 70%);pointer-events:none}
 .ep-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative;z-index:1}
 .ep-head h3{margin:0;font-size:28px;line-height:1.2;font-weight:700;color:#f3f1ec;max-width:560px}
+.ep-head>div:first-child{flex:1 1 420px;min-width:0}
 .ep-act{display:flex;align-items:center;gap:22px}
 .eco-pilot .link{color:#f3f1ec;white-space:nowrap}
 .ep-grid{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:1}
@@ -380,6 +381,15 @@ footer{border-top:12px solid var(--accent)}
 .ep-ic svg{width:24px;height:24px}
 .ep-n{font-size:13px;letter-spacing:.08em;color:rgba(243,241,236,.5);font-weight:600}
 .ep-grid p{margin:0;font-size:17px;line-height:1.4;font-weight:600;color:#f3f1ec}
+.ep-lead{margin:12px 0 0;max-width:620px;font-size:17px;line-height:1.5;color:rgba(243,241,236,.82)}
+.ep-grid.c3{grid-template-columns:repeat(3,1fr)}
+.ep-grid small{font-size:15px;line-height:1.5;color:rgba(243,241,236,.72)}
+.ep-light .ep-grid{margin-top:8px}
+.ep-light .ep-grid li{background:#fff;border-color:var(--rule,#ddd8cf)}
+.ep-light .ep-grid li:hover{border-color:#EA732D;background:#fff}
+.ep-light .ep-grid p{color:var(--ink,#0e1424)}
+.ep-light .ep-grid small{color:#4a5160}
+.ep-light .ep-n{color:#8a8f99}
 .eco-fig{position:sticky;top:100px}
-@media (max-width:900px){.eco-fig{position:static}.ep-grid{grid-template-columns:repeat(2,1fr)}.eco-pilot{padding:30px 24px}.ep-head h3{font-size:23px}}
-@media (max-width:520px){.ep-grid{grid-template-columns:1fr}.ep-act{flex-wrap:wrap}}
+@media (max-width:900px){.eco-fig{position:static}.ep-grid,.ep-grid.c3{grid-template-columns:repeat(2,1fr)}.eco-pilot{padding:30px 24px}.ep-head h3{font-size:23px}}
+@media (max-width:520px){.ep-grid,.ep-grid.c3{grid-template-columns:1fr}.ep-act{flex-wrap:wrap}}

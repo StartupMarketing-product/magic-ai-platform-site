@@ -460,3 +460,9 @@ footer{border-top:12px solid var(--accent)}
 .also a{font-weight:700;font-size:16px;padding:9px 18px;transition:background .2s,border-color .2s,color .2s}
 .also a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 @media (max-width:900px){.dir2{grid-template-rows:none;row-gap:24px}.dir2>div{display:block;grid-row:auto}.dir2 .dash{display:block}.dir2 .dash li:first-child{border-top:0}.also b{font-size:24px}}
+.also a{display:inline-flex;align-items:center;gap:8px}
+.also a svg{width:18px;height:18px;color:var(--accent);flex:none;transition:color .2s}
+.also a:hover svg{color:#fff}
+.dir2 h3{display:flex;align-items:center;gap:14px}
+.d-ic{width:44px;height:44px;border-radius:12px;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.d-ic svg{width:22px;height:22px}

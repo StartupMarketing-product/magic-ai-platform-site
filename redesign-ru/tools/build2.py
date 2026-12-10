@@ -126,7 +126,7 @@ def closing(h="Проверьте платформу на своих закуп�
 
 # ---------- shared blocks ----------
 POOL = '''<div class="pool">
-<div class="col"><div class="item users"><small>Все пользователи платформы</small><span>Застройщики</span><span>Подрядчики</span><span>Ремонт и отделка</span><span>Импортёры</span><span>Проектные менеджеры</span><span>Архитекторы и дизайнеры</span><span>Производства</span><span>Покупатели квартир</span><span>Дома для пожилых</span><span>Гостиницы</span></div></div>
+<div class="col"><div class="item users"><small>Все пользователи платформы</small><span>Застройщики</span><span>Подрядчики</span><span>Ремонт и отделка</span><span>Импортёры</span><span>Проектные менеджеры</span><span>Архитекторы и дизайнеры</span><span>Производства</span><span>Покупатели квартир</span><span>Гостиницы</span></div></div>
 <div class="join"></div>
 <div class="batch"><b>Общий заказ</b><span>Сотни заявок на один товар. Magic AI собирает совместимые заявки разных компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.</span></div>
 <div class="join"></div>
@@ -321,11 +321,11 @@ DIR2 = [("более 10%","от стоимости закупок через п�
   ["Сотни заявок на один товар собираются в общий заказ","Тендер среди тысяч заводов со всего мира","Сравнение по полной стоимости до объекта: перевозка, пошлина, налоги, порт","У каждой компании свой договор с заводом и свои документы"]),
  ("около 7%","от расходов, на цену которых система влияет напрямую","Финансовые транзакции","finance.html","Подробнее о финансах",
   ["Каждый платёж проверяется до отправки: двойные платежи, ошибки, чужие реквизиты","Счёт подрядчика сверяется с договором и актом","Платёж заводу из той же системы быстрее и дешевле обычного перевода","Magic AI финансирует часть закупки, рассрочку дают финансовые партнёры"])]
-ALSO = [("Стройка и BIM","construction.html#bim"),("Планирование закупок","construction.html#plan"),("Центр контроля","construction.html#anomaly"),("ИИ-агенты","construction.html#auto"),
- ("Продажи квартир","custom.html#sales"),("B2C Marketplace","ecosystem.html#b2c"),("B2C Homeservice","ecosystem.html#services"),("Ипотека и оценка","ecosystem.html#mortgage"),("Интеграции","integrations.html")]
+ALSO = [("Стройка и BIM","construction.html#bim","building-2"),("Планирование закупок","construction.html#plan","calendar-clock"),("Центр контроля","construction.html#anomaly","radar"),("ИИ-агенты","construction.html#auto","bot"),
+ ("Продажи квартир","custom.html#sales","key-round"),("B2C Marketplace","ecosystem.html#b2c","shopping-cart"),("B2C Homeservice","ecosystem.html#services","wrench"),("Ипотека и оценка","ecosystem.html#mortgage","landmark"),("Интеграции","integrations.html","plug")]
 def dir2_html():
-    cols="".join(f'<div><div class="fig">{f}</div><p class="base">{bs}</p><h3>{h}</h3>{dash(items)}<p style="margin-top:20px"><a class="link" href="{href}">{lk}</a></p></div>' for f,bs,h,href,lk,items in DIR2)
-    also="".join(f'<a href="{h}">{t}</a>' for t,h in ALSO)
+    cols="".join(f'<div><div class="fig">{f}</div><p class="base">{bs}</p><h3><span class="d-ic">{ic(icn)}</span>{h}</h3>{dash(items)}<p style="margin-top:20px"><a class="link" href="{href}">{lk}</a></p></div>' for (f,bs,h,href,lk,items),icn in zip(DIR2,["package-check","wallet"]))
+    also="".join(f'<a href="{h}">{ic(i)}{t}</a>' for t,h,i in ALSO)
     return f'<div class="dir2">{cols}</div><div class="also"><b>Также в экосистеме</b>{also}</div>'
 FIN_CARDS = [("receipt","Меньше лишних платежей","Двойные платежи, ошибки в сумме и подменённые реквизиты ловятся до отправки денег."),
  ("file-check","Платите по договору","Счёт подрядчика сверяется с договором, актом и индексом. Переплата видна до оплаты."),
@@ -346,7 +346,7 @@ MODS8 = [("от 1,5%","Наблюдение за стройкой","стоимо
  ("от 11%","Продажи квартир, 28&nbsp;функций","валовой прибыли от продажи квартир: больше сделок и сделки крупнее","custom.html#sales"),
  ("от 8%","Сервис жильцов, 50&nbsp;функций","расходов на обслуживание дома и доход от услуг для жильцов","custom.html#service"),
  ("от 30%","B2C Marketplace","цены кухни, сантехники, плитки, мебели и техники для квартиры","ecosystem.html#b2c"),
- ("от 10%","B2B-маркетплейс","закупок компаний вне стройки: гостиницы, дома для пожилых, производства","ecosystem.html#goods")]
+ ("от 10%","B2B-маркетплейс","закупок компаний вне стройки: гостиницы, производства и другие","ecosystem.html#goods")]
 def mods8_html():
     out=[]
     for f,t,d,h in MODS8:

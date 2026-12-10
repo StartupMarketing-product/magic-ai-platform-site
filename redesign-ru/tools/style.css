@@ -418,3 +418,32 @@ footer{border-top:12px solid var(--accent)}
 .ev2 .dash li{font-size:16px;line-height:1.5}
 .ev2 .dash b{color:var(--ink)}
 @media (max-width:900px){.ev2{grid-template-columns:1fr;gap:32px}}
+/* 10.12 restructure: two main directions, finance, modules */
+.dir2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px}
+.dir2>div{background:var(--white);border:1px solid var(--rule);border-radius:18px;padding:34px 34px 28px}
+.dir2 .fig{font-size:56px;font-weight:800;color:var(--accent);line-height:1;letter-spacing:-.02em}
+.dir2 .base{color:var(--ink-2);font-size:15px;margin:10px 0 18px}
+.dir2 h3{font-size:24px;margin:0}
+.also{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.also b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-right:6px;font-weight:600}
+.also a{border:1px solid var(--rule);border-radius:999px;padding:7px 15px;font-size:15px;text-decoration:none;color:var(--ink);background:var(--white)}
+.also a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.pool .item.users{display:flex;flex-wrap:wrap;gap:6px}
+.pool .item.users small{width:100%}
+.pool .item.users span{border:1px solid var(--rule);border-radius:999px;padding:3px 10px;font-size:14px;background:var(--paper)}
+.fin2{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;margin-top:44px;align-items:start}
+.fin2 h3{font-size:20px;margin:0}
+.pbox{background:var(--ink);color:#f3f1ec;border-radius:18px;padding:32px 30px}
+.pbox h3{color:#f3f1ec;margin:0 0 14px;font-size:22px}
+.pbox p{color:rgba(243,241,236,.82);margin:0 0 12px;font-size:16px;line-height:1.5}
+.pbox .link{color:#f3f1ec}
+.mods8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.mods8 a{display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--rule);border-radius:14px;padding:22px 20px 24px;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.mods8 a:hover{border-color:var(--accent)}
+.mods8 .f{font-size:32px;font-weight:800;color:var(--accent);line-height:1.1}
+.mods8 h3{font-size:17px;margin:4px 0 0}
+.mods8 p{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.45}
+@media (max-width:900px){.dir2,.fin2{grid-template-columns:1fr}.mods8{grid-template-columns:1fr 1fr}.dir2 .fig{font-size:44px}.dir2>div{padding:26px 22px}}
+@media (max-width:520px){.mods8{grid-template-columns:1fr}}
+.pbox .row-btns{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.pbox .link{white-space:nowrap;display:inline}

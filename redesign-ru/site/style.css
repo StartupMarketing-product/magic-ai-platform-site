@@ -447,3 +447,16 @@ footer{border-top:12px solid var(--accent)}
 @media (max-width:520px){.mods8{grid-template-columns:1fr}}
 .pbox .row-btns{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .pbox .link{white-space:nowrap;display:inline}
+/* 10.12 Oleg: align the two direction cards row by row; ecosystem chips */
+.dir2{grid-template-rows:repeat(8,auto);row-gap:0}
+.dir2>div{display:grid;grid-template-rows:subgrid;grid-row:span 8;align-content:start}
+.dir2 .dash{display:contents}
+.dir2 .dash li:first-child{border-top:1px solid var(--rule)}
+.dir2 h3{margin-bottom:20px}
+.dir2 .base{margin-bottom:18px}
+.dir2>div>p:last-child{align-self:end}
+.also{justify-content:center;margin-top:56px;gap:12px}
+.also b{width:100%;text-align:center;font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 14px}
+.also a{font-weight:700;font-size:16px;padding:9px 18px;transition:background .2s,border-color .2s,color .2s}
+.also a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (max-width:900px){.dir2{grid-template-rows:none;row-gap:24px}.dir2>div{display:block;grid-row:auto}.dir2 .dash{display:block}.dir2 .dash li:first-child{border-top:0}.also b{font-size:24px}}

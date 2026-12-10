@@ -126,7 +126,7 @@ def closing(h="Проверьте платформу на своих закуп�
 
 # ---------- shared blocks ----------
 POOL = '''<div class="pool">
-<div class="col"><div class="item users"><small>Все пользователи платформы</small><span>Застройщики</span><span>Подрядчики</span><span>Ремонт и отделка</span><span>Архитекторы и дизайнеры</span><span>Проектные менеджеры</span><span>Гостиницы</span><span>Дома для пожилых</span><span>Производства</span><span>Импортёры</span><span>Покупатели квартир</span></div></div>
+<div class="col"><div class="item users"><small>Все пользователи платформы</small><span>Застройщики</span><span>Подрядчики</span><span>Ремонт и отделка</span><span>Импортёры</span><span>Проектные менеджеры</span><span>Архитекторы и дизайнеры</span><span>Производства</span><span>Покупатели квартир</span><span>Дома для пожилых</span><span>Гостиницы</span></div></div>
 <div class="join"></div>
 <div class="batch"><b>Общий заказ</b><span>Сотни заявок на один товар. Magic AI собирает совместимые заявки разных компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.</span></div>
 <div class="join"></div>

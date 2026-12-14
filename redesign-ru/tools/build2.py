@@ -366,12 +366,14 @@ DOC_DIRS = [dict(no="01 / Закупки", h="Уникальная систем�
  dict(no="02 / Финансы", h="Финансовая эффективность", icon="landmark", fig="около 7%",
   base="от расходов, на цену которых система влияет напрямую",
   ex="Пример: крупный израильский застройщик с продажами ₪1&nbsp;млрд в год экономит от ₪25&nbsp;млн в год.",
-  txt="",
+  txt="", shot=("s5-schet","Сверка счёта подрядчика с договором"),
   items=["<b>Меньше лишних платежей:</b> двойные платежи и подменённые реквизиты ловятся до отправки","<b>Платите по договору:</b> счёт сверяется с договором, актом и индексом","Дешевле переводы заводу","<b>Карты с правилами</b> для прорабов и объектов","Тендеры, подписки, НДС, обмен валюты, открытый банкинг"],
   earn="более ₪1,2&nbsp;млн", href="finance.html", lk="Подробнее о финансах")]
 def doc_card(d, earn=False, link=True):
     e = f'<div class="dd-earn"><small>Ваш заработок</small><b>{d["earn"]}</b></div>' if earn else ''
-    t = f'<p class="dd-t">{d["txt"]}</p>' if d["txt"] else '<p class="dd-t"></p>'
+    if d["txt"]: t = f'<p class="dd-t">{d["txt"]}</p>'
+    elif d.get("shot") and link: t = f'<div class="dd-t dd-shot"><img src="img/{d["shot"][0]}.jpg" alt="{d["shot"][1]}" loading="lazy"><span>Иллюстрация на тестовых данных</span></div>'
+    else: t = '<p class="dd-t"></p>'
     l = f'<p class="dd-l"><a class="link" href="{d["href"]}">{d["lk"]}</a></p>' if link else '<p class="dd-l"></p>'
     return (f'<div class="dd"><div class="dd-h"><span class="d-ic">{ic(d["icon"])}</span><div><div class="dd-no">{d["no"]}</div><h3>{d["h"]}</h3></div></div>'
             f'<div class="dd-f"><div><div class="fig">{d["fig"]}</div><p class="base">{d["base"]}</p></div>{e}</div>'

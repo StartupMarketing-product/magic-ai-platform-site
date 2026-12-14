@@ -511,3 +511,7 @@ section.tight-b{padding-bottom:40px}
 .dd-f:has(.dd-earn) .fig{font-size:44px}
 @media (max-width:1100px){.dd-f:has(.dd-earn) .fig{font-size:38px}}
 .dd1 .dd-h{display:none}
+.dd-shot{position:relative;min-height:118px;margin:0}
+.dd-shot img{position:absolute;inset:0 0 22px 0;width:100%;height:calc(100% - 22px);object-fit:cover;object-position:center top;border:1px solid var(--rule);border-radius:10px;box-shadow:0 6px 18px rgba(19,30,54,.08)}
+.dd-shot span{position:absolute;left:0;bottom:0;font-size:12px;color:var(--ink-3)}
+@media (max-width:900px){.dd-shot{min-height:200px;margin-top:6px}}

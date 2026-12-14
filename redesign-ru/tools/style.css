@@ -1,9 +1,9 @@
 :root{
   --paper:#f3f1ec; --paper-2:#e9e6df; --white:#fbfaf7;
-  --ink:#0e1424; --ink-2:#3f4759; --ink-3:#5d6577;
+  --ink:#131E36; --ink-2:#3f4759; --ink-3:#5d6577;
   --rule:#d8d3c9; --rule-dark:#283048;
   --accent:#EA732D; --accent-ink:#b4521a;
-  --steel:#0e1424;
+  --steel:#131E36;
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --mono:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
@@ -387,7 +387,7 @@ footer{border-top:12px solid var(--accent)}
 .ep-light .ep-grid{margin-top:8px}
 .ep-light .ep-grid li{background:#fff;border-color:var(--rule,#ddd8cf)}
 .ep-light .ep-grid li:hover{border-color:#EA732D;background:#fff}
-.ep-light .ep-grid p{color:var(--ink,#0e1424)}
+.ep-light .ep-grid p{color:var(--ink,#131E36)}
 .ep-light .ep-grid small{color:#4a5160}
 .ep-light .ep-n{color:#8a8f99}
 .eco-fig{position:sticky;top:100px}
@@ -466,3 +466,48 @@ footer{border-top:12px solid var(--accent)}
 .dir2 h3{display:flex;align-items:center;gap:14px}
 .d-ic{width:44px;height:44px;border-radius:12px;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}
 .d-ic svg{width:22px;height:22px}
+
+/* docs 14.12: one-pager + agents */
+.hero h1 em.acc{font-style:normal;color:var(--accent)}
+.hero .lead b{color:var(--ink)}
+.dd2{display:grid;grid-template-columns:1fr 1fr;gap:24px;grid-template-rows:repeat(6,auto);row-gap:0}
+.dd{background:var(--white);border:1px solid var(--rule);border-radius:18px;padding:32px 34px 26px;display:grid;grid-template-rows:subgrid;grid-row:span 6;align-content:start}
+.dd1 .dd{display:block;max-width:none}
+.dd-h{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.dd-h h3{font-size:24px;margin:2px 0 0}
+.dd-no{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.dd .d-ic{flex:0 0 auto}
+.dd-f{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.dd .fig{font-size:56px;font-weight:800;color:var(--accent);line-height:1;letter-spacing:-.02em}
+.dd .base{color:var(--ink-2);font-size:15px;margin:10px 0 16px;max-width:360px}
+.dd-earn{background:var(--accent);color:#fff;border-radius:12px;padding:12px 16px;flex:0 0 auto;text-align:left}
+.dd-earn small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+.dd-earn b{display:block;font-size:22px;font-weight:800;white-space:nowrap}
+.dd-ex{font-weight:700;color:var(--ink);margin:0 0 10px}
+.dd-t{color:var(--ink-2);margin:0}
+.dd .dash{margin-top:16px}
+.dd-l{margin:18px 0 0}
+.secure{display:flex;justify-content:center;margin:28px 0 8px}
+.secure span{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#f3f1ec;border-radius:999px;padding:12px 24px 12px 14px;font-weight:700;font-size:17px}
+.secure svg{width:22px;height:22px;color:var(--accent)}
+.dmods{margin-top:36px}
+.dmods-h{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);text-align:center}
+.also.dm{justify-content:center;margin-top:18px}
+.d28{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:22px;flex-wrap:wrap}
+.d28 p{margin:0;max-width:760px;color:var(--ink);font-weight:600;text-align:center}
+.d28 p b{color:var(--accent-ink)}
+.ep-agents{position:relative;z-index:1;margin:24px 0 0;color:rgba(243,241,236,.85);font-size:16px}
+.ep-agents b{color:#f39a62}
+.ep-agents .link{color:#f3f1ec;margin-left:10px;white-space:nowrap}
+.ag-line{font-size:18px;margin:0 0 18px}
+.ag-line b{color:var(--accent-ink)}
+.ag-hero{display:flex;align-items:center;gap:32px;background:var(--ink);color:#f3f1ec;border-radius:18px;padding:30px 36px;margin:24px 0 16px}
+.ag-hero b{font-size:clamp(34px,4vw,52px);font-weight:800;color:var(--accent);white-space:nowrap;line-height:1}
+.ag-hero p{margin:0;color:rgba(243,241,236,.85);font-size:17px;line-height:1.5}
+.ag-life{font-size:22px;font-weight:800;margin:0 0 32px}
+section.tight-b{padding-bottom:40px}
+@media (max-width:900px){.dd2{grid-template-columns:1fr;grid-template-rows:none}.dd{display:block;padding:26px 22px}.dd .fig{font-size:44px}.dd-f{flex-wrap:wrap}.ag-hero{flex-direction:column;align-items:flex-start;gap:14px;padding:26px 22px}}
+.dd .fig{white-space:nowrap}
+.dd-f:has(.dd-earn) .fig{font-size:44px}
+@media (max-width:1100px){.dd-f:has(.dd-earn) .fig{font-size:38px}}
+.dd1 .dd-h{display:none}

@@ -687,10 +687,6 @@
 "of costs whose price the system directly affects",
 "מההוצאות שהמערכת משפיעה ישירות על מחירן"
 ],
-"Пример: крупный израильский застройщик с продажами ₪1 млрд в год экономит от ₪25 млн в год.": [
-"Example: a large Israeli developer with sales of ₪1 billion a year saves from ₪25 million a year.",
-"דוגמה: יזם ישראלי גדול עם מכירות של ₪1 מיליארד בשנה חוסך מ-₪25 מיליון בשנה."
-],
 "Меньше лишних платежей:": [
 "Fewer unnecessary payments:",
 "פחות תשלומים מיותרים:"
@@ -1078,10 +1074,6 @@
 "Продажи квартир: 28 функций —": [
 "Apartment sales: 28 functions —",
 "מכירת דירות: 28 פונקציות —"
-],
-"Пример: крупный застройщик с продажами ₪1 млрд в год получает от ₪25 млн дополнительной прибыли в год.": [
-"Example: a large developer with sales of ₪1 billion a year gets from ₪25 million of additional profit a year.",
-"דוגמה: יזם גדול עם מכירות של ₪1 מיליארד בשנה מקבל החל מ-₪25 מיליון רווח נוסף בשנה."
 ],
 "Присоединяйтесь к пилоту": [
 "Join the pilot",
@@ -1553,7 +1545,7 @@
 ],
 "Генеральный директор": [
 "CEO",
-"מנכ\"ל"
+"CEO"
 ],
 "ОЛ": [
 "OL",
@@ -1563,10 +1555,6 @@
 "Oleg Lebedev",
 "אולג לבדב"
 ],
-"Директор по маркетингу": [
-"Marketing Director",
-"מנהל שיווק"
-],
 "ВХ": [
 "VK",
 "וח"
@@ -1574,10 +1562,6 @@
 "Владислав Хмельницкий": [
 "Vladislav Khmelnitskiy",
 "ולדיסלב חמלניצקי"
-],
-"Директор по развитию бизнеса": [
-"Business Development Director",
-"מנהל פיתוח עסקי"
 ],
 "ИБ": [
 "IB",
@@ -1588,8 +1572,8 @@
 "אילנה ביסטריצקי"
 ],
 "Бизнес-архитектор и консультант по трансформации": [
-"Business Architect and Transformation Consultant",
-"ארכיטקטית עסקית ויועצת טרנספורמציה"
+"Business Architect & Transformation Consultant",
+"Business Architect & Transformation Consultant"
 ],
 "ТГ": [
 "TG",
@@ -1598,10 +1582,6 @@
 "Таль Готтесман": [
 "Tal Gottesman",
 "טל גוטסמן"
-],
-"Адвокат, магистр права (LL.M.), юридический советник": [
-"Adv., Master of Laws (LL.M.), legal adviser",
-"עורך דין, מוסמך במשפטים (LL.M.‎), יועץ משפטי"
 ],
 "Закупки по цене общего объёма, финансы, стройка, продажи и сервис на одной платформе.": [
 "Procurement at the price of the total volume, finance, construction, sales and service on one platform.",
@@ -1790,10 +1770,6 @@
 "Станьте нашим агентом-партнером, приводите клиентов и заработайте": [
 "Become our agent partner, bring clients and earn",
 "הפכו לסוכנים-שותפים שלנו, הביאו לקוחות והרוויחו"
-],
-"более ₪5,5 млн в год": [
-"over ₪5.5 million a year",
-"יותר מ-₪5.5 מיליון בשנה"
 ],
 "ваш заработок, если вы привели одного крупного застройщика с продажами ₪1 млрд в год, и он работает со всеми 3 направлениями: закупки, финансы и продажи квартир (28 функций)": [
 "your earnings if you bring one large developer with sales of ₪1 billion a year, and it works with all 3 directions: procurement, finance and apartment sales (28 functions)",
@@ -2554,5 +2530,33 @@
 "На главную": [
 "Back to home",
 "לדף הבית"
+],
+"Пример: крупный израильский застройщик с продажами ₪1 млрд в год экономит от ₪21 млн в год.": [
+"Example: a large Israeli developer with sales of ₪1 billion a year saves from ₪21 million a year.",
+"דוגמה: יזם ישראלי גדול עם מכירות של ₪1 מיליארד בשנה חוסך החל מ-₪21 מיליון בשנה."
+],
+"Пример: крупный застройщик с продажами ₪1 млрд в год получает от ₪150 млн дополнительных продаж в год.": [
+"Example: a large developer with sales of ₪1 billion a year gets from ₪150 million of additional sales a year.",
+"דוגמה: יזם גדול עם מכירות של ₪1 מיליארד בשנה מקבל החל מ-₪150 מיליון מכירות נוספות בשנה."
+],
+"более ₪6,4 млн в год": [
+"over ₪6.4 million a year",
+"יותר מ-₪6.4 מיליון בשנה"
+],
+"Стратегический советник по маркетингу": [
+"Strategic Marketing Advisor",
+"יועץ שיווק אסטרטגי"
+],
+"Вице-президент по продажам": [
+"VP Sales",
+"סמנכ\"ל מכירות"
+],
+"Юридический советник, LL.M., Тель-Авивский университет": [
+"Legal Counsel, LL.M., Tel Aviv University",
+"יועץ משפטי, מוסמך אוניברסיטת תל אביב במשפטים (LL.M‎)"
+],
+"более ₪0,4 млн": [
+"over ₪0.4 million",
+"יותר מ-₪0.4 מיליון"
 ]
 }

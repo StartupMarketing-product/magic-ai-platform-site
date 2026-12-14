@@ -1,0 +1,2558 @@
+{
+"Стройка и процессы — Magic AI": [
+"Construction and processes — Magic AI",
+"בנייה ותהליכים — Magic AI"
+],
+"Закупки": [
+"Procurement",
+"רכש"
+],
+"Финансы": [
+"Finance",
+"פיננסים"
+],
+"Стройка": [
+"Construction",
+"בנייה"
+],
+"Маркетплейсы и ремонт": [
+"Marketplaces and renovation",
+"מרקטפלייסים ושיפוצים"
+],
+"Продажи квартир": [
+"Apartment sales",
+"מכירת דירות"
+],
+"Для кого": [
+"Who it is for",
+"למי זה מתאים"
+],
+"Партнёрам": [
+"Partners",
+"לשותפים"
+],
+"О компании": [
+"About us",
+"אודות"
+],
+"Зарегистрироваться": [
+"Register",
+"הרשמה"
+],
+"Главная": [
+"Home",
+"דף הבית"
+],
+"/ Стройка": [
+"/ Construction",
+"/ בנייה"
+],
+"Стройка, процессы и офис": [
+"Construction, processes and the office",
+"בנייה, תהליכים ומשרד"
+],
+"Эти модули связывают закупки и деньги с тем, что происходит на объекте и в офисе, от модели проекта до сдачи дома.": [
+"These modules link procurement and money with what happens on site and in the office, from the project model to handover of the building.",
+"המודולים האלה מחברים את הרכש והכסף למה שקורה באתר ובמשרד, ממודל הפרויקט ועד מסירת הבניין."
+],
+"Иллюстрация на тестовых данных": [
+"Illustration on test data",
+"המחשה על נתוני בדיקה"
+],
+"Выгода для клиента": [
+"Benefit for the client",
+"התועלת ללקוח"
+],
+"Что вы получаете": [
+"What you get",
+"מה אתם מקבלים"
+],
+"Оплата за сделанное": [
+"Pay for work done",
+"תשלום על עבודה שבוצעה"
+],
+"Перед оплатой подрядчику видно, какой объём подтверждён на объекте.": [
+"Before paying a contractor you see what volume is confirmed on site.",
+"לפני התשלום לקבלן רואים איזה היקף אושר באתר."
+],
+"Материал вовремя": [
+"Material on time",
+"חומר בזמן"
+],
+"Заказ уходит заранее, по цене общего заказа и без срочных докупок.": [
+"The order goes out in advance, at the group order price and without urgent extra purchases.",
+"ההזמנה יוצאת מראש, במחיר ההזמנה המשותפת וללא רכישות דחופות."
+],
+"Ошибки видны раньше": [
+"Errors show up earlier",
+"טעויות מתגלות מוקדם יותר"
+],
+"Система замечает расхождения между модулями до того, как они стоят денег.": [
+"The system spots mismatches between modules before they cost money.",
+"המערכת מזהה פערים בין המודולים לפני שהם עולים כסף."
+],
+"Меньше ручной работы": [
+"Less manual work",
+"פחות עבודה ידנית"
+],
+"ИИ-агенты берут рутину офиса. Человек разбирает только исключения.": [
+"AI agents take over office routine. People handle only the exceptions.",
+"סוכני AI לוקחים על עצמם את שגרת המשרד. אנשים מטפלים רק בחריגים."
+],
+"Наблюдение за стройкой": [
+"Construction monitoring",
+"מעקב אחר הבנייה"
+],
+"Съёмка объекта сравнивается с проектом и графиком. Видно процент выполнения по этажам и видам работ, прогноз задержки и подтверждённый объём. Платформа подключается к системам съёмки и камерам клиента. Меньше задержек сдачи, простоя бригад, переделок и хранения: экономия от 1,5% стоимости стройки.": [
+"Site captures are compared with the design and the schedule. You see the percentage complete by floor and by type of work, the delay forecast and the confirmed volume. The platform connects to the client's capture systems and cameras. Fewer handover delays, idle crews, rework and storage: savings from 1.5% of construction cost.",
+"צילומי האתר מושווים לתכנון וללוח הזמנים. רואים את אחוז הביצוע לפי קומות וסוגי עבודה, תחזית עיכוב והיקף מאושר. הפלטפורמה מתחברת למערכות הצילום ולמצלמות של הלקוח. פחות עיכובים במסירה, השבתת צוותים, עבודות חוזרות ואחסון: חיסכון של 1.5% ומעלה מעלות הבנייה."
+],
+"Сдвигает план поставок под реальный темп работ": [
+"Shifts the delivery plan to the real pace of work",
+"מתאימה את תוכנית האספקה לקצב העבודה בפועל"
+],
+"Заранее готовит материал и бригаду к следующему этажу": [
+"Prepares material and the crew for the next floor in advance",
+"מכינה מראש חומר וצוות לקומה הבאה"
+],
+"Перед оплатой подрядчику показывает, какой объём подтверждён. Решение об оплате принимает клиент": [
+"Before paying a contractor, shows what volume is confirmed. The client decides on payment",
+"לפני התשלום לקבלן מציגה איזה היקף אושר. את ההחלטה על התשלום מקבל הלקוח"
+],
+"Пересчитывает бюджет и сроки": [
+"Recalculates budget and timelines",
+"מחשבת מחדש תקציב ולוחות זמנים"
+],
+"Планирование закупок": [
+"Procurement planning",
+"תכנון רכש"
+],
+"Знайте, что понадобится объектам, за месяцы вперёд. Magic AI подключается к архитектурным программам и системам наблюдения за стройкой, забирает список товаров и материалов, планирует закупки по графику стройки, проверяет комплектность и пропуски и передаёт полный список с расписанием поставок в закупочную платформу. Каждую закупку подтверждаете вы.": [
+"Know months ahead what your sites will need. Magic AI connects to architecture software and construction monitoring systems, takes the list of products and materials, plans purchases by the construction schedule, checks completeness and gaps and sends the full list with a delivery schedule to the procurement platform. You confirm every purchase.",
+"דעו חודשים מראש מה האתרים יצטרכו. Magic AI מתחברת לתוכנות אדריכלות ולמערכות מעקב אחר הבנייה, שולפת את רשימת המוצרים והחומרים, מתכננת את הרכש לפי לוח הזמנים של הבנייה, בודקת שלמות וחוסרים ומעבירה רשימה מלאה עם לוח זמנים לאספקה לפלטפורמת הרכש. כל רכישה מאושרת על ידכם."
+],
+"Архитектурные программы и BIM:": [
+"Architecture software and BIM:",
+"תוכנות אדריכלות ו-BIM:"
+],
+"список товаров и материалов из проекта": [
+"list of products and materials from the project",
+"רשימת המוצרים והחומרים מהפרויקט"
+],
+"Системы наблюдения за стройкой:": [
+"Construction monitoring systems:",
+"מערכות מעקב אחר הבנייה:"
+],
+"реальный темп работ": [
+"the real pace of work",
+"קצב העבודה בפועל"
+],
+"Procore, график и ведомость объёмов из Excel": [
+"Procore, schedule and bill of quantities from Excel",
+"Procore, לוח זמנים וכתב כמויות מ-Excel"
+],
+"Количества и даты считают формулы. ИИ читает документы и предлагает варианты, а каждую цифру можно разложить на слагаемые.": [
+"Quantities and dates are calculated by formulas. AI reads documents and suggests options, and every figure can be broken down into its parts.",
+"כמויות ותאריכים מחושבים בנוסחאות. ה-AI קורא מסמכים ומציע אפשרויות, וכל מספר אפשר לפרק לרכיביו."
+],
+"Стройка из модели проекта (BIM)": [
+"Construction from the project model (BIM)",
+"בנייה ממודל הפרויקט (BIM)"
+],
+"Объёмы.": [
+"Quantities.",
+"כמויות."
+],
+"Количества материалов берутся из модели Revit или IFC, без ручного пересчёта": [
+"Material quantities come from the Revit or IFC model, without manual recalculation",
+"כמויות החומרים נלקחות ממודל Revit או IFC, בלי חישוב ידני"
+],
+"Выбор в 3D.": [
+"Selection in 3D.",
+"בחירה בתלת־ממד."
+],
+"Magic AI подбирает товары заводов и показывает три варианта комплектации": [
+"Magic AI selects factory products and shows three package options",
+"Magic AI בוחרת מוצרי מפעלים ומציגה שלוש אפשרויות מפרט"
+],
+"Изменения.": [
+"Changes.",
+"שינויים."
+],
+"Заказ, цена, бюджет и график пересчитываются для всех участников": [
+"Order, price, budget and schedule are recalculated for all participants",
+"ההזמנה, המחיר, התקציב ולוח הזמנים מחושבים מחדש לכל המשתתפים"
+],
+"План поставок": [
+"Delivery plan",
+"תוכנית אספקה"
+],
+"строится от даты, когда изделие нужно на объекте": [
+"is built from the date the item is needed on site",
+"נבנית מהתאריך שבו הפריט נדרש באתר"
+],
+"Одна спецификация": [
+"One specification",
+"מפרט אחד"
+],
+"для сметчика, закупщика, архитектора, подрядчика, завода и банка": [
+"for the estimator, buyer, architect, contractor, factory and bank",
+"לשמאי הכמויות, לרכש, לאדריכל, לקבלן, למפעל ולבנק"
+],
+"Центр контроля": [
+"Control center",
+"מרכז בקרה"
+],
+"Система над всеми модулями замечает то, что не видно внутри одного. Подрядчику оплачено больше, чем построено. Заказ ушёл по старой цене. Материал приедет раньше, чем нужен. В нескольких квартирах течёт один и тот же смеситель.": [
+"A system above all modules spots what cannot be seen inside one. A contractor was paid more than was built. An order went out at an old price. Material will arrive earlier than needed. The same mixer tap leaks in several apartments.",
+"מערכת שמעל כל המודולים מזהה את מה שלא רואים בתוך מודול אחד. לקבלן שולם יותר ממה שנבנה. הזמנה יצאה במחיר ישן. חומר יגיע לפני שהוא נדרש. אותו ברז מטפטף בכמה דירות."
+],
+"К каждой находке прилагаются доказательства и предложенное действие. Человек подтверждает, отклоняет с причиной или назначает ответственного. Потери материалов на объекте ниже: экономия от 1% стоимости материалов.": [
+"Every finding comes with evidence and a proposed action. A person confirms, rejects with a reason or assigns an owner. Material losses on site are lower: savings from 1% of material cost.",
+"לכל ממצא מצורפות ראיות ופעולה מוצעת. אדם מאשר, דוחה עם סיבה או ממנה אחראי. אובדן החומרים באתר נמוך יותר: חיסכון של 1% ומעלה מעלות החומרים."
+],
+"Автоматизация офиса": [
+"Office automation",
+"אוטומציה של המשרד"
+],
+"ИИ-агенты работают поверх Priority, SAP, CRM, почты и WhatsApp. Собирают заявки, разносят счета, сверяют заказ с поставкой и счётом, готовят черновики договоров и писем, отчёты по объектам и следят за сроками согласований. Человек разбирает только исключения. Экономия от 15% фонда оплаты труда офиса и продаж.": [
+"AI agents work on top of Priority, SAP, CRM, email and WhatsApp. They collect requests, post invoices, match the order with delivery and invoice, draft contracts and letters, prepare site reports and track approval deadlines. People handle only the exceptions. Savings from 15% of the office and sales payroll.",
+"סוכני AI עובדים מעל Priority, SAP, CRM, דוא\"ל ו-WhatsApp. הם אוספים בקשות, רושמים חשבוניות, משווים הזמנה לאספקה ולחשבונית, מכינים טיוטות של חוזים ומכתבים ודוחות אתר ועוקבים אחר מועדי אישורים. אנשים מטפלים רק בחריגים. חיסכון של 15% ומעלה מעלות השכר במשרד ובמכירות."
+],
+"Внедрение идёт по шагам: разбор доходов и расходов, первые функции, пилот, замер до и после, расширение.": [
+"Implementation goes step by step: review of income and costs, first functions, pilot, before-and-after measurement, expansion.",
+"ההטמעה מתבצעת בשלבים: ניתוח הכנסות והוצאות, פונקציות ראשונות, פיילוט, מדידה לפני ואחרי, הרחבה."
+],
+"Проверьте платформу на своих закупках": [
+"Test the platform on your own procurement",
+"בדקו את הפלטפורמה על הרכש שלכם"
+],
+"Пилот идёт на одной категории материалов или одном модуле, на ваших проектах и ваших ценах. Результат считаем на ваших данных.": [
+"The pilot runs on one material category or one module, on your projects and your prices. We measure the result on your data.",
+"הפיילוט רץ על קטגוריית חומרים אחת או מודול אחד, על הפרויקטים והמחירים שלכם. את התוצאה מחשבים על הנתונים שלכם."
+],
+"Вопросы и ответы →": [
+"Questions and answers →",
+"שאלות ותשובות ←"
+],
+"Платформа для закупок, финансов, стройки, продаж и сервиса. Работает на собственной ИИ-технологии. Начинаем со строительной отрасли Израиля.": [
+"A platform for procurement, finance, construction, sales and service. Runs on its own AI technology. We start with Israel's construction industry.",
+"פלטפורמה לרכש, פיננסים, בנייה, מכירות ושירות. פועלת על טכנולוגיית AI משלה. מתחילים מענף הבנייה בישראל."
+],
+"ул. Дизенгофф 50, Тель-Авив, 6433222, Израиль": [
+"50 Dizengoff St., Tel Aviv, 6433222, Israel",
+"דיזנגוף 50, תל אביב, 6433222, ישראל"
+],
+"Платформа": [
+"Platform",
+"פלטפורמה"
+],
+"Финансы и платежи": [
+"Finance and payments",
+"פיננסים ותשלומים"
+],
+"Стройка и процессы": [
+"Construction and processes",
+"בנייה ותהליכים"
+],
+"Интеграции": [
+"Integrations",
+"ממשקים"
+],
+"Застройщикам": [
+"For developers",
+"ליזמים"
+],
+"Подрядчикам": [
+"For contractors",
+"לקבלנים"
+],
+"Ремонт и отделка": [
+"Renovation and finishing",
+"שיפוצים וגמר"
+],
+"Архитекторам": [
+"For architects",
+"לאדריכלים"
+],
+"Компаниям": [
+"For companies",
+"לחברות"
+],
+"Компания": [
+"Company",
+"החברה"
+],
+"Программа пилота": [
+"Pilot programme",
+"תוכנית הפיילוט"
+],
+"Вопросы и ответы": [
+"Questions and answers",
+"שאלות ותשובות"
+],
+"Связаться": [
+"Contact",
+"יצירת קשר"
+],
+"Экраны продукта на сайте показаны на тестовых данных с меткой EXAMPLE. Компании, заводы и суммы на них вымышлены. Решения о платежах, финансировании и ипотеке принимают клиент и банк.": [
+"Product screens on the site are shown on test data marked EXAMPLE. The companies, factories and amounts on them are fictional. Decisions on payments, financing and mortgages are made by the client and the bank.",
+"מסכי המוצר באתר מוצגים על נתוני בדיקה עם התווית EXAMPLE. החברות, המפעלים והסכומים בהם בדויים. החלטות על תשלומים, מימון ומשכנתאות מקבלים הלקוח והבנק."
+],
+"Наблюдение за стройкой, BIM, центр контроля и автоматизация офиса.": [
+"Construction monitoring, BIM, control center and office automation.",
+"מעקב אחר הבנייה, BIM, מרכז בקרה ואוטומציה של המשרד."
+],
+"Magic AI, на главную": [
+"Magic AI, to the home page",
+"Magic AI, לדף הבית"
+],
+"Меню": [
+"Menu",
+"תפריט"
+],
+"План и факт по этапам стройки": [
+"Plan vs actual by construction stage",
+"תכנון מול ביצוע לפי שלבי הבנייה"
+],
+"Инженеры на стройплощадке": [
+"Engineers on a construction site",
+"מהנדסים באתר בנייה"
+],
+"Погрузчик на складе с пиломатериалами": [
+"Forklift in a timber warehouse",
+"מלגזה במחסן עצים"
+],
+"Прораб проверяет квартиру": [
+"Site manager inspects an apartment",
+"מנהל עבודה בודק דירה"
+],
+"Специалист работает за ноутбуком": [
+"Specialist working on a laptop",
+"מומחה עובד על מחשב נייד"
+],
+"Счёт подрядчика рядом с подтверждённым объёмом": [
+"Contractor invoice next to the confirmed volume",
+"חשבון הקבלן לצד ההיקף המאושר"
+],
+"Стальные трубы на складе": [
+"Steel pipes in a warehouse",
+"צינורות פלדה במחסן"
+],
+"Строящееся здание с краном": [
+"Building under construction with a crane",
+"בניין בבנייה עם עגורן"
+],
+"Цех завода": [
+"Factory workshop",
+"אולם ייצור במפעל"
+],
+"Продажи квартир — Magic AI": [
+"Apartment sales — Magic AI",
+"מכירת דירות — Magic AI"
+],
+"/ Продажи квартир": [
+"/ Apartment sales",
+"/ מכירת דירות"
+],
+"Функции продаж и сервиса под процессы застройщика": [
+"Sales and service functions shaped to the developer's processes",
+"פונקציות מכירה ושירות שמותאמות לתהליכים של היזם"
+],
+"Magic AI работает как ИИ-сотрудник на всём пути покупателя, от первого обращения до сервиса после сдачи дома. Он подключается к телефонии, WhatsApp, CRM и учёту застройщика. Менеджеры остаются, а функции берут на себя то, что теряется между звонком, встречей и договором.": [
+"Magic AI works as an AI employee along the buyer's whole journey, from the first enquiry to service after handover. It connects to the developer's telephony, WhatsApp, CRM and accounting. Managers stay, and the functions take over what gets lost between the call, the meeting and the contract.",
+"Magic AI עובדת כעובד AI לאורך כל מסע הרוכש, מהפנייה הראשונה ועד השירות אחרי המסירה. היא מתחברת לטלפוניה, ל-WhatsApp, ל-CRM ולהנהלת החשבונות של היזם. אנשי המכירות נשארים, והפונקציות לוקחות על עצמן את מה שהולך לאיבוד בין השיחה, הפגישה והחוזה."
+],
+"Ни одно обращение не теряется": [
+"No enquiry gets lost",
+"אף פנייה לא הולכת לאיבוד"
+],
+"Ответ голосом и в WhatsApp вечером, ночью и в выходные. Сделки из старой базы контактов.": [
+"Voice and WhatsApp replies in the evening, at night and at weekends. Deals from the old contact base.",
+"מענה בקול וב-WhatsApp בערב, בלילה ובסוף השבוע. עסקאות ממאגר אנשי הקשר הישן."
+],
+"Больше выручки и прибыли": [
+"More revenue and profit",
+"יותר הכנסות ורווח"
+],
+"Цена и скидки по реальному спросу, бюджет рекламы туда, откуда приходят договоры.": [
+"Price and discounts by real demand, the ad budget goes where contracts come from.",
+"מחיר והנחות לפי הביקוש בפועל, תקציב הפרסום הולך לערוצים שמביאים חוזים."
+],
+"Доход после сдачи дома": [
+"Income after handover",
+"הכנסה אחרי המסירה"
+],
+"Покупатель остаётся вашим клиентом: услуги для жильцов и меньше расходов на обслуживание.": [
+"The buyer stays your client: services for residents and lower maintenance costs.",
+"הרוכש נשאר הלקוח שלכם: שירותים לדיירים והוצאות אחזקה נמוכות יותר."
+],
+"Платите за результат": [
+"Pay for results",
+"משלמים על תוצאה"
+],
+"Процент от подтверждённой выгоды или подписка. Результат оценивает ваша финансовая служба.": [
+"A percentage of confirmed benefit or a subscription. Your finance department assesses the result.",
+"אחוז מהתועלת המאושרת או מנוי. את התוצאה בודקת מחלקת הכספים שלכם."
+],
+"Набор": [
+"Package",
+"חבילה"
+],
+"Что входит": [
+"What is included",
+"מה כלול"
+],
+"Продажи квартир, 28 функций": [
+"Apartment sales, 28 functions",
+"מכירת דירות, 28 פונקציות"
+],
+"Ответ голосом и в WhatsApp вечером, ночью и в выходные. Сделки из старой базы. Напоминания, чтобы встречи состоялись. Допродажи. Путь от подписи до первого платежа. Валовая прибыль от продажи квартир выше от 11%: больше сделок и сделки крупнее.": [
+"Voice and WhatsApp replies in the evening, at night and at weekends. Deals from the old base. Reminders so meetings happen. Upsells. The path from signature to first payment. Gross profit from apartment sales up from 11%: more deals and bigger deals.",
+"מענה בקול וב-WhatsApp בערב, בלילה ובסוף השבוע. עסקאות מהמאגר הישן. תזכורות כדי שפגישות יתקיימו. מכירות נוספות. הדרך מהחתימה ועד התשלום הראשון. הרווח הגולמי ממכירת דירות גבוה ב-11% ומעלה: יותר עסקאות ועסקאות גדולות יותר."
+],
+"Оптимизация продаж, 22 функции": [
+"Sales optimisation, 22 functions",
+"ייעול מכירות, 22 פונקציות"
+],
+"Скидки в разрешённых границах, подсказка по цене квартиры по темпу продаж и остаткам, бюджет на каналы, откуда приходят договоры, контроль отдела продаж.": [
+"Discounts within allowed limits, apartment price hints by sales pace and stock, budget for the channels contracts come from, sales team control.",
+"הנחות בגבולות המותרים, המלצת מחיר לדירה לפי קצב המכירות והמלאי, תקציב לערוצים שמביאים חוזים, בקרה על מחלקת המכירות."
+],
+"Сервис жильцов, 50 функций": [
+"Resident service, 50 functions",
+"שירות דיירים, 50 פונקציות"
+],
+"Консьерж круглосуточно, голосом и в WhatsApp, на иврите, русском, английском, арабском и французском. Техники, гарантия, услуги для дома, подписка на обслуживание. Расходы на обслуживание дома ниже от 8%.": [
+"Round-the-clock concierge, by voice and WhatsApp, in Hebrew, Russian, English, Arabic and French. Technicians, warranty, home services, maintenance subscription. Building maintenance costs lower from 8%.",
+"קונסיירז' מסביב לשעון, בקול וב-WhatsApp, בעברית, ברוסית, באנגלית, בערבית ובצרפתית. טכנאים, אחריות, שירותים לבית, מנוי לאחזקה. הוצאות אחזקת הבניין נמוכות ב-8% ומעלה."
+],
+"Повторяющийся дефект становится претензией заводу": [
+"A recurring defect becomes a claim to the factory",
+"פגם חוזר הופך לתביעה מול המפעל"
+],
+"Консьерж определяет категорию и срочность заявки, назначает техника по специализации и загрузке и следит за сроком. Если дефект повторяется в нескольких квартирах, система находит поставку и завод в закупках.": [
+"The concierge sets the category and urgency of the request, assigns a technician by specialisation and workload and tracks the deadline. If a defect repeats in several apartments, the system finds the delivery and the factory in procurement.",
+"הקונסיירז' קובע את הקטגוריה והדחיפות של הפנייה, משבץ טכנאי לפי התמחות ועומס ועוקב אחר המועד. אם פגם חוזר בכמה דירות, המערכת מאתרת את המשלוח ואת המפעל ברכש."
+],
+"Как проверяем результат": [
+"How we check the result",
+"איך בודקים את התוצאה"
+],
+"Замер с контрольной группой": [
+"Measurement with a control group",
+"מדידה עם קבוצת ביקורת"
+],
+"Разбор": [
+"Review",
+"ניתוח"
+],
+"Смотрим, где теряются обращения, встречи, сделки и деньги.": [
+"We look at where enquiries, meetings, deals and money are lost.",
+"בודקים איפה הולכים לאיבוד פניות, פגישות, עסקאות וכסף."
+],
+"Запуск на одном-двух проектах": [
+"Launch on one or two projects",
+"השקה בפרויקט אחד או שניים"
+],
+"Архив контактов делится пополам. Одна половина работает с функциями, другая как раньше. Результат оценивает финансовая служба клиента.": [
+"The contact archive is split in half. One half works with the functions, the other as before. The client's finance department assesses the result.",
+"ארכיון אנשי הקשר מתחלק לשניים. חצי אחד עובד עם הפונקציות, החצי השני כמו קודם. את התוצאה בודקת מחלקת הכספים של הלקוח."
+],
+"Расширение": [
+"Expansion",
+"הרחבה"
+],
+"Остальные проекты и функции. Оплата: процент от подтверждённой выгоды или подписка, по договорённости с клиентом.": [
+"The other projects and functions. Payment: a percentage of confirmed benefit or a subscription, as agreed with the client.",
+"שאר הפרויקטים והפונקציות. תשלום: אחוז מהתועלת המאושרת או מנוי, בהתאם להסכמה עם הלקוח."
+],
+"Начните с одного проекта": [
+"Start with one project",
+"התחילו מפרויקט אחד"
+],
+"Покажем, как функции продаж работают на вашей базе контактов, и договоримся о замере.": [
+"We will show how the sales functions work on your contact base and agree on how to measure.",
+"נראה איך פונקציות המכירה עובדות על מאגר אנשי הקשר שלכם ונסכם על המדידה."
+],
+"Функции продаж квартир и сервиса жильцов внутри систем застройщика.": [
+"Apartment sales and resident service functions inside the developer's systems.",
+"פונקציות מכירת דירות ושירות דיירים בתוך המערכות של היזם."
+],
+"Лента обращений покупателей": [
+"Buyer enquiry feed",
+"פיד פניות הרוכשים"
+],
+"Команда за ноутбуками": [
+"Team at laptops",
+"צוות ליד מחשבים ניידים"
+],
+"Менеджер у экранов с данными": [
+"Manager at data screens",
+"מנהל מול מסכי נתונים"
+],
+"Передача ключей от квартиры": [
+"Handing over apartment keys",
+"מסירת מפתחות לדירה"
+],
+"Рукопожатие за столом переговоров": [
+"Handshake at the negotiating table",
+"לחיצת יד ליד שולחן המשא ומתן"
+],
+"Заявка жильца": [
+"Resident request",
+"פניית דייר"
+],
+"Маркетплейсы и ремонт — Magic AI": [
+"Marketplaces and renovation — Magic AI",
+"מרקטפלייסים ושיפוצים — Magic AI"
+],
+"/ Маркетплейсы и ремонт": [
+"/ Marketplaces and renovation",
+"/ מרקטפלייסים ושיפוצים"
+],
+"Специалисты, ремонт, маркетплейсы и покупатели квартир": [
+"Specialists, renovation, marketplaces and apartment buyers",
+"אנשי מקצוע, שיפוצים, מרקטפלייסים ורוכשי דירות"
+],
+"Эти модули приводят на платформу тех, кто решает, что купить, и тех, кто покупает после сделки с квартирой. Всё выбранное уходит в общий заказ по цене завода.": [
+"These modules bring to the platform those who decide what to buy and those who buy after the apartment deal. Everything chosen goes into the group order at the factory price.",
+"המודולים האלה מביאים לפלטפורמה את מי שמחליט מה לקנות ואת מי שקונה אחרי עסקת הדירה. כל מה שנבחר נכנס להזמנה המשותפת במחיר המפעל."
+],
+"Цена завода на этапе проекта": [
+"Factory price at the design stage",
+"מחיר מפעל כבר בשלב התכנון"
+],
+"Специалист выбирает решение и сразу видит цену, срок и три производителя.": [
+"The specialist chooses a solution and immediately sees the price, lead time and three manufacturers.",
+"איש המקצוע בוחר פתרון ורואה מיד את המחיר, זמן האספקה ושלושה יצרנים."
+],
+"Ремонт без переделок": [
+"Renovation without rework",
+"שיפוץ בלי עבודות חוזרות"
+],
+"Смета собирается по ценам общего заказа, подрядчик получает один список с датами.": [
+"The estimate is built on group order prices, the contractor gets one list with dates.",
+"האומדן נבנה לפי מחירי ההזמנה המשותפת, והקבלן מקבל רשימה אחת עם תאריכים."
+],
+"Квартира под ключ одной корзиной": [
+"A turnkey apartment in one basket",
+"דירה מוכנה בסל אחד"
+],
+"Покупатель получает цену общего заказа, застройщик доход от комплектации.": [
+"The buyer gets the group order price, the developer earns from the fit-out.",
+"הרוכש מקבל את מחיר ההזמנה המשותפת, והיזם מרוויח מהמפרט."
+],
+"Ипотека без сорванных сделок": [
+"Mortgages without failed deals",
+"משכנתאות בלי עסקאות שנופלות"
+],
+"Банки предлагают условия в момент выбора квартиры. Решение принимает банк.": [
+"Banks offer terms at the moment the apartment is chosen. The bank makes the decision.",
+"הבנקים מציעים תנאים ברגע בחירת הדירה. ההחלטה מתקבלת בבנק."
+],
+"Цена завода рядом с решением специалиста": [
+"Factory price next to the specialist's solution",
+"מחיר מפעל לצד הפתרון של איש המקצוע"
+],
+"У каждой роли свой модуль: 3D-визуализация интерьера у дизайнера, технические решения у инженера и технолога. Решение принимает специалист, а рядом сразу видны цена завода, срок поставки и три производителя на одно решение.": [
+"Each role has its own module: 3D interior visualisation for the designer, technical solutions for the engineer and technologist. The specialist makes the decision, and the factory price, delivery time and three manufacturers per solution are visible right next to it.",
+"לכל תפקיד מודול משלו: הדמיית פנים בתלת־ממד למעצב, פתרונות טכניים למהנדס ולטכנולוג. איש המקצוע מחליט, ולידו מוצגים מיד מחיר המפעל, זמן האספקה ושלושה יצרנים לכל פתרון."
+],
+"Ремонт на плане квартиры": [
+"Renovation on the apartment plan",
+"שיפוץ על תוכנית הדירה"
+],
+"Архитектор или дизайнер ставит метку на плане и прикрепляет товар. Заказчик утверждает или отмечает проблему. Утверждённая позиция становится строкой заказа с артикулом и ценой завода, а подрядчик получает один список с датами поставки.": [
+"The architect or designer places a marker on the plan and attaches a product. The client approves or flags a problem. The approved item becomes an order line with an SKU and factory price, and the contractor gets one list with delivery dates.",
+"האדריכל או המעצב מסמנים נקודה על התוכנית ומצמידים מוצר. הלקוח מאשר או מסמן בעיה. פריט מאושר הופך לשורת הזמנה עם מק\"ט ומחיר מפעל, והקבלן מקבל רשימה אחת עם מועדי אספקה."
+],
+"Ремонт и услуги для дома в одном месте. Частный клиент выбирает архитектора, дизайнера, подрядчика, бригаду или мастера по рейтингу и проводит конкурс среди нескольких исполнителей, чтобы получить лучшую цену. Заказ, договор, оплата и разбор споров идут внутри платформы. Материалы для работ покупаются по цене общего заказа.": [
+"Renovation and home services in one place. A private client chooses an architect, designer, contractor, crew or tradesperson by rating and runs a contest among several providers to get the best price. The order, contract, payment and dispute resolution happen inside the platform. Materials for the work are bought at the group order price.",
+"שיפוצים ושירותים לבית במקום אחד. לקוח פרטי בוחר אדריכל, מעצב, קבלן, צוות או בעל מקצוע לפי דירוג ועורך מכרז בין כמה נותני שירות כדי לקבל את המחיר הטוב ביותר. ההזמנה, החוזה, התשלום ויישוב מחלוקות מתבצעים בתוך הפלטפורמה. החומרים לעבודה נרכשים במחיר ההזמנה המשותפת."
+],
+"B2B-маркетплейс": [
+"B2B marketplace",
+"מרקטפלייס B2B"
+],
+"Компании из других отраслей покупают у заводов через групповую закупку и тендер. Их заказы идут на те же заводы, общий объём растёт, и условия улучшаются для всех. Экономия от 10% стоимости закупок.": [
+"Companies from other industries buy from factories through group purchasing and tender. Their orders go to the same factories, total volume grows and terms improve for everyone. Savings from 10% of procurement cost.",
+"חברות מענפים אחרים קונות ממפעלים דרך רכש קבוצתי ומכרז. ההזמנות שלהן הולכות לאותם מפעלים, ההיקף הכולל גדל והתנאים משתפרים לכולם. חיסכון של 10% ומעלה מעלות הרכש."
+],
+"Покупатель квартиры собирает одной корзиной всё для квартиры: кухню, сантехнику, плитку, мебель, бытовую технику, светильники и розетки. Это товары заводов, которые уже нашла закупочная платформа, по цене общего заказа. Заказ идёт через застройщика, ремонтную бригаду или партнёра по доставке. Цена товаров для квартиры ниже от 30%.": [
+"An apartment buyer puts everything for the apartment into one basket: kitchen, sanitary ware, tiles, furniture, appliances, lights and sockets. These are factory products the procurement platform has already found, at the group order price. The order goes through the developer, a renovation crew or a delivery partner. Prices of goods for the apartment lower from 30%.",
+"רוכש הדירה מרכיב בסל אחד את כל מה שהדירה צריכה: מטבח, כלים סניטריים, אריחים, רהיטים, מכשירי חשמל, גופי תאורה ושקעים. אלה מוצרי מפעלים שפלטפורמת הרכש כבר מצאה, במחיר ההזמנה המשותפת. ההזמנה עוברת דרך היזם, צוות שיפוצים או שותף משלוחים. מחירי המוצרים לדירה נמוכים ב-30% ומעלה."
+],
+"Покупателю:": [
+"For the buyer:",
+"לרוכש:"
+],
+"цена общего заказа и одна корзина вместо поиска по магазинам": [
+"the group order price and one basket instead of searching shops",
+"מחיר ההזמנה המשותפת וסל אחד במקום חיפוש בחנויות"
+],
+"Застройщику:": [
+"For the developer:",
+"ליזם:"
+],
+"изменения в квартире едут в той же заводской партии, и доход от них остаётся у застройщика": [
+"apartment changes travel in the same factory batch, and the income from them stays with the developer",
+"השינויים בדירה מגיעים באותה אצוות מפעל, וההכנסה מהם נשארת אצל היזם"
+],
+"Платформе:": [
+"For the platform:",
+"לפלטפורמה:"
+],
+"заказы покупателей увеличивают объём партии": [
+"buyers' orders increase the batch volume",
+"הזמנות הרוכשים מגדילות את היקף האצווה"
+],
+"Ипотека и оценка": [
+"Mortgage and valuation",
+"משכנתאות ושמאות"
+],
+"До подписания договора банки и ипотечные компании предлагают покупателю свои условия, а лицензированный оценщик оценивает квартиру, и оценка сразу попадает в заявку. Решение по кредиту принимает банк. Модуль подходит и для вторичного жилья, и для перекредитования.": [
+"Before the contract is signed, banks and mortgage companies offer the buyer their terms, and a licensed appraiser values the apartment; the valuation goes straight into the application. The bank decides on the loan. The module also works for resale homes and refinancing.",
+"לפני חתימת החוזה בנקים וחברות משכנתאות מציעים לרוכש את התנאים שלהם, ושמאי מוסמך מעריך את הדירה, וההערכה נכנסת מיד לבקשה. ההחלטה על ההלוואה מתקבלת בבנק. המודול מתאים גם לדירות יד שנייה ולמחזור משכנתאות."
+],
+"Модули для специалистов, ремонта, маркетплейсов, покупателей квартир и ипотеки.": [
+"Modules for specialists, renovation, marketplaces, apartment buyers and mortgages.",
+"מודולים לאנשי מקצוע, לשיפוצים, למרקטפלייסים, לרוכשי דירות ולמשכנתאות."
+],
+"B2C Marketplace для покупателя квартиры": [
+"B2C Marketplace for the apartment buyer",
+"B2C Marketplace לרוכש הדירה"
+],
+"Команда обсуждает чертежи": [
+"Team discussing drawings",
+"צוות דן בשרטוטים"
+],
+"Гостиная после ремонта": [
+"Living room after renovation",
+"סלון אחרי שיפוץ"
+],
+"Семья в новой квартире": [
+"Family in a new apartment",
+"משפחה בדירה חדשה"
+],
+"Пара с ключами от дома": [
+"Couple with house keys",
+"זוג עם מפתחות לבית"
+],
+"Рабочее место дизайнера с ноутбуком и планом": [
+"Designer's desk with a laptop and a plan",
+"שולחן עבודה של מעצב עם מחשב נייד ותוכנית"
+],
+"Строитель в каске и жилете на объекте": [
+"Builder in a helmet and vest on site",
+"פועל בנייה עם קסדה ואפוד באתר"
+],
+"Стеллажи склада с товарами": [
+"Warehouse racks with goods",
+"מדפי מחסן עם סחורה"
+],
+"Кухня в новой квартире": [
+"Kitchen in a new apartment",
+"מטבח בדירה חדשה"
+],
+"Финансирование в карточке сделки": [
+"Financing in the deal card",
+"מימון בכרטיס העסקה"
+],
+"Финансы и платежи — Magic AI": [
+"Finance and payments — Magic AI",
+"פיננסים ותשלומים — Magic AI"
+],
+"/ Финансы": [
+"/ Finance",
+"/ פיננסים"
+],
+"Финансовая эффективность": [
+"Financial efficiency",
+"יעילות פיננסית"
+],
+"Счета, карты, переводы, договоры, тендеры и подписки собраны в той же системе, где сделан заказ.": [
+"Invoices, cards, transfers, contracts, tenders and subscriptions are gathered in the same system where the order is placed.",
+"חשבוניות, כרטיסים, העברות, חוזים, מכרזים ומנויים מרוכזים באותה מערכת שבה בוצעה ההזמנה."
+],
+"02 / Финансы": [
+"02 / Finance",
+"02 / פיננסים"
+],
+"около 7%": [
+"about 7%",
+"כ-7%"
+],
+"от расходов, на цену которых система влияет напрямую": [
+"of costs whose price the system directly affects",
+"מההוצאות שהמערכת משפיעה ישירות על מחירן"
+],
+"Пример: крупный израильский застройщик с продажами ₪1 млрд в год экономит от ₪25 млн в год.": [
+"Example: a large Israeli developer with sales of ₪1 billion a year saves from ₪25 million a year.",
+"דוגמה: יזם ישראלי גדול עם מכירות של ₪1 מיליארד בשנה חוסך מ-₪25 מיליון בשנה."
+],
+"Меньше лишних платежей:": [
+"Fewer unnecessary payments:",
+"פחות תשלומים מיותרים:"
+],
+"двойные платежи и подменённые реквизиты ловятся до отправки": [
+"duplicate payments and substituted bank details are caught before sending",
+"תשלומים כפולים ופרטי חשבון שהוחלפו נתפסים לפני השליחה"
+],
+"Платите по договору:": [
+"Pay by the contract:",
+"משלמים לפי החוזה:"
+],
+"счёт сверяется с договором, актом и индексом": [
+"the invoice is checked against the contract, the completion certificate and the index",
+"החשבון מושווה לחוזה, לאישור הביצוע ולמדד"
+],
+"Дешевле переводы заводу": [
+"Cheaper transfers to the factory",
+"העברות זולות יותר למפעל"
+],
+"Карты с правилами": [
+"Cards with rules",
+"כרטיסים עם כללים"
+],
+"для прорабов и объектов": [
+"for site managers and sites",
+"למנהלי עבודה ולאתרים"
+],
+"Тендеры, подписки, НДС, обмен валюты, открытый банкинг": [
+"Tenders, subscriptions, VAT, currency exchange, open banking",
+"מכרזים, מנויים, מע\"מ, המרת מטבע, בנקאות פתוחה"
+],
+"Степень защиты на уровне банковских систем": [
+"Bank-grade level of security",
+"רמת הגנה ברמה של מערכות בנקאיות"
+],
+"Меньше лишних платежей": [
+"Fewer unnecessary payments",
+"פחות תשלומים מיותרים"
+],
+"Двойные платежи, ошибки в сумме и подменённые реквизиты ловятся до отправки денег.": [
+"Duplicate payments, wrong amounts and substituted bank details are caught before money is sent.",
+"תשלומים כפולים, טעויות בסכום ופרטי חשבון שהוחלפו נתפסים לפני שהכסף יוצא."
+],
+"Платите по договору": [
+"Pay by the contract",
+"משלמים לפי החוזה"
+],
+"Счёт подрядчика сверяется с договором, актом и индексом. Переплата видна до оплаты.": [
+"The contractor's invoice is checked against the contract, the completion certificate and the index. Overpayment is visible before payment.",
+"חשבון הקבלן מושווה לחוזה, לאישור הביצוע ולמדד. תשלום עודף נראה לפני התשלום."
+],
+"Платёж заводу из той же системы, где сделан заказ, быстрее и дешевле обычного банковского перевода.": [
+"Payment to the factory from the same system where the order was placed, faster and cheaper than a regular bank transfer.",
+"תשלום למפעל מאותה מערכת שבה בוצעה ההזמנה, מהיר וזול יותר מהעברה בנקאית רגילה."
+],
+"Прорабам и объектам карты с лимитами, которые работают только у разрешённых продавцов.": [
+"Cards with limits for site managers and sites that work only at approved vendors.",
+"כרטיסים עם מגבלות למנהלי עבודה ולאתרים, שפועלים רק אצל ספקים מורשים."
+],
+"Проверки": [
+"Checks",
+"בדיקות"
+],
+"Что система смотрит до оплаты": [
+"What the system checks before payment",
+"מה המערכת בודקת לפני התשלום"
+],
+"Тендеры и проверки до оплаты экономят около 7% расходов, на цену которых система влияет напрямую: закупок через тендер и расходов офиса.": [
+"Tenders and checks before payment save about 7% of costs whose price the system directly affects: procurement through tender and office expenses.",
+"מכרזים ובדיקות לפני התשלום חוסכים כ-7% מההוצאות שהמערכת משפיעה ישירות על מחירן: רכש במכרז והוצאות משרד."
+],
+"Проверка": [
+"Check",
+"בדיקה"
+],
+"Как работает": [
+"How it works",
+"איך זה עובד"
+],
+"Тендеры на закупки в Израиле": [
+"Procurement tenders in Israel",
+"מכרזי רכש בישראל"
+],
+"Система запрашивает цены у нескольких продавцов или проводит обратный аукцион.": [
+"The system requests prices from several vendors or runs a reverse auction.",
+"המערכת מבקשת מחירים מכמה ספקים או עורכת מכרז הפוך."
+],
+"Счета подрядчиков": [
+"Contractor invoices",
+"חשבונות קבלנים"
+],
+"Счёт сверяется с договором: цена за единицу, объём по акту, надбавка за рост индекса, гарантийное удержание.": [
+"The invoice is checked against the contract: unit price, volume per completion certificate, index-linked surcharge, retention.",
+"החשבון מושווה לחוזה: מחיר ליחידה, היקף לפי אישור הביצוע, תוספת הצמדה למדד, עיכבון."
+],
+"Двойные и ошибочные платежи": [
+"Duplicate and erroneous payments",
+"תשלומים כפולים ושגויים"
+],
+"Тот же счёт под другим номером, ошибка в сумме или чужие реквизиты. Платёж останавливается до отправки.": [
+"The same invoice under a different number, a wrong amount or someone else's bank details. The payment is stopped before sending.",
+"אותה חשבונית עם מספר אחר, טעות בסכום או פרטי חשבון של מישהו אחר. התשלום נעצר לפני השליחה."
+],
+"Программы и подписки": [
+"Software and subscriptions",
+"תוכנות ומנויים"
+],
+"Видно, сколько мест реально используется. Перед продлением приходит напоминание и подсказка, о чём договариваться.": [
+"You see how many seats are really used. Before renewal you get a reminder and a hint on what to negotiate.",
+"רואים כמה רישיונות באמת בשימוש. לפני החידוש מגיעה תזכורת והמלצה על מה לנהל משא ומתן."
+],
+"Правила для карт": [
+"Card rules",
+"כללים לכרטיסים"
+],
+"Карта работает только у разрешённых продавцов и в пределах лимита.": [
+"A card works only at approved vendors and within its limit.",
+"הכרטיס פועל רק אצל ספקים מורשים ובמסגרת המגבלה."
+],
+"НДС": [
+"VAT",
+"מע\"מ"
+],
+"Платёж по счёту без номера распределения (מספר הקצאה) ждёт, пока номер не появится.": [
+"Payment on an invoice without an allocation number (מספר הקצאה) waits until the number appears.",
+"תשלום על חשבונית בלי מספר הקצאה ממתין עד שהמספר יופיע."
+],
+"Ранняя оплата": [
+"Early payment",
+"תשלום מוקדם"
+],
+"Подсказка, когда выгодно заплатить раньше за скидку и где разместить свободные деньги у партнёра.": [
+"A hint on when it pays to pay earlier for a discount and where to place free cash with a partner.",
+"המלצה מתי כדאי לשלם מוקדם תמורת הנחה ואיפה להפקיד כסף פנוי אצל שותף."
+],
+"Учтены израильские правила: номер распределения счёта, налог у источника, индексация по строительному индексу.": [
+"Israeli rules are covered: invoice allocation number, withholding tax, construction index linkage.",
+"הכללים הישראליים מטופלים: מספר הקצאה לחשבונית, ניכוי מס במקור, הצמדה למדד תשומות הבנייה."
+],
+"Условия для участников пилота": [
+"Terms for pilot participants",
+"תנאים למשתתפי הפיילוט"
+],
+"Платформа берёт на себя часть финансирования закупки, а вы платите за товар после получения заказа.": [
+"The platform takes on part of the purchase financing, and you pay for the goods after you receive the order.",
+"הפלטפורמה לוקחת על עצמה חלק מהמימון של הרכש, ואתם משלמים על הסחורה אחרי קבלת ההזמנה."
+],
+"Только для участников пилота": [
+"Only for pilot participants",
+"רק למשתתפי הפיילוט"
+],
+"Magic AI вносит за вас предоплату 20%, рассрочку дают финансовые партнёры. Первый год без абонентской платы.": [
+"Magic AI pays the 20% prepayment for you, financial partners provide instalments. The first year has no subscription fee.",
+"Magic AI משלמת עבורכם את המקדמה של 20%, ושותפים פיננסיים נותנים פריסת תשלומים. השנה הראשונה ללא דמי מנוי."
+],
+"Агентам: 1% от оборота закупок и 20% нашего дохода от 107 функций вместо 10% на время пилота.": [
+"For agents: 1% of procurement turnover and 20% of our income from 107 functions instead of 10% during the pilot.",
+"לסוכנים: 1% ממחזור הרכש ו-20% מההכנסה שלנו מ-107 הפונקציות במקום 10%, בתקופת הפיילוט."
+],
+"Платёжная система": [
+"Payment system",
+"מערכת תשלומים"
+],
+"Платёжная система под брендом Magic на международной карточной сети, через лицензированных партнёров. Деньги клиента держат банки и лицензированные партнёры. Решение о каждом платеже принимает человек.": [
+"A Magic-branded payment system on an international card network, through licensed partners. Client money is held by banks and licensed partners. A person decides on every payment.",
+"מערכת תשלומים במותג Magic על רשת כרטיסים בינלאומית, דרך שותפים מורשים. כספי הלקוח מוחזקים בבנקים ואצל שותפים מורשים. על כל תשלום מחליט אדם."
+],
+"Счета": [
+"Accounts",
+"חשבונות"
+],
+"в Израиле и за рубежом через банки-партнёры": [
+"in Israel and abroad through partner banks",
+"בישראל ובחו\"ל דרך בנקים שותפים"
+],
+"Переводы заводу": [
+"Transfers to the factory",
+"העברות למפעל"
+],
+"из той же системы, где сделан заказ. Например, израильская компания платит заводу в Китае со своего счёта в шекелях": [
+"from the same system where the order was placed. For example, an Israeli company pays a factory in China from its shekel account",
+"מאותה מערכת שבה בוצעה ההזמנה. לדוגמה, חברה ישראלית משלמת למפעל בסין מהחשבון שלה בשקלים"
+],
+"Обмен валюты": [
+"Currency exchange",
+"המרת מטבע"
+],
+"внутри платежа": [
+"inside the payment",
+"בתוך התשלום"
+],
+"Корпоративные карты": [
+"Corporate cards",
+"כרטיסים עסקיים"
+],
+", виртуальные и физические, с лимитами для офиса, прорабов и объектов": [
+", virtual and physical, with limits for the office, site managers and sites",
+", וירטואליים ופיזיים, עם מגבלות למשרד, למנהלי עבודה ולאתרים"
+],
+"Открытый банкинг.": [
+"Open banking.",
+"בנקאות פתוחה."
+],
+"Счета в израильских банках видны на одном экране": [
+"Accounts in Israeli banks are visible on one screen",
+"החשבונות בבנקים בישראל מוצגים במסך אחד"
+],
+"Платежи от ИИ-агентов.": [
+"Payments from AI agents.",
+"תשלומים מסוכני AI."
+],
+"Агент готовит платёж по правилам компании, человек подтверждает": [
+"The agent prepares a payment under the company's rules, a person confirms",
+"הסוכן מכין תשלום לפי כללי החברה, ואדם מאשר"
+],
+"Крупные оплаты заводу также идут через аккредитив банка клиента. Решение о кредите принимает банк.": [
+"Large payments to the factory also go through the client's bank letter of credit. The bank decides on credit.",
+"תשלומים גדולים למפעל עוברים גם דרך מכתב אשראי של הבנק של הלקוח. ההחלטה על אשראי מתקבלת בבנק."
+],
+"Проверка платежей до отправки и платёжная система Magic.": [
+"Payment checks before sending and the Magic payment system.",
+"בדיקת תשלומים לפני השליחה ומערכת התשלומים של Magic."
+],
+"Сверка счёта подрядчика с договором": [
+"Contractor invoice checked against the contract",
+"חשבון הקבלן מושווה לחוזה"
+],
+"Калькулятор и расчёты на бумаге": [
+"Calculator and calculations on paper",
+"מחשבון וחישובים על נייר"
+],
+"Весы на рабочем столе": [
+"Scales on a desk",
+"מאזניים על שולחן העבודה"
+],
+"Контейнерный порт сверху": [
+"Container port from above",
+"נמל מכולות ממבט על"
+],
+"Рабочий стол с ноутбуком": [
+"Desk with a laptop",
+"שולחן עבודה עם מחשב נייד"
+],
+"Magic AI — платформа для строительного рынка": [
+"Magic AI — a platform for the construction market",
+"Magic AI — פלטפורמה לשוק הבנייה"
+],
+"Международная": [
+"International",
+"פלטפורמת"
+],
+"AI-финансово-транзакционная платформа": [
+"AI financial and transaction platform",
+"AI פיננסית-⁠טרנזקציונית"
+],
+"для строительного рынка": [
+"for the construction market",
+"בינלאומית לשוק הבנייה"
+],
+"Уникально:": [
+"Unique:",
+"ייחודי:"
+],
+"ИИ объединяет заявки сотен компаний в один заказ, проводит тендер среди тысяч заводов и обеспечивает финансовую эффективность. Конкурентов в мире по полноте функционала экосистемы нет, а компания-аналог с меньшим функционалом уже стоит десятки миллиардов долларов.": [
+"AI combines the requests of hundreds of companies into one order, runs a tender among thousands of factories and ensures financial efficiency. No competitor in the world matches the full functionality of the ecosystem, and an analogue company with less functionality is already worth tens of billions of dollars.",
+"ה-AI מאחד את הבקשות של מאות חברות להזמנה אחת, מקיים מכרז בין אלפי מפעלים ומבטיח יעילות פיננסית. אין בעולם מתחרים בשלמות הפונקציונליות של האקוסיסטם, וחברה דומה עם פחות פונקציונליות כבר שווה עשרות מיליארדי דולרים."
+],
+"Застройщики": [
+"Developers",
+"יזמים"
+],
+"Подрядчики": [
+"Contractors",
+"קבלנים"
+],
+"Архитекторы и дизайнеры": [
+"Architects and designers",
+"אדריכלים ומעצבים"
+],
+"Импортёры": [
+"Importers",
+"יבואנים"
+],
+"Покупатели квартир": [
+"Apartment buyers",
+"רוכשי דירות"
+],
+"Проектные менеджеры": [
+"Project managers",
+"מנהלי פרויקטים"
+],
+"Заводы и бренды": [
+"Factories and brands",
+"מפעלים ומותגים"
+],
+"Банки и ипотека": [
+"Banks and mortgages",
+"בנקים ומשכנתאות"
+],
+"Технологические партнёры": [
+"Technology partners",
+"שותפים טכנולוגיים"
+],
+"01 / Закупки": [
+"01 / Procurement",
+"01 / רכש"
+],
+"Уникальная система закупок": [
+"A unique procurement system",
+"מערכת רכש ייחודית"
+],
+"более 10%": [
+"over 10%",
+"יותר מ-10%"
+],
+"экономия от стоимости закупок (в зависимости от объёма)": [
+"savings on procurement cost (depending on volume)",
+"חיסכון בעלות הרכש (בהתאם להיקף)"
+],
+"Пример: крупный израильский застройщик с продажами ₪1 млрд в год экономит на закупках от ₪30 млн в год.": [
+"Example: a large Israeli developer with sales of ₪1 billion a year saves from ₪30 million a year on procurement.",
+"דוגמה: יזם ישראלי גדול עם מכירות של ₪1 מיליארד בשנה חוסך ברכש החל מ-₪30 מיליון בשנה."
+],
+"ИИ Magic AI собирает заявки сотен компаний на одинаковые товары в один общий заказ напрямую с завода и проводит тендер среди тысяч заводов.": [
+"Magic AI's AI collects requests from hundreds of companies for identical goods into one group order directly from the factory and runs a tender among thousands of factories.",
+"ה-AI של Magic AI אוסף בקשות של מאות חברות למוצרים זהים להזמנה משותפת אחת ישירות מהמפעל ומקיים מכרז בין אלפי מפעלים."
+],
+"Нет выгоды, нет покупки:": [
+"No benefit, no purchase:",
+"אין תועלת, אין רכישה:"
+],
+"если цена не ниже нынешней, позиция в закупку не идёт": [
+"if the price is not lower than the current one, the item does not go to purchase",
+"אם המחיר אינו נמוך מהמחיר הנוכחי, הפריט לא נכנס לרכש"
+],
+"Полная стоимость:": [
+"Full cost:",
+"עלות מלאה:"
+],
+"завод, перевозка, страхование, пошлина, налоги, надзор, порт": [
+"factory, shipping, insurance, duty, taxes, supervision, port",
+"מפעל, הובלה, ביטוח, מכס, מסים, פיקוח, נמל"
+],
+"Импорт:": [
+"Import:",
+"יבוא:"
+],
+"договор с заводом у вашей компании; растаможку, проверку партии, перевозку и хранение организует Magic AI": [
+"the contract with the factory is with your company; customs clearance, batch inspection, shipping and storage are organised by Magic AI",
+"החוזה עם המפעל הוא של החברה שלכם; שחרור מהמכס, בדיקת המשלוח, הובלה ואחסון מתבצעים על ידי Magic AI"
+],
+"Подробнее о закупках": [
+"More about procurement",
+"עוד על הרכש"
+],
+"Подробнее о финансах": [
+"More about finance",
+"עוד על הפיננסים"
+],
+"03 / Другие модули бизнес-оптимизации и дополнительной прибыли — 107 функций": [
+"03 / Other modules for business optimisation and additional profit — 107 functions",
+"03 / מודולים נוספים לאופטימיזציה עסקית ולרווח נוסף — 107 פונקציות"
+],
+"Оптимизация бизнес-процессов": [
+"Business process optimisation",
+"אופטימיזציה של תהליכים עסקיים"
+],
+"Контроль стройки": [
+"Construction control",
+"בקרת בנייה"
+],
+"Продажи квартир: 28 функций": [
+"Apartment sales: 28 functions",
+"מכירת דירות: 28 פונקציות"
+],
+"B2C-витрина": [
+"B2C showcase",
+"חלון ראווה B2C"
+],
+"Интеграции: SAP, Oracle": [
+"Integrations: SAP, Oracle",
+"ממשקים: SAP, Oracle"
+],
+"Продажи квартир: 28 функций —": [
+"Apartment sales: 28 functions —",
+"מכירת דירות: 28 פונקציות —"
+],
+"Пример: крупный застройщик с продажами ₪1 млрд в год получает от ₪25 млн дополнительной прибыли в год.": [
+"Example: a large developer with sales of ₪1 billion a year gets from ₪25 million of additional profit a year.",
+"דוגמה: יזם גדול עם מכירות של ₪1 מיליארד בשנה מקבל החל מ-₪25 מיליון רווח נוסף בשנה."
+],
+"Присоединяйтесь к пилоту": [
+"Join the pilot",
+"הצטרפו לפיילוט"
+],
+"Станьте одним из первых пользователей и получите уникальные преимущества. Вы не вкладываете в закупку ни копейки.": [
+"Become one of the first users and get unique benefits. You do not invest a single shekel in the purchase.",
+"היו בין המשתמשים הראשונים וקבלו יתרונות ייחודיים. אינכם משקיעים ברכש אף שקל."
+],
+"Оплата после получения": [
+"Payment after receipt",
+"תשלום לאחר קבלה"
+],
+"за товар вы платите, когда заказ у вас": [
+"you pay for the goods when the order is with you",
+"משלמים על הסחורה כשההזמנה אצלכם"
+],
+"Предоплату 20% вносит Magic AI": [
+"Magic AI makes the 20% prepayment",
+"את המקדמה של 20% משלמת Magic AI"
+],
+"за вас, а не вы": [
+"for you, not you",
+"במקומכם, לא אתם"
+],
+"Рассрочка если понадобится": [
+"Instalments if needed",
+"תשלומים במידת הצורך"
+],
+"через финансовых партнёров": [
+"through financial partners",
+"דרך שותפים פיננסיים"
+],
+"Первый год бесплатно": [
+"First year free",
+"שנה ראשונה חינם"
+],
+"без абонентской платы": [
+"no subscription fee",
+"ללא דמי מנוי"
+],
+"Агентам:": [
+"For agents:",
+"לסוכנים:"
+],
+"1% от оборота закупок и 20% нашего дохода от 107 функций вместо 10% на время пилота.": [
+"1% of procurement turnover and 20% of our income from the 107 functions instead of 10% for the duration of the pilot.",
+"1% ממחזור הרכש ו-20% מההכנסה שלנו מ-107 הפונקציות במקום 10% לתקופת הפיילוט."
+],
+"04 / Общий заказ": [
+"04 / Group order",
+"04 / הזמנה משותפת"
+],
+"Групповая закупка и тендер снижают цену": [
+"Group purchasing and a tender lower the price",
+"רכש קבוצתי ומכרז מורידים את המחיר"
+],
+"Экономия более 10% от стоимости закупок через платформу, в зависимости от объёма: общий заказ и тендер среди тысяч заводов дают цену ниже самой низкой цены в Израиле. Каждая компания остаётся отдельным покупателем.": [
+"Savings of over 10% on the cost of purchases through the platform, depending on volume: a group order and a tender among thousands of factories give a price below the lowest price in Israel. Each company remains a separate buyer.",
+"חיסכון של יותר מ-10% בעלות הרכש דרך הפלטפורמה, בהתאם להיקף: הזמנה משותפת ומכרז בין אלפי מפעלים נותנים מחיר נמוך מהמחיר הנמוך ביותר בישראל. כל חברה נשארת קונה נפרד."
+],
+"Все пользователи платформы": [
+"All platform users",
+"כל משתמשי הפלטפורמה"
+],
+"Производства": [
+"Manufacturers",
+"מפעלי ייצור"
+],
+"Гостиницы": [
+"Hotels",
+"בתי מלון"
+],
+"Общий заказ": [
+"Group order",
+"הזמנה משותפת"
+],
+"Сотни заявок на один товар. Magic AI собирает совместимые заявки разных компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.": [
+"Hundreds of requests for one product. Magic AI collects compatible requests from different companies into one batch and runs a tender among thousands of factories worldwide.",
+"מאות בקשות למוצר אחד. Magic AI אוסף בקשות תואמות של חברות שונות למשלוח אחד ומקיים מכרז בין אלפי מפעלים מכל העולם."
+],
+"Завод назначает платформе цену за весь объём партии": [
+"The factory sets the platform a price for the whole batch volume",
+"המפעל קובע לפלטפורמה מחיר לכל היקף המשלוח"
+],
+"Каждый участник заключает с заводом договор по своей цене. Цена зависит от объёма покупки и срочности доставки": [
+"Each participant signs a contract with the factory at its own price. The price depends on the purchase volume and delivery urgency",
+"כל משתתף חותם עם המפעל על חוזה במחיר משלו. המחיר תלוי בהיקף הרכישה ובדחיפות האספקה"
+],
+"Гибкие условия логистики и оплаты": [
+"Flexible logistics and payment terms",
+"תנאי לוגיסטיקה ותשלום גמישים"
+],
+"Хранение и обслуживание в Израиле по гарантированной минимальной стоимости: на хранении и доставке Magic AI ничего не зарабатывает": [
+"Storage and handling in Israel at a guaranteed minimum cost: Magic AI earns nothing on storage and delivery",
+"אחסון וטיפול בישראל בעלות מינימלית מובטחת: Magic AI לא מרוויחה דבר על אחסון ומשלוח"
+],
+"Цена ниже за счёт объёма": [
+"Lower price through volume",
+"מחיר נמוך יותר בזכות ההיקף"
+],
+"Новая цена стоит рядом с той, по которой вы покупаете сейчас. Она зависит от объёма заказа.": [
+"The new price stands next to the one you buy at now. It depends on the order volume.",
+"המחיר החדש מוצג לצד המחיר שבו אתם קונים היום. הוא תלוי בהיקף ההזמנה."
+],
+"Сравнение по полной стоимости": [
+"Comparison by full cost",
+"השוואה לפי עלות מלאה"
+],
+"Цена завода, перевозка, страхование, пошлина, налоги, надзор и порт. За счёт объёма ниже и эти расходы, а также хранение и логистика внутри страны.": [
+"Factory price, shipping, insurance, duty, taxes, supervision and port. Thanks to volume these costs are lower too, as are storage and domestic logistics.",
+"מחיר מפעל, הובלה, ביטוח, מכס, מסים, פיקוח ונמל. בזכות ההיקף גם עלויות אלה נמוכות יותר, וכן האחסון והלוגיסטיקה בתוך הארץ."
+],
+"Нет выгоды, нет покупки": [
+"No benefit, no purchase",
+"אין תועלת, אין רכישה"
+],
+"Если общий заказ не дал цену ниже нынешней, позиция в закупку не идёт.": [
+"If the group order did not give a price lower than the current one, the item does not go to purchase.",
+"אם ההזמנה המשותפת לא נתנה מחיר נמוך מהמחיר הנוכחי, הפריט לא נכנס לרכש."
+],
+"05 / Финансы": [
+"05 / Finance",
+"05 / פיננסים"
+],
+"Около 7% от расходов, на цену которых система влияет напрямую: закупки через тендер и расходы офиса.": [
+"About 7% of the costs whose price the system influences directly: tender purchases and office costs.",
+"כ-7% מההוצאות שהמערכת משפיעה ישירות על מחירן: רכש במכרז והוצאות משרד."
+],
+"Платёж заводу из той же системы, где сделан заказ, быстрее и дешевле обычного перевода.": [
+"Payment to the factory from the same system where the order is placed is faster and cheaper than a regular transfer.",
+"תשלום למפעל מאותה מערכת שבה בוצעה ההזמנה מהיר וזול יותר מהעברה רגילה."
+],
+"Что ещё делает система": [
+"What else the system does",
+"מה עוד המערכת עושה"
+],
+"Тендеры в Израиле:": [
+"Tenders in Israel:",
+"מכרזים בישראל:"
+],
+"цены от нескольких продавцов или обратный аукцион": [
+"prices from several sellers or a reverse auction",
+"מחירים מכמה מוכרים או מכרז הפוך"
+],
+"Программы и подписки:": [
+"Software and subscriptions:",
+"תוכנות ומנויים:"
+],
+"видно, сколько мест реально используется, напоминание перед продлением": [
+"you see how many seats are really used, a reminder before renewal",
+"רואים כמה רישיונות באמת בשימוש, תזכורת לפני חידוש"
+],
+"НДС и израильские правила:": [
+"VAT and Israeli rules:",
+"מע\"מ וכללים ישראליים:"
+],
+"номер распределения счёта, налог у источника, строительный индекс": [
+"invoice allocation number, withholding tax, construction index",
+"מספר הקצאה לחשבונית, ניכוי מס במקור, מדד תשומות הבנייה"
+],
+"Ранняя оплата:": [
+"Early payment:",
+"תשלום מוקדם:"
+],
+"подсказка, когда выгодно заплатить раньше за скидку": [
+"a hint when it pays to pay earlier for a discount",
+"המלצה מתי כדאי לשלם מוקדם תמורת הנחה"
+],
+"Счета и обмен валюты:": [
+"Accounts and currency exchange:",
+"חשבונות והמרת מטבע:"
+],
+"в Израиле и за рубежом через банки-партнёры, обмен внутри платежа": [
+"in Israel and abroad through partner banks, exchange inside the payment",
+"בישראל ובחו\"ל דרך בנקים שותפים, המרה בתוך התשלום"
+],
+"Открытый банкинг:": [
+"Open banking:",
+"בנקאות פתוחה:"
+],
+"счета в израильских банках на одном экране": [
+"accounts in Israeli banks on one screen",
+"חשבונות בבנקים ישראליים במסך אחד"
+],
+"06 / Путь заказа": [
+"06 / Order path",
+"06 / מסלול ההזמנה"
+],
+"От заявки до приёмки в одном кабинете": [
+"From request to acceptance in one personal area",
+"מהבקשה ועד הקבלה באזור אישי אחד"
+],
+"Поиск заводов, рассылку, сравнение и проверку документов делает программа. Полная стоимость до объекта, срок и надёжность завода видны по каждой позиции. Любой шаг можно перевести в режим, где нужно подтверждение человека.": [
+"The software searches for factories, sends requests, compares and checks documents. The full cost to the site, lead time and factory reliability are visible for each item. Any step can be switched to a mode that needs human confirmation.",
+"התוכנה מחפשת מפעלים, שולחת בקשות, משווה ובודקת מסמכים. העלות המלאה עד לאתר, זמן האספקה ואמינות המפעל מוצגים לכל פריט. כל שלב אפשר להעביר למצב שדורש אישור של אדם."
+],
+"Регистрация": [
+"Registration",
+"הרשמה"
+],
+"Бесплатно.": [
+"Free.",
+"חינם."
+],
+"Заявка": [
+"Request",
+"בקשה"
+],
+"Через форму, файл Excel или каталог заводов.": [
+"Via a form, an Excel file or the factory catalogue.",
+"דרך טופס, קובץ Excel או קטלוג המפעלים."
+],
+"Артикулы": [
+"Item codes",
+"מק\"טים"
+],
+"Magic AI приводит позиции к единым артикулам.": [
+"Magic AI maps items to unified item codes.",
+"Magic AI ממפה את הפריטים למק\"טים אחידים."
+],
+"Тендер": [
+"Tender",
+"מכרז"
+],
+"Запросы уходят заводам в разных странах.": [
+"Requests go to factories in different countries.",
+"הבקשות נשלחות למפעלים במדינות שונות."
+],
+"Предложение": [
+"Offer",
+"הצעה"
+],
+"По каждой позиции три лучших завода.": [
+"Three best factories for each item.",
+"שלושת המפעלים הטובים ביותר לכל פריט."
+],
+"Договор": [
+"Contract",
+"חוזה"
+],
+"Клиент заключает его напрямую с заводом.": [
+"The client signs it directly with the factory.",
+"הלקוח חותם עליו ישירות מול המפעל."
+],
+"Финансирование": [
+"Financing",
+"מימון"
+],
+"Решение принимает банк.": [
+"The bank makes the decision.",
+"ההחלטה מתקבלת בבנק."
+],
+"Инспекция и доставка": [
+"Inspection and delivery",
+"בדיקה ומשלוח"
+],
+"Проверка партии на заводе, перевозка до порта и объекта.": [
+"Batch inspection at the factory, shipping to the port and the site.",
+"בדיקת המשלוח במפעל, הובלה לנמל ולאתר."
+],
+"Приёмка": [
+"Acceptance",
+"קבלה"
+],
+"Документы и статус в кабинете клиента.": [
+"Documents and status in the client's personal area.",
+"מסמכים וסטטוס באזור האישי של הלקוח."
+],
+"Сделка": [
+"Deal",
+"עסקה"
+],
+"Клиент вводит заявку": [
+"The client enters a request",
+"הלקוח מזין בקשה"
+],
+"Позиции вручную или из Excel, дата поставки на объект и цена, по которой клиент покупает сейчас. Magic AI приводит строки к артикулам и спрашивает, если что-то неясно.": [
+"Items manually or from Excel, the delivery date to the site and the price the client buys at now. Magic AI maps the lines to item codes and asks if something is unclear.",
+"פריטים ידנית או מ-Excel, תאריך האספקה לאתר והמחיר שבו הלקוח קונה היום. Magic AI ממפה את השורות למק\"טים ושואל אם משהו לא ברור."
+],
+"Тендер идёт": [
+"The tender is running",
+"המכרז מתנהל"
+],
+"Видно, сколько заводов участвует, на каком раунде каждая позиция и насколько общий заказ больше собственного объёма клиента.": [
+"You see how many factories take part, which round each item is in and how much larger the group order is than the client's own volume.",
+"רואים כמה מפעלים משתתפים, באיזה סבב נמצא כל פריט וכמה ההזמנה המשותפת גדולה מההיקף של הלקוח עצמו."
+],
+"Три лучших завода": [
+"Three best factories",
+"שלושת המפעלים הטובים ביותר"
+],
+"Полная стоимость с разбивкой по статьям, срок, история надёжности завода и разница с нынешней ценой клиента.": [
+"Full cost broken down by item, lead time, factory reliability history and the difference from the client's current price.",
+"עלות מלאה עם פירוט לפי סעיפים, זמן אספקה, היסטוריית אמינות המפעל וההפרש מהמחיר הנוכחי של הלקוח."
+],
+"После выбора завода": [
+"After the factory is chosen",
+"אחרי בחירת המפעל"
+],
+"Предложения банков по финансированию, статус аккредитива, шаги от договора до доставки и все документы в одной ленте.": [
+"Bank financing offers, letter of credit status, steps from contract to delivery and all documents in one feed.",
+"הצעות מימון של בנקים, סטטוס מכתב האשראי, השלבים מהחוזה ועד המשלוח וכל המסמכים בפיד אחד."
+],
+"07 / Вся экосистема": [
+"07 / The whole ecosystem",
+"07 / כל האקוסיסטם"
+],
+"107 функций в одной системе": [
+"107 functions in one system",
+"107 פונקציות במערכת אחת"
+],
+"Стройка, процессы, продажи, маркетплейсы и сервис работают на тех же данных, что закупки и финансы. Выгода считается один раз, решения принимает человек.": [
+"Construction, processes, sales, marketplaces and service work on the same data as procurement and finance. The benefit is counted once, a person makes the decisions.",
+"בנייה, תהליכים, מכירות, מרקטפלייסים ושירות עובדים על אותם נתונים כמו הרכש והפיננסים. התועלת נספרת פעם אחת, ההחלטות מתקבלות על ידי אדם."
+],
+"от 1,5%": [
+"from 1.5%",
+"החל מ-1.5%"
+],
+"стоимости стройки: меньше задержек, простоя бригад и переделок": [
+"of construction cost: fewer delays, idle crews and rework",
+"מעלות הבנייה: פחות עיכובים, השבתת צוותים ועבודות חוזרות"
+],
+"от 1%": [
+"from 1%",
+"החל מ-1%"
+],
+"стоимости материалов: меньше потерь на объекте, ошибки видны заранее": [
+"of materials cost: fewer losses on site, errors visible in advance",
+"מעלות החומרים: פחות אובדן באתר, טעויות נראות מראש"
+],
+"от 15%": [
+"from 15%",
+"החל מ-15%"
+],
+"ИИ-агенты": [
+"AI agents",
+"סוכני AI"
+],
+"фонда оплаты труда офиса и продаж: заявки, счета, документы, согласования": [
+"of the office and sales payroll: requests, invoices, documents, approvals",
+"מעלות השכר של המשרד והמכירות: בקשות, חשבוניות, מסמכים, אישורים"
+],
+"Список материалов из архитектурных программ и систем наблюдения за стройкой уходит в тендер заранее": [
+"The materials list from architectural programs and site monitoring systems goes to tender in advance",
+"רשימת החומרים מתוכנות אדריכלות וממערכות מעקב אחר הבנייה נשלחת למכרז מראש"
+],
+"от 11%": [
+"from 11%",
+"החל מ-11%"
+],
+"Продажи квартир, 28 функций": [
+"Apartment sales, 28 functions",
+"מכירת דירות, 28 פונקציות"
+],
+"валовой прибыли от продажи квартир: больше сделок и сделки крупнее": [
+"of gross profit from apartment sales: more deals and bigger deals",
+"מהרווח הגולמי ממכירת דירות: יותר עסקאות ועסקאות גדולות יותר"
+],
+"от 8%": [
+"from 8%",
+"החל מ-8%"
+],
+"Сервис жильцов, 50 функций": [
+"Resident service, 50 functions",
+"שירות לדיירים, 50 פונקציות"
+],
+"расходов на обслуживание дома и доход от услуг для жильцов": [
+"of building maintenance costs, plus income from services for residents",
+"מהוצאות אחזקת הבניין, וגם הכנסה משירותים לדיירים"
+],
+"от 30%": [
+"from 30%",
+"החל מ-30%"
+],
+"цены кухни, сантехники, плитки, мебели и техники для квартиры": [
+"of the price of the kitchen, plumbing, tiles, furniture and appliances for the apartment",
+"ממחיר המטבח, הכלים הסניטריים, האריחים, הריהוט ומכשירי החשמל לדירה"
+],
+"от 10%": [
+"from 10%",
+"החל מ-10%"
+],
+"закупок компаний вне стройки: гостиницы, производства и другие": [
+"of companies' purchases outside construction: hotels, manufacturers and others",
+"מהרכש של חברות מחוץ לבנייה: בתי מלון, מפעלי ייצור ואחרים"
+],
+"08 / Для кого": [
+"08 / Who it is for",
+"08 / למי זה מתאים"
+],
+"Своя выгода для каждого": [
+"A benefit for everyone",
+"תועלת לכל אחד"
+],
+"Ниже расходы на материалы и больше выручки от продаж. Покупатель квартиры остаётся вашим клиентом и после сдачи дома.": [
+"Lower material costs and more sales revenue. The apartment buyer stays your client after the building is handed over.",
+"הוצאות נמוכות יותר על חומרים ויותר הכנסות ממכירות. רוכש הדירה נשאר הלקוח שלכם גם אחרי מסירת הבניין."
+],
+"Экономия более 10% на закупках, в зависимости от объёма. Материал приезжает к тому этапу, на котором он нужен.": [
+"Savings of over 10% on procurement, depending on volume. Material arrives at the stage where it is needed.",
+"חיסכון של יותר מ-10% ברכש, בהתאם להיקף. החומר מגיע בשלב שבו הוא נדרש."
+],
+"Ремонту и отделке": [
+"Renovation and finishing",
+"שיפוץ וגמר"
+],
+"Повторяющиеся комплекты по цене общего заказа. Смета и заказ в одном месте, меньше переделок и простоев.": [
+"Repeating sets at the group order price. Estimate and order in one place, less rework and downtime.",
+"ערכות חוזרות במחיר ההזמנה המשותפת. כתב כמויות והזמנה במקום אחד, פחות עבודות חוזרות והשבתות."
+],
+"Архитекторам и дизайнерам": [
+"Architects and designers",
+"אדריכלים ומעצבים"
+],
+"Проектируете с ценой и сроком завода, а не магазина. Новые заказчики через маркетплейс.": [
+"You design with the factory's price and lead time, not the shop's. New clients through the marketplace.",
+"מתכננים עם המחיר וזמן האספקה של המפעל, לא של החנות. לקוחות חדשים דרך המרקטפלייס."
+],
+"Мебель, текстиль и расходные материалы напрямую у заводов: экономия от 10% на закупках вне стройки.": [
+"Furniture, textiles and consumables directly from factories: savings from 10% on purchases outside construction.",
+"ריהוט, טקסטיל וחומרים מתכלים ישירות מהמפעלים: חיסכון החל מ-10% ברכש מחוץ לבנייה."
+],
+"Покупателям квартир": [
+"Apartment buyers",
+"רוכשי דירות"
+],
+"Кухня, сантехника и плитка по цене общего заказа одной корзиной через застройщика.": [
+"Kitchen, plumbing and tiles at the group order price in one basket through the developer.",
+"מטבח, כלים סניטריים ואריחים במחיר ההזמנה המשותפת בסל אחד דרך היזם."
+],
+"09 / Продажи квартир": [
+"09 / Apartment sales",
+"09 / מכירת דירות"
+],
+"Функции продаж и сервиса внутри ваших систем": [
+"Sales and service functions inside your systems",
+"פונקציות מכירה ושירות בתוך המערכות שלכם"
+],
+"Для застройщиков, которым мало стандартных модулей. Функции продаж квартир и сервиса жильцов подключаются к вашей телефонии, WhatsApp, CRM и учёту. Ваша выгода: больше выручки от продаж, а покупатель остаётся вашим клиентом и после сдачи дома.": [
+"For developers for whom standard modules are not enough. Apartment sales and resident service functions connect to your telephony, WhatsApp, CRM and accounting. Your benefit: more sales revenue, and the buyer stays your client after the building is handed over.",
+"ליזמים שהמודולים הסטנדרטיים לא מספיקים להם. פונקציות מכירת דירות ושירות לדיירים מתחברות לטלפוניה, ל-WhatsApp, ל-CRM ולהנהלת החשבונות שלכם. התועלת שלכם: יותר הכנסות ממכירות, והרוכש נשאר הלקוח שלכם גם אחרי מסירת הבניין."
+],
+"Как проходит внедрение": [
+"How implementation works",
+"איך מתבצעת ההטמעה"
+],
+"10 / О компании": [
+"10 / About the company",
+"10 / על החברה"
+],
+"Кто ведёт Magic AI": [
+"Who runs Magic AI",
+"מי מוביל את Magic AI"
+],
+"Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов.": [
+"Magic AI is an innovative Israeli company specialising in AI solutions. The team includes experienced professionals in development and the construction business, financial services and business process improvement.",
+"Magic AI היא חברה ישראלית חדשנית המתמחה בפתרונות AI. הצוות כולל אנשי מקצוע מנוסים בתחומי הפיתוח ועסקי הבנייה, השירותים הפיננסיים ושיפור תהליכים עסקיים."
+],
+"ИР": [
+"IR",
+"אר"
+],
+"Илья Розенфельд": [
+"Ilya Rosenfeld",
+"איליה רוזנפלד"
+],
+"Генеральный директор": [
+"CEO",
+"מנכ\"ל"
+],
+"ОЛ": [
+"OL",
+"אל"
+],
+"Олег Лебедев": [
+"Oleg Lebedev",
+"אולג לבדב"
+],
+"Директор по маркетингу": [
+"Marketing Director",
+"מנהל שיווק"
+],
+"ВХ": [
+"VK",
+"וח"
+],
+"Владислав Хмельницкий": [
+"Vladislav Khmelnitskiy",
+"ולדיסלב חמלניצקי"
+],
+"Директор по развитию бизнеса": [
+"Business Development Director",
+"מנהל פיתוח עסקי"
+],
+"ИБ": [
+"IB",
+"אב"
+],
+"Илана Бистрицки": [
+"Ilana Bistritsky",
+"אילנה ביסטריצקי"
+],
+"Бизнес-архитектор и консультант по трансформации": [
+"Business Architect and Transformation Consultant",
+"ארכיטקטית עסקית ויועצת טרנספורמציה"
+],
+"ТГ": [
+"TG",
+"טג"
+],
+"Таль Готтесман": [
+"Tal Gottesman",
+"טל גוטסמן"
+],
+"Адвокат, магистр права (LL.M.), юридический советник": [
+"Adv., Master of Laws (LL.M.), legal adviser",
+"עורך דין, מוסמך במשפטים (LL.M.‎), יועץ משפטי"
+],
+"Закупки по цене общего объёма, финансы, стройка, продажи и сервис на одной платформе.": [
+"Procurement at the price of the total volume, finance, construction, sales and service on one platform.",
+"רכש במחיר של ההיקף הכולל, פיננסים, בנייה, מכירות ושירות בפלטפורמה אחת."
+],
+"Клиенты и партнёры Magic AI": [
+"Magic AI clients and partners",
+"לקוחות ושותפים של Magic AI"
+],
+"карусель": [
+"carousel",
+"קרוסלה"
+],
+"Руководитель компании-застройщика за ноутбуком": [
+"Head of a development company at a laptop",
+"מנהל חברת יזמות מול מחשב נייד"
+],
+"Кухня после ремонта": [
+"Kitchen after renovation",
+"מטבח אחרי שיפוץ"
+],
+"Архитекторы обсуждают чертежи": [
+"Architects discuss drawings",
+"אדריכלים דנים בשרטוטים"
+],
+"Контейнерный порт: импортные грузы на терминале": [
+"Container port: import cargo at the terminal",
+"נמל מכולות: מטען יבוא במסוף"
+],
+"Семья в новой квартире среди коробок": [
+"Family in a new apartment among boxes",
+"משפחה בדירה חדשה בין קרטונים"
+],
+"Проектный менеджер с планшетом у экранов с данными проекта": [
+"Project manager with a tablet by screens with project data",
+"מנהל פרויקט עם טאבלט ליד מסכים עם נתוני הפרויקט"
+],
+"Передача ключей после сделки": [
+"Handing over the keys after the deal",
+"מסירת המפתחות אחרי העסקה"
+],
+"Офисная башня технологической компании": [
+"Office tower of a technology company",
+"מגדל משרדים של חברת טכנולוגיה"
+],
+"Интеграции — Magic AI": [
+"Integrations — Magic AI",
+"ממשקים — Magic AI"
+],
+"/ Интеграции": [
+"/ Integrations",
+"/ ממשקים"
+],
+"Magic работает внутри ваших систем": [
+"Magic works inside your systems",
+"Magic עובדת בתוך המערכות שלכם"
+],
+"Менять учётную систему не нужно. Заказ и счёт сами попадают в учёт, а потребность в материалах видна заранее.": [
+"No need to change your accounting system. The order and invoice go into accounting by themselves, and material needs are visible in advance.",
+"אין צורך להחליף את מערכת הנהלת החשבונות. ההזמנה והחשבונית נכנסות להנהלת החשבונות מעצמן, והצורך בחומרים נראה מראש."
+],
+"Группа": [
+"Group",
+"קבוצה"
+],
+"Системы": [
+"Systems",
+"מערכות"
+],
+"Что даёт клиенту": [
+"What it gives the client",
+"מה זה נותן ללקוח"
+],
+"Учёт и ERP": [
+"Accounting and ERP",
+"הנהלת חשבונות ו-ERP"
+],
+"Priority, SAP S/4HANA и Business One, Oracle, Microsoft Dynamics, Hashavshevet, NetSuite": [
+"Priority, SAP S/4HANA and Business One, Oracle, Microsoft Dynamics, Hashavshevet, NetSuite",
+"Priority, SAP S/4HANA ו-Business One, Oracle, Microsoft Dynamics, חשבשבת, NetSuite"
+],
+"Заказ, поставка и счёт попадают в учёт без ручного ввода": [
+"Order, delivery and invoice go into accounting without manual entry",
+"הזמנה, אספקה וחשבונית נכנסות להנהלת החשבונות בלי הקלדה ידנית"
+],
+"Израильские интеграторы": [
+"Israeli integrators",
+"אינטגרטורים ישראליים"
+],
+"Bynet, Matrix и другие": [
+"Bynet, Matrix and others",
+"Bynet, Matrix ואחרים"
+],
+"Подключение через интегратора, с которым компания уже работает": [
+"Connection through the integrator the company already works with",
+"חיבור דרך האינטגרטור שהחברה כבר עובדת איתו"
+],
+"Строительные системы": [
+"Construction systems",
+"מערכות בנייה"
+],
+"Ramdor, Ziv, Procore, сметы ConWize и Dekel": [
+"Ramdor, Ziv, Procore, ConWize and Dekel estimates",
+"רמדור, זיו, Procore, אומדנים ב-ConWize ובדקל"
+],
+"Рядом с ведомостью объёмов появляется кнопка «Получить цену Magic». Бюджет и график объекта превращаются в заказ": [
+"A «Get Magic price» button appears next to the bill of quantities. The project budget and schedule turn into an order",
+"ליד כתב הכמויות מופיע כפתור «קבלו מחיר Magic». התקציב ולוח הזמנים של הפרויקט הופכים להזמנה"
+],
+"Системы съёмки объекта, камеры клиента": [
+"Site capture systems, client cameras",
+"מערכות צילום אתר, מצלמות הלקוח"
+],
+"Подтверждённый объём работ для оплаты и плана поставок": [
+"Confirmed scope of work for payment and the delivery plan",
+"היקף עבודה מאושר לתשלום ולתוכנית האספקה"
+],
+"Проектирование": [
+"Design",
+"תכנון"
+],
+"Количества материалов из модели проекта": [
+"Material quantities from the project model",
+"כמויות חומרים ממודל הפרויקט"
+],
+"Деньги и налоги": [
+"Money and taxes",
+"כסף ומסים"
+],
+"Банки (пакеты Masav, выписки), открытый банкинг, номер распределения налоговой": [
+"Banks (Masav files, statements), open banking, tax authority allocation number",
+"בנקים (קבצי מס\"ב, דפי חשבון), בנקאות פתוחה, מספר הקצאה של רשות המסים"
+],
+"Платёж проверен до отправки, НДС под контролем": [
+"Payment checked before sending, VAT under control",
+"התשלום נבדק לפני השליחה, המע\"מ בשליטה"
+],
+"Продажи и связь": [
+"Sales and communication",
+"מכירות ותקשורת"
+],
+"CRM, телефония, WhatsApp, почта, сайт проекта": [
+"CRM, telephony, WhatsApp, email, project website",
+"CRM, טלפוניה, WhatsApp, דוא\"ל, אתר הפרויקט"
+],
+"Функции продаж и сервиса работают в привычных каналах": [
+"Sales and service functions work in familiar channels",
+"פונקציות המכירה והשירות עובדות בערוצים המוכרים"
+],
+"Логистика": [
+"Logistics",
+"לוגיסטיקה"
+],
+"Системы перевозчиков, таможенных брокеров и складов": [
+"Systems of carriers, customs brokers and warehouses",
+"מערכות של מובילים, עמילי מכס ומחסנים"
+],
+"Статус груза и документы в сделке без звонков": [
+"Cargo status and documents in the deal without phone calls",
+"סטטוס המטען והמסמכים בעסקה בלי שיחות טלפון"
+],
+"Если у системы нет современного API, платформа подключается через обмен файлами, XML или почту. Клиент видит тот же экран.": [
+"If a system has no modern API, the platform connects through file exchange, XML or email. The client sees the same screen.",
+"אם למערכת אין API מודרני, הפלטפורמה מתחברת דרך העברת קבצים, XML או דוא\"ל. הלקוח רואה את אותו מסך."
+],
+"Priority, SAP, Hashavshevet, Procore, Revit и банки.": [
+"Priority, SAP, Hashavshevet, Procore, Revit and banks.",
+"Priority, SAP, חשבשבת, Procore, Revit ובנקים."
+],
+"Партнёрам — Magic AI": [
+"Partners — Magic AI",
+"שותפים — Magic AI"
+],
+"/ Партнёрам": [
+"/ Partners",
+"/ שותפים"
+],
+"Партнёры платформы": [
+"Platform partners",
+"שותפי הפלטפורמה"
+],
+"Заводы, банки, страховщики, логисты и интеграторы ERP работают с Magic как партнёры. Мы даём им поток структурированных сделок с полным пакетом документов и предсказуемый объём.": [
+"Factories, banks, insurers, logistics companies and ERP integrators work with Magic as partners. We give them a flow of structured deals with a full set of documents and a predictable volume.",
+"מפעלים, בנקים, מבטחים, חברות לוגיסטיקה ואינטגרטורי ERP עובדים עם Magic כשותפים. אנחנו נותנים להם זרם של עסקאות מסודרות עם סט מסמכים מלא והיקף צפוי."
+],
+"Станьте нашим агентом-партнером, приводите клиентов и заработайте": [
+"Become our agent partner, bring clients and earn",
+"הפכו לסוכנים-שותפים שלנו, הביאו לקוחות והרוויחו"
+],
+"более ₪5,5 млн в год": [
+"over ₪5.5 million a year",
+"יותר מ-₪5.5 מיליון בשנה"
+],
+"ваш заработок, если вы привели одного крупного застройщика с продажами ₪1 млрд в год, и он работает со всеми 3 направлениями: закупки, финансы и продажи квартир (28 функций)": [
+"your earnings if you bring one large developer with sales of ₪1 billion a year, and it works with all 3 directions: procurement, finance and apartment sales (28 functions)",
+"הרווח שלכם אם הבאתם יזם גדול אחד עם מכירות של ₪1 מיליארד בשנה, והוא עובד עם כל 3 הכיוונים: רכש, פיננסים ומכירת דירות (28 פונקציות)"
+],
+"Клиент остается вашим пожизненно": [
+"The client stays yours for life",
+"הלקוח נשאר שלכם לכל החיים"
+],
+"Ваш заработок": [
+"Your earnings",
+"הרווח שלכם"
+],
+"более ₪3 млн": [
+"over ₪3 million",
+"יותר מ-₪3 מיליון"
+],
+"более ₪1,2 млн": [
+"over ₪1.2 million",
+"יותר מ-₪1.2 מיליון"
+],
+"Подключайте клиентов к пилоту на эксклюзивных условиях": [
+"Connect clients to the pilot on exclusive terms",
+"חברו לקוחות לפיילוט בתנאים בלעדיים"
+],
+"Ваши клиенты как первые пользователи получают уникальные преимущества. Они не вкладывают в закупку ни копейки": [
+"As first users, your clients get unique benefits. They do not invest a single shekel in the purchase",
+"כמשתמשים ראשונים, הלקוחות שלכם מקבלים יתרונות ייחודיים. הם לא משקיעים ברכש אף שקל"
+],
+"Кому": [
+"For whom",
+"למי"
+],
+"Что даёт Magic": [
+"What Magic gives",
+"מה Magic נותנת"
+],
+"Заводам": [
+"Factories",
+"מפעלים"
+],
+"Заказ нескольких компаний одной партией, единые артикулы и понятная спецификация.": [
+"An order from several companies in one batch, unified item codes and a clear specification.",
+"הזמנה של כמה חברות במשלוח אחד, מק\"טים אחידים ומפרט ברור."
+],
+"Банкам": [
+"Banks",
+"בנקים"
+],
+"Готовый пакет по сделке: досье, договор, проформа, сведения о заводе. Решение принимает банк.": [
+"A ready deal package: dossier, contract, pro forma, factory details. The bank makes the decision.",
+"חבילת עסקה מוכנה: תיק, חוזה, חשבון פרופורמה, פרטי המפעל. ההחלטה מתקבלת בבנק."
+],
+"Страховщикам": [
+"Insurers",
+"מבטחים"
+],
+"Страхование грузов и сделок в той же ленте документов.": [
+"Cargo and deal insurance in the same document feed.",
+"ביטוח מטענים ועסקאות באותו פיד מסמכים."
+],
+"Логистике и таможне": [
+"Logistics and customs",
+"לוגיסטיקה ומכס"
+],
+"Тендер перевозчиков, статусы груза и документы в сделке без звонков.": [
+"A carrier tender, cargo statuses and documents in the deal without phone calls.",
+"מכרז מובילים, סטטוסים של המטען ומסמכים בעסקה בלי שיחות טלפון."
+],
+"Интеграторам ERP": [
+"ERP integrators",
+"אינטגרטורי ERP"
+],
+"Подключение Magic к Priority, SAP и другим системам клиентов.": [
+"Connecting Magic to Priority, SAP and other client systems.",
+"חיבור Magic ל-Priority, ל-SAP ולמערכות אחרות של הלקוחות."
+],
+"Специалистам и оценщикам": [
+"Specialists and appraisers",
+"אנשי מקצוע ושמאים"
+],
+"Заказы через маркетплейс услуг и ипотечный модуль.": [
+"Orders through the services marketplace and the mortgage module.",
+"הזמנות דרך מרקטפלייס השירותים ומודול המשכנתאות."
+],
+"Агентам": [
+"Agents",
+"סוכנים"
+],
+"Обсудим партнёрство": [
+"Let's discuss a partnership",
+"בואו נדבר על שותפות"
+],
+"Напишите, чем занимается ваша компания, и мы расскажем, как может выглядеть работа с платформой.": [
+"Tell us what your company does, and we will explain what working with the platform can look like.",
+"כתבו לנו במה החברה שלכם עוסקת, ונספר איך יכולה להיראות העבודה עם הפלטפורמה."
+],
+"Программа пилота →": [
+"Pilot programme →",
+"תוכנית הפיילוט ←"
+],
+"Заводы, банки, страховщики, логисты и интеграторы ERP.": [
+"Factories, banks, insurers, logistics companies and ERP integrators.",
+"מפעלים, בנקים, מבטחים, חברות לוגיסטיקה ואינטגרטורי ERP."
+],
+"Программа пилота — Magic AI": [
+"Pilot programme — Magic AI",
+"תוכנית הפיילוט — Magic AI"
+],
+"/ Программа пилота": [
+"/ Pilot programme",
+"/ תוכנית הפיילוט"
+],
+"Пилот на ваших закупках": [
+"A pilot on your purchases",
+"פיילוט על הרכש שלכם"
+],
+"Пилот проходит на одной категории закупок или одном модуле, на выбранных проектах и в течение согласованного срока. Экономию считаем на ваших позициях и ваших ценах.": [
+"The pilot runs on one procurement category or one module, on selected projects and for an agreed period. We calculate savings on your items and your prices.",
+"הפיילוט מתקיים על קטגוריית רכש אחת או מודול אחד, בפרויקטים נבחרים ולתקופה מוסכמת. את החיסכון מחשבים על הפריטים שלכם ועל המחירים שלכם."
+],
+"Основные выгоды для участников пилота": [
+"Main benefits for pilot participants",
+"היתרונות העיקריים למשתתפי הפיילוט"
+],
+"Вы не вкладываете в закупку ни копейки: предоплату 20% Magic AI вносит за вас, а за товар вы платите после получения заказа.": [
+"You do not invest a single shekel in the purchase: Magic AI makes the 20% prepayment for you, and you pay for the goods after receiving the order.",
+"אינכם משקיעים ברכש אף שקל: את המקדמה של 20% משלמת Magic AI במקומכם, ועל הסחורה אתם משלמים אחרי קבלת ההזמנה."
+],
+"Оплата после получения заказа": [
+"Payment after receiving the order",
+"תשלום אחרי קבלת ההזמנה"
+],
+"Предоплату 20% вносит за вас Magic AI": [
+"Magic AI makes the 20% prepayment for you",
+"את המקדמה של 20% משלמת במקומכם Magic AI"
+],
+"Рассрочка через финансовых партнёров": [
+"Instalments through financial partners",
+"תשלומים דרך שותפים פיננסיים"
+],
+"Первый год без абонентской платы": [
+"First year with no subscription fee",
+"שנה ראשונה ללא דמי מנוי"
+],
+"Выгоды": [
+"Benefits",
+"יתרונות"
+],
+"Дополнительные выгоды для участников пилота": [
+"Additional benefits for pilot participants",
+"יתרונות נוספים למשתתפי הפיילוט"
+],
+"Зачем быть первыми: участники пилота получают то, чего не будет у тех, кто подключится позже.": [
+"Why be first: pilot participants get what those who join later will not have.",
+"למה להיות ראשונים: משתתפי הפיילוט מקבלים את מה שלא יהיה למי שיצטרף מאוחר יותר."
+],
+"Условия первого партнёра": [
+"First partner terms",
+"תנאי שותף ראשון"
+],
+"Первые участники получают условия, которые не повторятся для тех, кто придёт позже.": [
+"The first participants get terms that will not be repeated for those who come later.",
+"המשתתפים הראשונים מקבלים תנאים שלא יחזרו עבור מי שיגיע מאוחר יותר."
+],
+"Влияние на продукт": [
+"Influence on the product",
+"השפעה על המוצר"
+],
+"Ваши задачи и замечания определяют, какие функции появятся в платформе в первую очередь.": [
+"Your tasks and comments determine which functions appear in the platform first.",
+"המשימות וההערות שלכם קובעות אילו פונקציות יופיעו בפלטפורמה קודם."
+],
+"Приоритет при подключении": [
+"Priority in connection",
+"עדיפות בחיבור"
+],
+"Новые модули вы подключаете первыми, раньше остальных клиентов.": [
+"You connect new modules first, before other clients.",
+"אתם מחברים מודולים חדשים ראשונים, לפני שאר הלקוחות."
+],
+"Правила": [
+"Rules",
+"כללים"
+],
+"Что не меняется ни в одном модуле": [
+"What does not change in any module",
+"מה שלא משתנה באף מודול"
+],
+"Решает человек": [
+"A person decides",
+"האדם מחליט"
+],
+"ИИ находит, считает и предлагает. Оплату, отказ в оплате и выбор поставщика подтверждает сотрудник клиента. Каждое решение записывается в журнал.": [
+"AI finds, calculates and proposes. Payment, refusal of payment and choice of supplier are confirmed by the client's employee. Every decision is recorded in the log.",
+"ה-AI מאתר, מחשב ומציע. תשלום, סירוב לתשלום ובחירת ספק מאושרים על ידי עובד של הלקוח. כל החלטה נרשמת ביומן."
+],
+"Платите после получения заказа": [
+"Pay after receiving the order",
+"משלמים אחרי קבלת ההזמנה"
+],
+"Участники пилота не вкладывают в закупку ни копейки: предоплату 20% Magic AI вносит за них, а за товар они платят после получения заказа. Рассрочку дают финансовые партнёры. Условия расчётов фиксируются в договоре.": [
+"Pilot participants do not invest a single shekel in the purchase: Magic AI makes the 20% prepayment for them, and they pay for the goods after receiving the order. Instalments are provided by financial partners. Settlement terms are fixed in the contract.",
+"משתתפי הפיילוט לא משקיעים ברכש אף שקל: את המקדמה של 20% משלמת Magic AI במקומם, ועל הסחורה הם משלמים אחרי קבלת ההזמנה. תשלומים מספקים השותפים הפיננסיים. תנאי ההתחשבנות נקבעים בחוזה."
+],
+"Выгода считается один раз": [
+"The benefit is counted once",
+"התועלת נספרת פעם אחת"
+],
+"Модули видят весь путь денег, от цены завода до оплаты квартиры покупателем, поэтому одна и та же экономия не попадает в итог дважды.": [
+"The modules see the whole path of money, from the factory price to the buyer's payment for the apartment, so the same saving is not counted in the total twice.",
+"המודולים רואים את כל מסלול הכסף, ממחיר המפעל ועד תשלום הרוכש על הדירה, ולכן אותו חיסכון לא נספר בסיכום פעמיים."
+],
+"С чего начать?": [
+"Where to start?",
+"מאיפה להתחיל?"
+],
+"С одной категории закупок или одного модуля на ваших проектах и ваших ценах. Остальные модули подключаются, когда они нужны вашей компании.": [
+"With one procurement category or one module on your projects and your prices. Other modules are connected when your company needs them.",
+"מקטגוריית רכש אחת או ממודול אחד, בפרויקטים שלכם ובמחירים שלכם. שאר המודולים מתחברים כשהחברה שלכם צריכה אותם."
+],
+"Как считается результат?": [
+"How is the result calculated?",
+"איך מחושבת התוצאה?"
+],
+"На ваших позициях и ваших ценах. В закупках мы сравниваем полную стоимость общего заказа с ценой, по которой вы покупаете сейчас. Для функций продаж используем контрольную группу, а результат оценивает ваша финансовая служба.": [
+"On your items and your prices. In procurement we compare the full cost of the group order with the price you buy at now. For sales functions we use a control group, and your finance department assesses the result.",
+"על הפריטים שלכם ועל המחירים שלכם. ברכש אנחנו משווים את העלות המלאה של ההזמנה המשותפת למחיר שבו אתם קונים היום. בפונקציות המכירה משתמשים בקבוצת ביקורת, ואת התוצאה בודקת מחלקת הכספים שלכם."
+],
+"Сколько стоит?": [
+"How much does it cost?",
+"כמה זה עולה?"
+],
+"Регистрация бесплатна. За закупку берётся вознаграждение за организацию сделки, отдельным счётом. Внедрение функций продаж и сервиса оплачивается процентом от подтверждённой выгоды или подпиской. Если вы подключаете подписку, первый год без абонентской платы. Условия согласуем после разбора данных клиента.": [
+"Registration is free. For a purchase, a fee for organising the deal is charged on a separate invoice. Implementation of sales and service functions is paid as a percentage of confirmed benefit or by subscription. If you choose a subscription, the first year has no subscription fee. We agree the terms after reviewing the client's data.",
+"ההרשמה חינם. על רכש נגבית עמלה על ארגון העסקה, בחשבונית נפרדת. הטמעת פונקציות המכירה והשירות משולמת כאחוז מהתועלת המאושרת או במנוי. אם בחרתם במנוי, השנה הראשונה ללא דמי מנוי. את התנאים מסכמים אחרי ניתוח הנתונים של הלקוח."
+],
+"Как платить за закупку в пилоте?": [
+"How do I pay for a purchase in the pilot?",
+"איך משלמים על רכש בפיילוט?"
+],
+"Вы не вкладываете в закупку ни копейки: предоплату 20% Magic AI вносит за вас, а за товар вы платите после получения заказа. Рассрочку дают наши финансовые партнёры. Условия расчётов фиксируются в договоре.": [
+"You do not invest a single shekel in the purchase: Magic AI makes the 20% prepayment for you, and you pay for the goods after receiving the order. Instalments are provided by our financial partners. Settlement terms are fixed in the contract.",
+"אינכם משקיעים ברכש אף שקל: את המקדמה של 20% משלמת Magic AI במקומכם, ועל הסחורה אתם משלמים אחרי קבלת ההזמנה. תשלומים מספקים השותפים הפיננסיים שלנו. תנאי ההתחשבנות נקבעים בחוזה."
+],
+"Кто принимает решения?": [
+"Who makes the decisions?",
+"מי מקבל את ההחלטות?"
+],
+"Сотрудник клиента. ИИ находит, считает и предлагает. Оплату, отказ в оплате и выбор поставщика подтверждает человек.": [
+"The client's employee. AI finds, calculates and proposes. Payment, refusal of payment and choice of supplier are confirmed by a person.",
+"עובד של הלקוח. ה-AI מאתר, מחשב ומציע. תשלום, סירוב לתשלום ובחירת ספק מאושרים על ידי אדם."
+],
+"Нужно ли менять системы?": [
+"Do I need to change systems?",
+"האם צריך להחליף מערכות?"
+],
+"Нет. Magic подключается к учёту, ERP, строительным системам и банкам, которые у компании уже есть.": [
+"No. Magic connects to the accounting, ERP, construction systems and banks the company already has.",
+"לא. Magic מתחברת להנהלת החשבונות, ל-ERP, למערכות הבנייה ולבנקים שכבר יש לחברה."
+],
+"Видят ли другие участники общего заказа мои данные?": [
+"Do other participants in the group order see my data?",
+"האם משתתפים אחרים בהזמנה המשותפת רואים את הנתונים שלי?"
+],
+"Нет. Каждый клиент остаётся отдельным покупателем. Другие участники не видят его имени, объёмов и цен.": [
+"No. Each client remains a separate buyer. Other participants do not see its name, volumes or prices.",
+"לא. כל לקוח נשאר קונה נפרד. משתתפים אחרים לא רואים את שמו, את ההיקפים שלו או את המחירים."
+],
+"Работает ли Magic вне строительства?": [
+"Does Magic work outside construction?",
+"האם Magic עובדת גם מחוץ לבנייה?"
+],
+"Да. Компании из других отраслей покупают у заводов через B2B-маркетплейс.": [
+"Yes. Companies from other industries buy from factories through the B2B marketplace.",
+"כן. חברות מענפים אחרים קונות ממפעלים דרך מרקטפלייס B2B."
+],
+"Заявка на пилот": [
+"Pilot application",
+"בקשה להצטרפות לפיילוט"
+],
+"Оставьте контакты. Менеджер Magic свяжется с вами и расскажет, как может выглядеть пилот в вашей компании.": [
+"Leave your contact details. A Magic manager will contact you and explain what a pilot could look like in your company.",
+"השאירו פרטים. מנהל מ-Magic ייצור איתכם קשר ויספר איך יכול להיראות פיילוט בחברה שלכם."
+],
+"Имя *": [
+"Name *",
+"שם *"
+],
+"Компания *": [
+"Company *",
+"חברה *"
+],
+"Телефон или email *": [
+"Phone or email *",
+"טלפון או דוא\"ל *"
+],
+"Чем занимается компания": [
+"What the company does",
+"במה החברה עוסקת"
+],
+"Застройщик": [
+"Developer",
+"יזם"
+],
+"Генподрядчик или подрядчик": [
+"General contractor or contractor",
+"קבלן ראשי או קבלן"
+],
+"Архитектура и дизайн": [
+"Architecture and design",
+"אדריכלות ועיצוב"
+],
+"Компания из другой отрасли": [
+"A company from another industry",
+"חברה מענף אחר"
+],
+"Импорт и дистрибуция": [
+"Import and distribution",
+"יבוא והפצה"
+],
+"Другое": [
+"Other",
+"אחר"
+],
+"Сайт компании (необязательно)": [
+"Company website (optional)",
+"אתר החברה (לא חובה)"
+],
+"Я согласен(а) на обработку персональных данных в соответствии с политикой конфиденциальности.": [
+"I agree to the processing of personal data in accordance with the privacy policy.",
+"אני מסכים/ה לעיבוד מידע אישי בהתאם למדיניות הפרטיות."
+],
+"Пилот Magic AI на ваших закупках и ваших ценах.": [
+"A Magic AI pilot on your purchases and your prices.",
+"פיילוט של Magic AI על הרכש שלכם ובמחירים שלכם."
+],
+"Закупки — Magic AI": [
+"Procurement — Magic AI",
+"רכש — Magic AI"
+],
+"/ Закупки": [
+"/ Procurement",
+"/ רכש"
+],
+"Вы пишете, какой товар хотите заказать, и по каждой позиции получаете три лучших предложения заводов. Цена указана полностью, с доставкой до Израиля, и стоит рядом с ценой, по которой вы покупаете сейчас. Экономия более 10% от стоимости закупок, в зависимости от объёма: цена ниже самой низкой цены в Израиле.": [
+"You write which product you want to order, and for each item you get the three best factory offers. The price is shown in full, with delivery to Israel, next to the price you buy at now. Savings of over 10% on procurement cost, depending on volume: the price is below the lowest price in Israel.",
+"אתם כותבים איזה מוצר אתם רוצים להזמין, ולכל פריט מקבלים את שלוש ההצעות הטובות ביותר של מפעלים. המחיר מוצג במלואו, כולל משלוח לישראל, לצד המחיר שבו אתם קונים היום. חיסכון של יותר מ-10% בעלות הרכש, בהתאם להיקף: המחיר נמוך מהמחיר הנמוך ביותר בישראל."
+],
+"Цена ниже, чем сейчас": [
+"A lower price than now",
+"מחיר נמוך מהיום"
+],
+"По каждой позиции три лучших завода. Позиция без цены ниже вашей нынешней в закупку не идёт.": [
+"Three best factories for each item. An item without a price below your current one does not go to purchase.",
+"שלושת המפעלים הטובים ביותר לכל פריט. פריט בלי מחיר נמוך מהמחיר הנוכחי שלכם לא נכנס לרכש."
+],
+"Меньше времени снабженца": [
+"Less buyer time",
+"פחות זמן של הקניין"
+],
+"Поиск заводов, рассылку, торг, сравнение и проверку документов делает программа. Человек утверждает.": [
+"The software searches for factories, sends requests, negotiates, compares and checks documents. A person approves.",
+"התוכנה מחפשת מפעלים, שולחת בקשות, מתמקחת, משווה ובודקת מסמכים. אדם מאשר."
+],
+"Удобная оплата": [
+"Convenient payment",
+"תשלום נוח"
+],
+"С согласия клиента банк получает готовый пакет по сделке и сам решает о финансировании и отсрочке.": [
+"With the client's consent, the bank receives a ready deal package and decides on financing and deferral itself.",
+"בהסכמת הלקוח, הבנק מקבל חבילת עסקה מוכנה ומחליט בעצמו על מימון ודחיית תשלום."
+],
+"Качество под контролем": [
+"Quality under control",
+"איכות בשליטה"
+],
+"Партию проверяют на заводе до отгрузки. Брак остаётся на заводе и исправляется за его счёт.": [
+"The batch is inspected at the factory before shipment. Defects stay at the factory and are fixed at its expense.",
+"המשלוח נבדק במפעל לפני היציאה. פגמים נשארים במפעל ומתוקנים על חשבונו."
+],
+"Конфиденциальность": [
+"Confidentiality",
+"סודיות"
+],
+"Каждый остаётся отдельным покупателем. Другие участники не видят ваших данных.": [
+"Everyone remains a separate buyer. Other participants do not see your data.",
+"כל אחד נשאר קונה נפרד. משתתפים אחרים לא רואים את הנתונים שלכם."
+],
+"Одна лента до приёмки": [
+"One feed up to acceptance",
+"פיד אחד עד הקבלה"
+],
+"Договор, финансирование, перевозка, таможня и приёмка видны в кабинете.": [
+"Contract, financing, shipping, customs and acceptance are visible in the personal area.",
+"חוזה, מימון, הובלה, מכס וקבלה מוצגים באזור האישי."
+],
+"Платформа ведёт тендеры с заводами и доводит сделку до оплаты, доставки и таможни. Банк, логистика и документы в одной ленте.": [
+"The platform runs tenders with factories and takes the deal through to payment, delivery and customs. Bank, logistics and documents in one feed.",
+"הפלטפורמה מנהלת מכרזים מול מפעלים ומובילה את העסקה עד התשלום, המשלוח והמכס. בנק, לוגיסטיקה ומסמכים בפיד אחד."
+],
+"Несколько компаний, одна партия": [
+"Several companies, one batch",
+"כמה חברות, משלוח אחד"
+],
+"Путь заказа": [
+"Order path",
+"מסלול ההזמנה"
+],
+"Каждый шаг виден в кабинете": [
+"Every step is visible in the personal area",
+"כל שלב מוצג באזור האישי"
+],
+"Форма": [
+"Form",
+"טופס"
+],
+"для конкретных моделей. Можно по одной позиции или загрузить файл Excel": [
+"for specific models. One item at a time or upload an Excel file",
+"לדגמים מסוימים. אפשר פריט אחד בכל פעם או להעלות קובץ Excel"
+],
+"Каталог заводов": [
+"Factory catalogue",
+"קטלוג המפעלים"
+],
+"для выбора в несколько кликов": [
+"for choosing in a few clicks",
+"לבחירה בכמה קליקים"
+],
+"В заявке: товар, характеристики, количество, дата и место поставки. Нынешнюю цену можно добавить по желанию": [
+"In the request: product, specifications, quantity, delivery date and place. The current price can be added if you wish",
+"בבקשה: מוצר, מאפיינים, כמות, תאריך ומקום האספקה. אפשר להוסיף גם את המחיר הנוכחי"
+],
+"Magic AI приводит позиции к единым артикулам и объединяет с совместимыми заявками других компаний": [
+"Magic AI maps items to unified item codes and combines them with compatible requests from other companies",
+"Magic AI ממפה את הפריטים למק\"טים אחידים ומאחד אותם עם בקשות תואמות של חברות אחרות"
+],
+"Три победителя по каждой позиции. Цена разложена на завод, перевозку, страхование, пошлину, налоги и порт": [
+"Three winners for each item. The price is broken down into factory, shipping, insurance, duty, taxes and port",
+"שלושה זוכים לכל פריט. המחיר מפורק למפעל, הובלה, ביטוח, מכס, מסים ונמל"
+],
+"Срок, соответствие спецификации и история надёжности завода": [
+"Lead time, compliance with the specification and factory reliability history",
+"זמן אספקה, התאמה למפרט והיסטוריית אמינות המפעל"
+],
+"Итог по волне: где цена определена, где тендер ещё идёт, что исключено": [
+"Summary of the wave: where the price is set, where the tender is still running, what is excluded",
+"סיכום הגל: איפה המחיר נקבע, איפה המכרז עוד מתנהל, מה הוצא"
+],
+"Выбор одной кнопкой или по каждой позиции. Договор поставки клиент заключает напрямую с заводом": [
+"Choose with one button or item by item. The client signs the supply contract directly with the factory",
+"בחירה בלחיצה אחת או לפי כל פריט. את חוזה האספקה הלקוח חותם ישירות מול המפעל"
+],
+"Сделка до приёмки": [
+"Deal through to acceptance",
+"עסקה עד הקבלה"
+],
+"Финансирование.": [
+"Financing.",
+"מימון."
+],
+"С согласия клиента банк получает готовый пакет документов и решает сам": [
+"With the client's consent, the bank receives a ready document package and decides itself",
+"בהסכמת הלקוח, הבנק מקבל חבילת מסמכים מוכנה ומחליט בעצמו"
+],
+"Инспекция.": [
+"Inspection.",
+"בדיקה."
+],
+"Независимая проверка партии на заводе до отгрузки. Брак остаётся на заводе": [
+"Independent inspection of the batch at the factory before shipment. Defects stay at the factory",
+"בדיקה בלתי תלויה של המשלוח במפעל לפני היציאה. פגמים נשארים במפעל"
+],
+"Перевозка и таможня.": [
+"Shipping and customs.",
+"הובלה ומכס."
+],
+"Груз отслеживается от завода до объекта": [
+"Cargo is tracked from the factory to the site",
+"המטען נמצא במעקב מהמפעל ועד האתר"
+],
+"Приёмка.": [
+"Acceptance.",
+"קבלה."
+],
+"У каждого участника общего заказа свои документы на свою часть партии": [
+"Each participant in the group order has its own documents for its part of the batch",
+"לכל משתתף בהזמנה המשותפת יש מסמכים משלו לחלק שלו במשלוח"
+],
+"Внутри закупки": [
+"Inside procurement",
+"בתוך הרכש"
+],
+"Что делает программа и что контролирует человек": [
+"What the software does and what a person controls",
+"מה התוכנה עושה ומה האדם מבקר"
+],
+"Задача": [
+"Task",
+"משימה"
+],
+"Как это устроено": [
+"How it works",
+"איך זה עובד"
+],
+"Переговоры с заводами": [
+"Negotiations with factories",
+"משא ומתן עם מפעלים"
+],
+"Magic AI пишет заводам по почте, через формы на сайтах, торговые площадки, WhatsApp и WeChat. Торгуется за объём, скидку и условия.": [
+"Magic AI writes to factories by email, through website forms, trading platforms, WhatsApp and WeChat. It negotiates on volume, discount and terms.",
+"Magic AI כותב למפעלים בדוא\"ל, דרך טפסים באתרים, פלטפורמות סחר, WhatsApp ו-WeChat. מתמקח על היקף, הנחה ותנאים."
+],
+"Отбор заводов": [
+"Factory selection",
+"בחירת מפעלים"
+],
+"По каждой позиции видно, сколько заводов найдено, сколько ответило и кто прошёл в следующий раунд.": [
+"For each item you see how many factories were found, how many replied and who passed to the next round.",
+"לכל פריט רואים כמה מפעלים נמצאו, כמה ענו ומי עבר לסבב הבא."
+],
+"Каталог": [
+"Catalogue",
+"קטלוג"
+],
+"Каталоги заводов загружаются в платформу. Magic AI разбирает модели, характеристики и коды товаров.": [
+"Factory catalogues are uploaded to the platform. Magic AI parses models, specifications and product codes.",
+"קטלוגים של מפעלים נטענים לפלטפורמה. Magic AI מפענח דגמים, מאפיינים וקודי מוצר."
+],
+"Ходовые позиции": [
+"Fast-moving items",
+"פריטים נפוצים"
+],
+"Тендеры по ним идут постоянно, поэтому цены известны заранее. Сравниваются заводы Китая, Европы, Индии и Вьетнама.": [
+"Tenders for them run all the time, so prices are known in advance. Factories in China, Europe, India and Vietnam are compared.",
+"המכרזים עליהם מתקיימים כל הזמן, ולכן המחירים ידועים מראש. משווים מפעלים בסין, באירופה, בהודו ובווייטנאם."
+],
+"Перевозка": [
+"Shipping",
+"הובלה"
+],
+"Расчёт морской и воздушной доставки, тендер логистов, склад и развоз по Израилю через партнёра. Общий груз делится на документы каждого клиента.": [
+"Calculation of sea and air delivery, a logistics tender, warehouse and distribution across Israel through a partner. The shared cargo is split into each client's documents.",
+"חישוב משלוח ימי ואווירי, מכרז חברות לוגיסטיקה, מחסן והפצה ברחבי ישראל דרך שותף. המטען המשותף מתחלק למסמכים של כל לקוח."
+],
+"Кешбэк за объём": [
+"Volume cashback",
+"החזר כספי על היקף"
+],
+"На первой закупке клиент получает скидку в цене. На повторных, если объём выше порога, возврат раз в квартал.": [
+"On the first purchase the client gets a discount in the price. On repeat purchases, if the volume is above the threshold, a refund once a quarter.",
+"ברכישה הראשונה הלקוח מקבל הנחה במחיר. ברכישות חוזרות, אם ההיקף מעל הסף, החזר פעם ברבעון."
+],
+"Новые категории": [
+"New categories",
+"קטגוריות חדשות"
+],
+"Кроме стройматериалов и отделки, бытовая техника и кондиционеры напрямую у заводов.": [
+"Besides building and finishing materials, household appliances and air conditioners directly from factories.",
+"מלבד חומרי בנייה וגמר, מכשירי חשמל ביתיים ומזגנים ישירות מהמפעלים."
+],
+"Ручной контроль": [
+"Manual control",
+"שליטה ידנית"
+],
+"У каждого шага три режима: автоматический, с подтверждением и ручной. Ответственный может остановить шаг или заменить завод.": [
+"Each step has three modes: automatic, with confirmation and manual. The person in charge can stop a step or replace a factory.",
+"לכל שלב שלושה מצבים: אוטומטי, עם אישור וידני. האחראי יכול לעצור שלב או להחליף מפעל."
+],
+"Другие участники общего заказа не видят имени клиента, его объёмов и цен.": [
+"Other participants in the group order do not see the client's name, volumes or prices.",
+"משתתפים אחרים בהזמנה המשותפת לא רואים את שם הלקוח, את ההיקפים שלו או את המחירים."
+],
+"Общий заказ, тендер среди заводов и сделка до приёмки.": [
+"Group order, tender among factories and the deal through to acceptance.",
+"הזמנה משותפת, מכרז בין מפעלים ועסקה עד הקבלה."
+],
+"Ход тендера по позициям заявки": [
+"Tender progress by request item",
+"התקדמות המכרז לפי פריטי הבקשה"
+],
+"Серверная комната": [
+"Server room",
+"חדר שרתים"
+],
+"Новая заявка на закупку": [
+"New purchase request",
+"בקשת רכש חדשה"
+],
+"Предложение по заявке: три завода": [
+"Offer for the request: three factories",
+"הצעה לבקשה: שלושה מפעלים"
+],
+"Сделка после выбора завода": [
+"Deal after the factory is chosen",
+"העסקה אחרי בחירת המפעל"
+],
+"Для кого — Magic AI": [
+"Who it is for — Magic AI",
+"למי זה מתאים — Magic AI"
+],
+"/ Для кого": [
+"/ Who it is for",
+"/ למי זה מתאים"
+],
+"Выгода для каждого": [
+"A benefit for everyone",
+"תועלת לכל אחד"
+],
+"Задачи у всех разные, но основа одна: групповая закупка и тендер среди заводов значительно снижают цену закупки.": [
+"Everyone's tasks are different, but the basis is the same: group purchasing and a tender among factories significantly lower the purchase price.",
+"המשימות של כל אחד שונות, אבל הבסיס אחד: רכש קבוצתי ומכרז בין מפעלים מורידים משמעותית את מחיר הרכש."
+],
+"Ваша выгода": [
+"Your benefit",
+"התועלת שלכם"
+],
+"Ниже расходы на материалы, больше выручки от продаж квартир. Покупатель остаётся вашим клиентом и после сдачи дома.": [
+"Lower material costs, more revenue from apartment sales. The buyer stays your client after the building is handed over.",
+"הוצאות נמוכות יותר על חומרים, יותר הכנסות ממכירת דירות. הרוכש נשאר הלקוח שלכם גם אחרי מסירת הבניין."
+],
+"С чего начать": [
+"Where to start",
+"מאיפה להתחיל"
+],
+"Закупки, проверка платежей, наблюдение за стройкой, функции продаж, сервис жильцов.": [
+"Procurement, payment checks, construction monitoring, sales functions, resident service.",
+"רכש, בדיקת תשלומים, מעקב אחר הבנייה, פונקציות מכירה, שירות לדיירים."
+],
+"Строительным компаниям и подрядчикам": [
+"Construction companies and contractors",
+"לחברות בנייה ולקבלנים"
+],
+"Экономия более 10% на закупках, в зависимости от объёма. Материал приезжает к тому этапу, на котором он нужен. Перед оплатой субподрядчику видно, какой объём подтверждён.": [
+"Savings of over 10% on procurement, depending on volume. Material arrives at the stage where it is needed. Before paying a subcontractor you see what volume is confirmed.",
+"חיסכון של יותר מ-10% ברכש, בהתאם להיקף. החומר מגיע בשלב שבו הוא נדרש. לפני תשלום לקבלן משנה רואים איזה היקף אושר."
+],
+"Закупки, проверка платежей, наблюдение за стройкой, автоматизация офиса.": [
+"Procurement, payment checks, construction monitoring, office automation.",
+"רכש, בדיקת תשלומים, מעקב אחר הבנייה, אוטומציה של המשרד."
+],
+"Компаниям по ремонту, отделке и комплектации": [
+"Renovation, finishing and fit-out companies",
+"לחברות שיפוץ, גמר והצטיידות"
+],
+"Закупки и каталог, управление ремонтом, маркетплейс услуг.": [
+"Procurement and catalogue, renovation management, services marketplace.",
+"רכש וקטלוג, ניהול שיפוצים, מרקטפלייס שירותים."
+],
+"Архитекторам, дизайнерам и инженерам": [
+"Architects, designers and engineers",
+"לאדריכלים, מעצבים ומהנדסים"
+],
+"Проектируете с ценой и сроком завода, а не магазина. Три производителя на одно решение. Новые заказчики через маркетплейс.": [
+"You design with the factory's price and lead time, not the shop's. Three manufacturers for one solution. New clients through the marketplace.",
+"מתכננים עם המחיר וזמן האספקה של המפעל, לא של החנות. שלושה יצרנים לפתרון אחד. לקוחות חדשים דרך המרקטפלייס."
+],
+"Модули для специалистов, маркетплейс услуг, стройка из модели проекта.": [
+"Modules for specialists, services marketplace, construction from the project model.",
+"מודולים לאנשי מקצוע, מרקטפלייס שירותים, בנייה ממודל הפרויקט."
+],
+"Компаниям из других отраслей": [
+"Companies from other industries",
+"לחברות מענפים אחרים"
+],
+"Мебель, текстиль и расходные материалы через групповую закупку и тендер среди заводов. Счета и подписки проверяются до оплаты.": [
+"Furniture, textiles and consumables through group purchasing and a tender among factories. Invoices and subscriptions are checked before payment.",
+"ריהוט, טקסטיל וחומרים מתכלים דרך רכש קבוצתי ומכרז בין מפעלים. חשבוניות ומנויים נבדקים לפני התשלום."
+],
+"B2B-маркетплейс, проверка платежей, платёжная система.": [
+"B2B marketplace, payment checks, payment system.",
+"מרקטפלייס B2B, בדיקת תשלומים, מערכת תשלומים."
+],
+"Импортёрам и дистрибьюторам": [
+"Importers and distributors",
+"ליבואנים ולמפיצים"
+],
+"Ваш объём объединяется с объёмом других покупателей. Один пакет спроса, один тендер, одна сделка. Переводы заводу дешевле обычного банковского.": [
+"Your volume is combined with the volume of other buyers. One demand package, one tender, one deal. Transfers to the factory are cheaper than a regular bank transfer.",
+"ההיקף שלכם מתאחד עם ההיקף של קונים אחרים. חבילת ביקוש אחת, מכרז אחד, עסקה אחת. העברות למפעל זולות יותר מהעברה בנקאית רגילה."
+],
+"Закупки, платёжная система.": [
+"Procurement, payment system.",
+"רכש, מערכת תשלומים."
+],
+"Покупателям квартир, через застройщика": [
+"Apartment buyers, through the developer",
+"לרוכשי דירות, דרך היזם"
+],
+"Кухня, сантехника и плитка по цене общего заказа одной корзиной. Ипотека готовится одновременно с выбором квартиры.": [
+"Kitchen, plumbing and tiles at the group order price in one basket. The mortgage is prepared at the same time as the apartment is chosen.",
+"מטבח, כלים סניטריים ואריחים במחיר ההזמנה המשותפת בסל אחד. המשכנתא מוכנה במקביל לבחירת הדירה."
+],
+"B2C Marketplace, ипотека и оценка, сервис жильцов.": [
+"B2C Marketplace, mortgage and appraisal, resident service.",
+"B2C Marketplace, משכנתא ושמאות, שירות לדיירים."
+],
+"Застройщики, подрядчики, ремонт, архитекторы, компании и покупатели квартир.": [
+"Developers, contractors, renovation, architects, companies and apartment buyers.",
+"יזמים, קבלנים, שיפוצים, אדריכלים, חברות ורוכשי דירות."
+],
+"Прораб в квартире": [
+"Site foreman in an apartment",
+"מנהל עבודה בדירה"
+],
+"Специалист у мониторов с проектом": [
+"Specialist at monitors with a project",
+"איש מקצוע מול מסכים עם פרויקט"
+],
+"Контейнеровоз в море": [
+"Container ship at sea",
+"אוניית מכולות בים"
+],
+"О компании — Magic AI": [
+"About the company — Magic AI",
+"על החברה — Magic AI"
+],
+"/ О компании": [
+"/ About the company",
+"/ על החברה"
+],
+"О компании Magic AI": [
+"About Magic AI",
+"על Magic AI"
+],
+"Magic AI — инновационная израильская компания, специализирующаяся на ИИ-решениях. Команда включает опытных специалистов в области разработки и строительного бизнеса, финансовых услуг и улучшения бизнес-процессов. MAGICAI LTD, ул. Дизенгофф 50, Тель-Авив, 6433222, Израиль.": [
+"Magic AI is an innovative Israeli company specialising in AI solutions. The team includes experienced professionals in development and the construction business, financial services and business process improvement. MAGICAI LTD, 50 Dizengoff St., Tel Aviv, 6433222, Israel.",
+"Magic AI היא חברה ישראלית חדשנית המתמחה בפתרונות AI. הצוות כולל אנשי מקצוע מנוסים בתחומי הפיתוח ועסקי הבנייה, השירותים הפיננסיים ושיפור תהליכים עסקיים. MAGICAI LTD, דיזנגוף 50, תל אביב, 6433222, ישראל."
+],
+"Руководство": [
+"Management",
+"הנהלה"
+],
+"Хотите обсудить проект с командой?": [
+"Want to discuss a project with the team?",
+"רוצים לדבר על פרויקט עם הצוות?"
+],
+"Зарегистрируйтесь, и менеджер Magic AI свяжется с вами.": [
+"Register, and a Magic AI manager will contact you.",
+"הירשמו, ומנהל מ-Magic AI ייצור איתכם קשר."
+],
+"Magic AI — израильская компания, ИИ-решения для строительного рынка. Руководство MAGICAI LTD.": [
+"Magic AI is an Israeli company, AI solutions for the construction market. MAGICAI LTD management.",
+"Magic AI היא חברה ישראלית, פתרונות AI לשוק הבנייה. הנהלת MAGICAI LTD."
+],
+"Заявка отправлена — Magic AI": [
+"Application sent — Magic AI",
+"הבקשה נשלחה — Magic AI"
+],
+"Заявка отправлена": [
+"Application sent",
+"הבקשה נשלחה"
+],
+"Спасибо. Менеджер Magic свяжется с вами.": [
+"Thank you. A Magic manager will contact you.",
+"תודה. מנהל מ-Magic ייצור איתכם קשר."
+],
+"На главную": [
+"Back to home",
+"לדף הבית"
+]
+}

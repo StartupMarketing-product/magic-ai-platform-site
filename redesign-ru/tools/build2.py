@@ -128,7 +128,7 @@ def closing(h="Проверьте платформу на своих закуп�
 POOL = '''<div class="pool">
 <div class="col"><div class="item users"><small>Все пользователи платформы</small><span>Застройщики</span><span>Подрядчики</span><span>Ремонт и отделка</span><span>Импортёры</span><span>Проектные менеджеры</span><span>Архитекторы и дизайнеры</span><span>Производства</span><span>Покупатели квартир</span><span>Гостиницы</span></div></div>
 <div class="join"></div>
-<div class="batch"><b>Общий заказ</b><span>Сотни заявок на один товар. Magic AI собирает совместимые заявки разных компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.</span></div>
+<div class="batch"><b>Общий заказ</b><span>Сотни заявок на один товар. Magic AI собирает совместимые заявки сотен компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.</span></div>
 <div class="join"></div>
 <div class="col out">
 <div class="item">Завод назначает платформе цену за весь объём партии</div>
@@ -381,10 +381,10 @@ def doc_card(d, earn=False, link=True):
 SECURE = f'<div class="secure"><span>{ic("shield-check")}Степень защиты на уровне банковских систем</span></div>'
 DOC_MODS = [("Оптимизация бизнес-процессов","construction.html#auto","bot"),("Планирование закупок","construction.html#plan","calendar-clock"),("Контроль стройки","construction.html#monitor","hard-hat"),
  ("Продажи квартир: 28 функций","custom.html#sales","key-round"),("B2C-витрина","ecosystem.html#b2c","shopping-cart"),("Ипотека и оценка","ecosystem.html#mortgage","house"),("Интеграции: SAP, Oracle","integrations.html","plug")]
-DOC_28 = "<b>Продажи квартир: 28 функций —</b> Пример: крупный застройщик с продажами ₪1&nbsp;млрд в год получает от ₪150&nbsp;млн дополнительных продаж в год."
+DOC_28 = "<b>Продажи квартир: 28 функций —</b> Пример: крупный застройщик с продажами ₪1&nbsp;млрд в год получает от ₪76&nbsp;млн дополнительных продаж в год."
 def doc_mods(earn=False):
     chips = "".join(f'<a href="{h}">{ic(i)}{t}</a>' for t,h,i in DOC_MODS)
-    e = '<div class="dd-earn"><small>Ваш заработок</small><b>более ₪3&nbsp;млн</b></div>' if earn else ''
+    e = '<div class="dd-earn"><small>Ваш заработок</small><b>более ₪1,5&nbsp;млн</b></div>' if earn else ''
     return (f'<div class="dmods"><div class="dmods-h">03 / Другие модули бизнес-оптимизации и дополнительной прибыли — 107 функций</div>'
             f'<div class="also dm">{chips}</div><div class="d28"><p>{DOC_28}</p>{e}</div></div>')
 def doc_main(earn=False, link=True):
@@ -564,7 +564,7 @@ PAR = [("Заводам","Заказ нескольких компаний од�
 par += f'''<section id="agents" class="white"><div class="wrap">
 <p class="ag-line">{AGENTS_LINE}</p>
 <h2>Станьте нашим агентом-партнером, приводите клиентов и заработайте</h2>
-<div class="ag-hero"><b>более ₪6,4&nbsp;млн в год</b><p>ваш заработок, если вы привели одного крупного застройщика с продажами ₪1&nbsp;млрд в год, и он работает со всеми 3 направлениями: закупки, финансы и продажи квартир (28 функций)</p></div>
+<div class="ag-hero"><b>более ₪4,9&nbsp;млн в год</b><p>ваш заработок, если вы привели одного крупного застройщика с продажами ₪1&nbsp;млрд в год, и он работает со всеми 3 направлениями: закупки, финансы и продажи квартир (28 функций)</p></div>
 <p class="ag-life">Клиент остается вашим пожизненно</p>
 {doc_main(earn=True)}
 {doc_pilot("Подключайте клиентов к пилоту на эксклюзивных условиях","Ваши клиенты как первые пользователи получают уникальные преимущества. Они не вкладывают в закупку ни копейки", agents=False)}

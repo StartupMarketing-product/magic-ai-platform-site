@@ -1151,10 +1151,6 @@
 "Group order",
 "הזמנה משותפת"
 ],
-"Сотни заявок на один товар. Magic AI собирает совместимые заявки разных компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.": [
-"Hundreds of requests for one product. Magic AI collects compatible requests from different companies into one batch and runs a tender among thousands of factories worldwide.",
-"מאות בקשות למוצר אחד. Magic AI אוסף בקשות תואמות של חברות שונות למשלוח אחד ומקיים מכרז בין אלפי מפעלים מכל העולם."
-],
 "Завод назначает платформе цену за весь объём партии": [
 "The factory sets the platform a price for the whole batch volume",
 "המפעל קובע לפלטפורמה מחיר לכל היקף המשלוח"
@@ -2535,14 +2531,6 @@
 "Example: a large Israeli developer with sales of ₪1 billion a year saves from ₪21 million a year.",
 "דוגמה: יזם ישראלי גדול עם מכירות של ₪1 מיליארד בשנה חוסך החל מ-₪21 מיליון בשנה."
 ],
-"Пример: крупный застройщик с продажами ₪1 млрд в год получает от ₪150 млн дополнительных продаж в год.": [
-"Example: a large developer with sales of ₪1 billion a year gets from ₪150 million of additional sales a year.",
-"דוגמה: יזם גדול עם מכירות של ₪1 מיליארד בשנה מקבל החל מ-₪150 מיליון מכירות נוספות בשנה."
-],
-"более ₪6,4 млн в год": [
-"over ₪6.4 million a year",
-"יותר מ-₪6.4 מיליון בשנה"
-],
 "Стратегический советник по маркетингу": [
 "Strategic Marketing Advisor",
 "יועץ שיווק אסטרטגי"
@@ -2558,5 +2546,21 @@
 "более ₪0,4 млн": [
 "over ₪0.4 million",
 "יותר מ-₪0.4 מיליון"
+],
+"Пример: крупный застройщик с продажами ₪1 млрд в год получает от ₪76 млн дополнительных продаж в год.": [
+"Example: a large developer with sales of ₪1 billion a year gets from ₪76 million of additional sales a year.",
+"דוגמה: יזם גדול עם מכירות של ₪1 מיליארד בשנה מקבל החל מ-₪76 מיליון מכירות נוספות בשנה."
+],
+"более ₪4,9 млн в год": [
+"over ₪4.9 million a year",
+"יותר מ-₪4.9 מיליון בשנה"
+],
+"более ₪1,5 млн": [
+"over ₪1.5 million",
+"יותר מ-₪1.5 מיליון"
+],
+"Сотни заявок на один товар. Magic AI собирает совместимые заявки сотен компаний в одну партию и проводит тендер среди тысяч заводов со всего мира.": [
+"Hundreds of requests for one product. Magic AI collects compatible requests from hundreds of companies into one batch and runs a tender among thousands of factories worldwide.",
+"מאות בקשות למוצר אחד. Magic AI אוסף בקשות תואמות של מאות חברות למשלוח אחד ומקיים מכרז בין אלפי מפעלים מכל העולם."
 ]
 }

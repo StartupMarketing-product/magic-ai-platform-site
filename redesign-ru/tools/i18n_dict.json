@@ -937,7 +937,7 @@
  ],
  "Международная": [
   "International",
-  ""
+  "פלטפורמת"
  ],
  "AI-финансово-транзакционная платформа": [
   "AI financial and transaction platform",
@@ -3254,5 +3254,21 @@
  "Цена материалов в среднем на 14% ниже минимальной цены в Израиле на ту же позицию. Материал приезжает к тому этапу, на котором он нужен. Перед оплатой субподрядчику видно, какой объём подтверждён.": [
   "The price of materials is on average 14% below the minimum price in Israel for the same item. Materials arrive at the stage of work where they are needed. Before paying a subcontractor, you see what volume has been confirmed.",
   "מחיר החומרים נמוך בממוצע ב-14% מהמחיר המינימלי בישראל על אותו פריט. החומר מגיע בשלב העבודה שבו הוא נדרש. לפני תשלום לקבלן משנה רואים איזה היקף אושר."
+ ],
+ "в среднем ниже минимальной цены в Израиле на ту же позицию. Чем больше объём, тем больше экономия": [
+  "on average below the minimum price in Israel for the same item. The larger the volume, the greater the savings",
+  "בממוצע מתחת למחיר המינימלי בישראל על אותו פריט. ככל שההיקף גדול יותר, החיסכון גדול יותר"
+ ],
+ "В среднем на 14% дешевле": [
+  "On average 14% cheaper",
+  "בממוצע 14% זול יותר"
+ ],
+ "Оптимизация продаж": [
+  "Sales optimisation",
+  "ייעול מכירות"
+ ],
+ "Сервис жильцов": [
+  "Resident service",
+  "שירות לדיירים"
  ]
 }
